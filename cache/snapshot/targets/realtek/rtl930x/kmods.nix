@@ -4,7 +4,7 @@
     filename = "kmod-6lowpan-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-6lowpan-any" ];
-    sha256 = "5d40e0abfb17e0575db1b395fcb21be6cf6598c72089dbee022453a204548914";
+    sha256 = "a71ccdf0c4c4c774857cc680c8fb83278be6c8f17034aff290ed9fe89fb6f29d";
   };
   kmod-9pnet = {
     version = "6.18.44-r1";
@@ -14,21 +14,21 @@
       "kmod-fs-netfs"
     ];
     provides = [ "kmod-9pnet-any" ];
-    sha256 = "b9359205c02a16b40a3620e831a31b4e84a6f3b693020ad57e9d4cf3c9b5765b";
+    sha256 = "b1f4d4ed902f192540a0bee9cf10c490026f0bdd4cbc8b4a7ba5fea661620d93";
   };
   kmod-aoe = {
     version = "6.18.44-r1";
     filename = "kmod-aoe-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-aoe-any" ];
-    sha256 = "83e5feb356ba31cd232f1bfe44b14891f0f89d15244a2eb8fb94b28cc1f7881f";
+    sha256 = "bd285c5b8c24200a0a151ca79e820a1ace0e6f26a0c49594bc5885fd66fb382b";
   };
   kmod-appletalk = {
     version = "6.18.44-r1";
     filename = "kmod-appletalk-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-appletalk-any" ];
-    sha256 = "06166d3aad3501f4565177ba8434c1a901f73a4b6703fab3aeec20a1886e5151";
+    sha256 = "c5a1b2711a2d6097e667fbea52d2bf00064a4cff09bbfdabb5f53542a424654e";
   };
   kmod-arptables = {
     version = "6.18.44-r1";
@@ -38,14 +38,14 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-arptables-any" ];
-    sha256 = "7c77a57059eeceb59194b6030ab0c32da91557b38e22bc022050586e7aea321e";
+    sha256 = "c7f2dcf55caea0ab20f98d692452b13c76b55b6d2500030e06739497510a6c23";
   };
   kmod-asn1-decoder = {
     version = "6.18.44-r1";
     filename = "kmod-asn1-decoder-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-asn1-decoder-any" ];
-    sha256 = "ea4d211ab51ef2773ad13ded60e311ac05b3406ec05639ed83480a52999515d5";
+    sha256 = "78810ff3a53b8db1adb7507c17b81a57e8f2519a0dc1f636a1655479f729585f";
   };
   kmod-at86rf230 = {
     version = "6.18.44-r1";
@@ -56,14 +56,14 @@
       "kmod-regmap-spi"
     ];
     provides = [ "kmod-at86rf230-any" ];
-    sha256 = "8ceab22d0ffb6cfbc6e6ac8b6bcfc54b1fe34bcfa65cf263fe9e9117a7fbe404";
+    sha256 = "5663b5eda24c91e9fec0c804ab83a859f5203131e18d9e50263e76fd2d1e307e";
   };
   kmod-atm = {
     version = "6.18.44-r1";
     filename = "kmod-atm-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-atm-any" ];
-    sha256 = "6ce957763573c369539ff1cc5ed4386a48b2664e1e90c270d7da718ff3657220";
+    sha256 = "5733b552d78cd50d8af564534d79e17fc0eb530e6f346b377fe8dd4f3823a5ac";
   };
   kmod-atmtcp = {
     version = "6.18.44-r1";
@@ -73,7 +73,7 @@
       "kmod-atm"
     ];
     provides = [ "kmod-atmtcp-any" ];
-    sha256 = "32ed113d7801624391f7827042fd051b86d859b62e9b74211145966702a04d89";
+    sha256 = "acc594760f29b84662ed11d4647a557319c20b723ca748c8e9511d5fdc36b36f";
   };
   kmod-batman-adv = {
     version = "6.18.44.2026.2-r1";
@@ -85,14 +85,14 @@
       "kmod-lib-crc16"
     ];
     provides = [ "kmod-batman-adv-any" ];
-    sha256 = "b128d6f9bf77f4a4fa126904d2ba03e4e76db74cd65ccb4d6ed41db1cd1085d5";
+    sha256 = "d1eaa88f4b4b487ad97b6ac4ad8c6c5e3991025555c5142c0a90f30da460bbb6";
   };
   kmod-block2mtd = {
     version = "6.18.44-r1";
     filename = "kmod-block2mtd-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-block2mtd-any" ];
-    sha256 = "c95b9725200e937eb1779e7c5ec8c06e0245cd707ee04c3f6bd0ae159f81a58a";
+    sha256 = "0eb7483dfd21afd5ae9f0d9d92f0aaf26ab3d1a05bb986e5aa3f3c51c244060b";
   };
   kmod-bluetooth = {
     version = "6.18.44-r1";
@@ -108,7 +108,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-bluetooth-any" ];
-    sha256 = "e6404fa7738b4a6fbba1cae4402eff17fa2503c23115ad17151bbc3324ef8963";
+    sha256 = "a6edc7d59ce4e162320f38146ceacb7bb53f8c207f95af953f66b969987c7f11";
   };
   kmod-bluetooth-6lowpan = {
     version = "6.18.44-r1";
@@ -119,7 +119,7 @@
       "kmod-bluetooth"
     ];
     provides = [ "kmod-bluetooth-6lowpan-any" ];
-    sha256 = "e9537ec1fae3341d8ee1fdebd8c21a023aa0c75d7076b884d0f267bf1bfeea25";
+    sha256 = "4889acc239387758fb68b5f9254e6bb7af34774337b5e99c2830f4e58f3f63db";
   };
   kmod-bonding = {
     version = "6.18.44-r1";
@@ -129,14 +129,14 @@
       "kmod-tls"
     ];
     provides = [ "kmod-bonding-any" ];
-    sha256 = "91b9c4f33b63ef75efd225f4e3ac54f95db45eed6ba20d5a6e34b0233187ef4e";
+    sha256 = "ce89324ea1a7aa14b9f613a547d2e52bc7fc2df6523068c6b549f9ab0dabd27a";
   };
   kmod-bpf-test = {
     version = "6.18.44-r1";
     filename = "kmod-bpf-test-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-bpf-test-any" ];
-    sha256 = "d12f70a1cf031019d41a2b370f62b9be4d46bade0011851e5ddccf7fd79c1a62";
+    sha256 = "78415e74e9bd26c0d9acd5713adeb99b8493d8191944c5afa7c86310bf607d46";
   };
   kmod-br-netfilter = {
     version = "6.18.44-r1";
@@ -146,7 +146,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-br-netfilter-any" ];
-    sha256 = "3f09fb15cf74c9ad561cf53bf6116ba5a77e6dd9e99596265514601634e48f2f";
+    sha256 = "9d99117bda147e8f548970878f7453ef317a5200d9e70a08ffdc6dfee76d3a4b";
   };
   kmod-btmrvl = {
     version = "6.18.44-r1";
@@ -158,7 +158,7 @@
       "mwifiex-sdio-firmware"
     ];
     provides = [ "kmod-btmrvl-any" ];
-    sha256 = "15d58d30292810c1dca3174c00a5c62bea990ddc4bf3c6deb2e377dcfec8e87f";
+    sha256 = "f74217f0148ab4ca273c5abe6f33c70ec6871ebaae9ce83946c88a275c02861d";
   };
   kmod-btsdio = {
     version = "6.18.44-r1";
@@ -169,7 +169,7 @@
       "kmod-mmc"
     ];
     provides = [ "kmod-btsdio-any" ];
-    sha256 = "1aac727036a31682c5342a86978e7cf61bb6eca6bdae8e32daa0e0668c44f8cf";
+    sha256 = "dab114fa5786bce09817b2c1a085179f8875d11b3871689afa7efef0102d4a51";
   };
   kmod-button-hotplug = {
     version = "6.18.44-r4";
@@ -179,7 +179,7 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-button-hotplug-any" ];
-    sha256 = "d396e21db36168399520a7a8160e4e3682b7a555a8c8b1e1ed2d86854034ef77";
+    sha256 = "91e152222cbf890fceaa17febec9a7155814edf088afd863c379c3872c634974";
   };
   kmod-ca8210 = {
     version = "6.18.44-r1";
@@ -189,14 +189,14 @@
       "kmod-mac802154"
     ];
     provides = [ "kmod-ca8210-any" ];
-    sha256 = "5d162473e46e456e3e13758eeb72b7e16b4e0286f98e430f73fe96eccd13aa2f";
+    sha256 = "2bcbcfdf9fb574d1a326b65541929998907e59e218856a9f5e92d4167d550819";
   };
   kmod-can = {
     version = "6.18.44-r1";
     filename = "kmod-can-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-can-any" ];
-    sha256 = "caa46531920f0105509ba85b7827f5c33101a7a44f276e61e7ac427c7842b8b9";
+    sha256 = "6d8ef73ec278604baca4bf02339b60683751535d5f0991791625125a939cba6c";
   };
   kmod-can-bcm = {
     version = "6.18.44-r1";
@@ -206,7 +206,7 @@
       "kmod-can"
     ];
     provides = [ "kmod-can-bcm-any" ];
-    sha256 = "6846a7245e8d888d2e31ddb3ee941bea288fababc280fb9963cc5577b4351e92";
+    sha256 = "ea59450450775efe0bdbc49b38574401ea3e6b3594d01a6f74ea9f717f051a2b";
   };
   kmod-can-c-can = {
     version = "6.18.44-r1";
@@ -216,7 +216,7 @@
       "kmod-can"
     ];
     provides = [ "kmod-can-c-can-any" ];
-    sha256 = "e26d18057c09e58fe798eba5d01e61be6561969ad280ef2ae2e147991616e5f6";
+    sha256 = "cb88ef7a56247de92c2871bbd89b519a449db05fe0ea45cee43843ec0bd57ee7";
   };
   kmod-can-c-can-platform = {
     version = "6.18.44-r1";
@@ -228,7 +228,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-can-c-can-platform-any" ];
-    sha256 = "527d34b09e65682f43c2ad219a30022c2beb0892922a78dfe0953b485651022d";
+    sha256 = "0b387ac0b20d0879a673548b28ec1ed5c3365d428efc7d6aa6bd75de5def1124";
   };
   kmod-can-gw = {
     version = "6.18.44-r1";
@@ -238,7 +238,7 @@
       "kmod-can"
     ];
     provides = [ "kmod-can-gw-any" ];
-    sha256 = "8c242178641beb34303990c2db58da4cd1f6b190ef2531b379cba7857b446302";
+    sha256 = "1f80824c013d1f4d609da63b1c5de83d1bbbb1969b90ccecac8dfd2f15696a59";
   };
   kmod-can-mcp251x = {
     version = "6.18.44-r1";
@@ -248,7 +248,7 @@
       "kmod-can"
     ];
     provides = [ "kmod-can-mcp251x-any" ];
-    sha256 = "60ab167a6a3bcbc0476dd8e856575a66106883c416ff0fec20bf99dd78aa9a05";
+    sha256 = "bcc5ac04c67fce78a06453ddf4feff3b292aa9a183940472229497727aada9fc";
   };
   kmod-can-raw = {
     version = "6.18.44-r1";
@@ -258,7 +258,7 @@
       "kmod-can"
     ];
     provides = [ "kmod-can-raw-any" ];
-    sha256 = "c1bb6f772a1dcdcb32c443485bd582cfe5e792bbe2e797f63bd03c5695b35c27";
+    sha256 = "7ac29f48d13dd39cc0ffd2bf83abd3e0208588e9386f69e486ce199d92a25cb3";
   };
   kmod-can-slcan = {
     version = "6.18.44-r1";
@@ -268,7 +268,7 @@
       "kmod-can"
     ];
     provides = [ "kmod-can-slcan-any" ];
-    sha256 = "5705b7dd475850e9365e01a1cabf2372a8f7c97c2638eeae26a624cbf253d2e1";
+    sha256 = "9bcc312e74a1b032e31c4ed4fa0117fa8569d920cddeabc5ce80c3dbc92d17ac";
   };
   kmod-can-vcan = {
     version = "6.18.44-r1";
@@ -278,7 +278,7 @@
       "kmod-can"
     ];
     provides = [ "kmod-can-vcan-any" ];
-    sha256 = "c781abc3129207b6f8c854b3d42596a40bc0777c88ada9f56e4584334c1e7af7";
+    sha256 = "b8a460d6f6c1a65e47e79e316477795c5e8d9b8cf61e95e399372dcf227daa10";
   };
   kmod-cc2520 = {
     version = "6.18.44-r1";
@@ -288,14 +288,14 @@
       "kmod-mac802154"
     ];
     provides = [ "kmod-cc2520-any" ];
-    sha256 = "17509fd48c59c3f7fa676a6cf33759d29df3a3501f49e81978e12bc9112b771a";
+    sha256 = "e46e6c385cbec6fa84835113270a838ccda779ceef62d18cd7e72a86d04cb188";
   };
   kmod-cdrom = {
     version = "6.18.44-r1";
     filename = "kmod-cdrom-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-cdrom-any" ];
-    sha256 = "9912282dd94230b4006c3d8c17eb100acfdc1a0bc18542c16e0c70de80eef9c1";
+    sha256 = "1ec203db03d9dc208fc74ad19fb5873befe6bbb7fb5272a5570e161f7b46aaee";
   };
   kmod-cfg80211 = {
     version = "6.18.44.6.18.39-r3";
@@ -307,14 +307,14 @@
       "wireless-regdb"
     ];
     provides = [ "kmod-cfg80211-any" ];
-    sha256 = "13aeea653d06a8118d3c5b3053af5c06e14e51307c4c90e49cab6539f84e6f2c";
+    sha256 = "f38e56a8749d568a18a3af732d713115babf5926bb69a78aa64eca3402d29304";
   };
   kmod-crypto-acompress = {
     version = "6.18.44-r1";
     filename = "kmod-crypto-acompress-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-crypto-acompress-any" ];
-    sha256 = "afa008d4db0485cf59e644accf0f95bf3cd4714d52755299efedf5c0318669d7";
+    sha256 = "0d99c186b4e0839ba2e3cf1824732602af9b3d0dbf44f50c208c84ae08de3a33";
   };
   kmod-crypto-aead = {
     version = "6.18.44-r1";
@@ -324,7 +324,7 @@
       "kmod-crypto-null"
     ];
     provides = [ "kmod-crypto-aead-any" ];
-    sha256 = "109f4823e81aa39e3bab3eda4779969b01b78aa06d563904cd511f9bb3b640d8";
+    sha256 = "4cfedd486830ad76c64bd0279bb2e1a53020800cd8f7c4396e48c724a30c9101";
   };
   kmod-crypto-arc4 = {
     version = "6.18.44-r1";
@@ -334,7 +334,7 @@
       "kmod-crypto-user"
     ];
     provides = [ "kmod-crypto-arc4-any" ];
-    sha256 = "b477cf954c3eb13401d453867634505e22105af80db1daffa36fc11d6ccfb2b8";
+    sha256 = "852d5e3c6a85b855f215381baffa3777e953b9c27167bb538115b52ef981d302";
   };
   kmod-crypto-authenc = {
     version = "6.18.44-r1";
@@ -345,7 +345,7 @@
       "kmod-crypto-null"
     ];
     provides = [ "kmod-crypto-authenc-any" ];
-    sha256 = "8b0215f66dc11c908a58b4cbd5768f4e37e0fcd26d630d55be67033879809659";
+    sha256 = "c288c0747716658a58a431560eb36f74111403017609e3e9a4fa8e983fd4d8fb";
   };
   kmod-crypto-blake2b = {
     version = "6.18.44-r1";
@@ -355,7 +355,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-blake2b-any" ];
-    sha256 = "b29fe5cb5ea58d6d04357a459881c533689a1988a3273ebf1b8e89aaff3aa847";
+    sha256 = "2cbf7cac42975433073481a83ba5b892aae8d90f241b6ce26ae4dd3fd1bc8bb9";
   };
   kmod-crypto-cbc = {
     version = "6.18.44-r1";
@@ -365,7 +365,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-cbc-any" ];
-    sha256 = "ec255e455767abcffc61e8af94e1ad812449af96abf4ec14329fea4e5f99e3cf";
+    sha256 = "e1311eda0e4420f7939eb44d6431abbc6b22d9aa00cb8441abccaf49266c6b59";
   };
   kmod-crypto-ccm = {
     version = "6.18.44-r1";
@@ -376,7 +376,7 @@
       "kmod-crypto-ctr"
     ];
     provides = [ "kmod-crypto-ccm-any" ];
-    sha256 = "018947fe8b3d7a94b2ed24d0d03977d8b8f5d5c579a8c9446ceb14f47fcf4019";
+    sha256 = "5d340524bb88188368d6827a0f44498473213bb9aa9fde83104baf7fc2e88604";
   };
   kmod-crypto-chacha20poly1305 = {
     version = "6.18.44-r1";
@@ -388,7 +388,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-chacha20poly1305-any" ];
-    sha256 = "11657d075104f248547a0c5351bc5c5d461dfcc6ad1d6e7d8c84c7b0546e0acd";
+    sha256 = "b5e9bef660878c4fd0ef1cd5f95ae92ff7bb22df990193c9d45595ebf54e2eb9";
   };
   kmod-crypto-cmac = {
     version = "6.18.44-r1";
@@ -398,7 +398,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-cmac-any" ];
-    sha256 = "51d631d2020bf18dfcfc9fada080f367f9fc62b1e9749e370011bd798b915155";
+    sha256 = "f00f5c4eefaeb82eae6c553ad38c28457f4af89298e95241f50d2fe81401ff16";
   };
   kmod-crypto-crc32 = {
     version = "6.18.44-r1";
@@ -408,7 +408,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-crc32-any" ];
-    sha256 = "631e8e4f5f7e3283cdf09b8abb41f4eedd02785f139f1d8d96f8001f05bd15e7";
+    sha256 = "23e86751a20a0257fab714519ef1704a5aa8e1998b48b2b7fd5c0f79a7b624b2";
   };
   kmod-crypto-crc32c = {
     version = "6.18.44-r1";
@@ -418,7 +418,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-crc32c-any" ];
-    sha256 = "f4afaef6cf6d9c13e899269758fc6d2b1192d8d1ec31b07ec0531f42889aace2";
+    sha256 = "de45376e051485c0eaa2a93167665142fafc73f70ca5bc0eb7e0188a42feff09";
   };
   kmod-crypto-ctr = {
     version = "6.18.44-r1";
@@ -429,7 +429,7 @@
       "kmod-crypto-seqiv"
     ];
     provides = [ "kmod-crypto-ctr-any" ];
-    sha256 = "35796a27b778315ff620a8b5475c2408fdcf74ce15737f2eb4044c5bd3327000";
+    sha256 = "6142d1da744c1717c11021dfba6be48835923bd8a04d893f98ce0b4b19f9f565";
   };
   kmod-crypto-cts = {
     version = "6.18.44-r1";
@@ -439,7 +439,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-cts-any" ];
-    sha256 = "bce6790ff97589f51924af5316b76b977e0e3ed122c271e6c524144a33469e77";
+    sha256 = "63cbacf570c31c15ae75f22fac4368bd6f0db083833543be279444468f43ba42";
   };
   kmod-crypto-deflate = {
     version = "6.18.44-r1";
@@ -451,14 +451,14 @@
       "kmod-lib-zlib-inflate"
     ];
     provides = [ "kmod-crypto-deflate-any" ];
-    sha256 = "d814cf07d32caec281781793e4a52f1b7ffb38aa0a11fdd554a9f9ee617b8e12";
+    sha256 = "88fdb94ff73853ac93a4dabce4887a17a12d27ec6cd7cb467b3e90898f03bf0c";
   };
   kmod-crypto-des = {
     version = "6.18.44-r1";
     filename = "kmod-crypto-des-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-crypto-des-any" ];
-    sha256 = "195850204c5f2adbdd5823761b97b15b61ae031eaaa120786b8490906cb37cf6";
+    sha256 = "98d42d783ecb8d33210ed77378527abef0e37b24e1ea4b823ccb777bbe14e2ae";
   };
   kmod-crypto-ecb = {
     version = "6.18.44-r1";
@@ -468,7 +468,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-ecb-any" ];
-    sha256 = "9d2a9461588acc0f5ca76ead80dd5265d0f29a98a04c73832594f9fbeba6d84a";
+    sha256 = "54faa101bf24ed78a621e0ed09cc697abcfd855085e3b3a90913cbba259bad2b";
   };
   kmod-crypto-ecdh = {
     version = "6.18.44-r1";
@@ -479,7 +479,7 @@
       "kmod-crypto-rng"
     ];
     provides = [ "kmod-crypto-ecdh-any" ];
-    sha256 = "870b6309bde27ef47d64883993dc38395835be37dd1153d93df8b69f1c39bcea";
+    sha256 = "4cccf2d6838bec6f4fb7d7b8c2896b923050a38fccb5734cdc43f1f0ba86aa95";
   };
   kmod-crypto-echainiv = {
     version = "6.18.44-r1";
@@ -490,7 +490,7 @@
       "kmod-crypto-geniv"
     ];
     provides = [ "kmod-crypto-echainiv-any" ];
-    sha256 = "8f7b1267272ba4e463490ee385361d55ffcca4cac13e3d82b2d648ad5fd32ce1";
+    sha256 = "3599fb5a9856d37c48fb8404e353884fb25bb4ca922ebecb9de3b7192b374461";
   };
   kmod-crypto-essiv = {
     version = "6.18.44-r1";
@@ -500,14 +500,14 @@
       "kmod-crypto-authenc"
     ];
     provides = [ "kmod-crypto-essiv-any" ];
-    sha256 = "483c4341a4779b5fed63af25a683f3d9e521d4b9f3c6cfe9022b5eb4d0b6f948";
+    sha256 = "4cc9e62039455eaee92838f3127e99813828ad86b56d86b4b702806a23ddeada";
   };
   kmod-crypto-fcrypt = {
     version = "6.18.44-r1";
     filename = "kmod-crypto-fcrypt-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-crypto-fcrypt-any" ];
-    sha256 = "1d463497bb0a267dc88f0f03dcc1240ff823c8c10a109d1164ef0ab552072828";
+    sha256 = "61ca585ed9d9a63a7d4ffcb187ba4cf43bf509bdeb94b14013d112bdcd2197ac";
   };
   kmod-crypto-gcm = {
     version = "6.18.44-r1";
@@ -519,7 +519,7 @@
       "kmod-crypto-null"
     ];
     provides = [ "kmod-crypto-gcm-any" ];
-    sha256 = "4816cc87f46f2adf367d669bcc1e0ff3eb168fe1d89cc4cd1ed93f68cfa2254f";
+    sha256 = "a3df5cff437b67b61cef7581e9309eb15a160d5b5dca4753db0f445ce500a3f8";
   };
   kmod-crypto-geniv = {
     version = "6.18.44-r1";
@@ -530,14 +530,14 @@
       "kmod-crypto-rng"
     ];
     provides = [ "kmod-crypto-geniv-any" ];
-    sha256 = "45daa2d95a846aae2d0a38668e4c8fc1e8a41308a1474b191f599a73abf961e3";
+    sha256 = "1d5c5efe29f3ee926254e2a0dab46843960d088e546107da9c5de8a842b8def0";
   };
   kmod-crypto-gf128 = {
     version = "6.18.44-r1";
     filename = "kmod-crypto-gf128-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-crypto-gf128-any" ];
-    sha256 = "03d6129b9ac65a646ec6a05ef1d82cc0005f31fabd3897b61a9fea362f4a9274";
+    sha256 = "22d34218826ccfcf85d9e0502eb7e23f8129ea95decf4581d7df8de0d5a87ff4";
   };
   kmod-crypto-ghash = {
     version = "6.18.44-r1";
@@ -548,14 +548,14 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-ghash-any" ];
-    sha256 = "18516cf73f4ec217acdcb078250b8a5ef38fd8d37fb78259e3f7d854817de21b";
+    sha256 = "e368de9fd0b127f366335d5699059106861ed97f9516815d7472b3dcdaec731d";
   };
   kmod-crypto-hash = {
     version = "6.18.44-r1";
     filename = "kmod-crypto-hash-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-crypto-hash-any" ];
-    sha256 = "953868464558433e1dc30850c28c5c562641fe70e7250fc0a94b4e9e5ff44ce6";
+    sha256 = "e0b9666f33fdb4fd27fe355229881988936672753884486ab9e97e27ea63eb3d";
   };
   kmod-crypto-hmac = {
     version = "6.18.44-r1";
@@ -566,7 +566,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-hmac-any" ];
-    sha256 = "1784899d9d8620b19737507969c68fbf2893af0b03bbbab4f9979a6117ef0ebf";
+    sha256 = "4663c6232e79351242123698dd6f6abdc12245e39ef6c67a0ae0bf05966377db";
   };
   kmod-crypto-hw-atmel = {
     version = "6.18.44-r1";
@@ -581,7 +581,7 @@
       "kmod-random-core"
     ];
     provides = [ "kmod-crypto-hw-atmel-any" ];
-    sha256 = "229cafe4c688914413db5f64fb6a5b0a9beea1eca52addc1c34a0cd29ba25730";
+    sha256 = "c6ed86aae843345cd4c31e6b347abb7de834a9a741f3bbd700449d8f2c0ef896";
   };
   kmod-crypto-hw-padlock = {
     version = "6.18.44-r1";
@@ -591,21 +591,21 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-hw-padlock-any" ];
-    sha256 = "3d336e0ce3cb459b6c4ae0e9399dc2f1f5d97920f6431839b61a16ef712b9b71";
+    sha256 = "10d9c7cf083f61a6a45db7a73cb6e5e097ff15b215f1f312d864922de5ff3572";
   };
   kmod-crypto-kpp = {
     version = "6.18.44-r1";
     filename = "kmod-crypto-kpp-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-crypto-kpp-any" ];
-    sha256 = "f91f2bdd510c244ff8e7f6a93af0909497f35f1c1b276e2e3329bebb519804d7";
+    sha256 = "e3b3191ff299b3fc5ffb2f3c03676f07435145d17248647d0f46dab0a7c10d8b";
   };
   kmod-crypto-lib-chacha20 = {
     version = "6.18.44-r1";
     filename = "kmod-crypto-lib-chacha20-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-crypto-lib-chacha20-any" ];
-    sha256 = "d3576721f1874409f40b97ddfbf2a7df0085ce2953ab30f4ba3dc2d79199db76";
+    sha256 = "f8b73a283118246ad3e2ff0cb11d204782c272b4d10366aaed15eaeac2448f55";
   };
   kmod-crypto-lib-chacha20poly1305 = {
     version = "6.18.44-r1";
@@ -616,7 +616,7 @@
       "kmod-crypto-lib-poly1305"
     ];
     provides = [ "kmod-crypto-lib-chacha20poly1305-any" ];
-    sha256 = "b7f8ba87c655dc8eced4020f09e58b5a941ebec0f983978e8a1da0bdc10e8df1";
+    sha256 = "bc0a88f1667307eee5f89e2d6f62d304b508019ddba879a7009d7ffa58bc0e41";
   };
   kmod-crypto-lib-curve25519 = {
     version = "6.18.44-r1";
@@ -626,7 +626,7 @@
       "kmod-crypto-kpp"
     ];
     provides = [ "kmod-crypto-lib-curve25519-any" ];
-    sha256 = "84e938c87d40d6a835fdcd658d7b0eb31ec4c4ead09017daa23f871ccce4f554";
+    sha256 = "a8fce67aae00307e77479c777db3cb1e4dbacd8a81a401227af9b15a8197e9c2";
   };
   kmod-crypto-lib-poly1305 = {
     version = "6.18.44-r1";
@@ -636,7 +636,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-lib-poly1305-any" ];
-    sha256 = "db27e828325d6967d84091220450d0048f9adcb701c05c11391ee1e9823da641";
+    sha256 = "cd2859ccacaa2440629260600cc86ced7588b2e291d4c85c7b57cc93728e0884";
   };
   kmod-crypto-manager = {
     version = "6.18.44-r1";
@@ -647,7 +647,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-manager-any" ];
-    sha256 = "c68fe1bc797b4b848e2de638109eb4d6f9a5fe11cff995cb79655a00a2344400";
+    sha256 = "1d61425a1480c4de6d478ca12530231a325b6ff209abd83159044899b7b46b42";
   };
   kmod-crypto-md4 = {
     version = "6.18.44-r1";
@@ -657,7 +657,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-md4-any" ];
-    sha256 = "1cd0b0923fb1b0b8aaf878efaf65f6e79b5fcc2c225c97df92373e3925dbae1b";
+    sha256 = "a0cb25f65ced6cafd1524255535e223e630249eacc98b23e7f25dac2e80abe70";
   };
   kmod-crypto-md5 = {
     version = "6.18.44-r1";
@@ -667,7 +667,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-md5-any" ];
-    sha256 = "1277f079d3bbc93323e890b380c663cb9423c19845c95c78f7dc65180e1d2418";
+    sha256 = "0380e3eea5993155a7346141802b231a631e519c01a0d7f5b6d075edd7d94d90";
   };
   kmod-crypto-michael-mic = {
     version = "6.18.44-r1";
@@ -677,7 +677,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-michael-mic-any" ];
-    sha256 = "8d2958cdd23e20e622995305f25d9d9874579a855eec7be2d11378042f26f840";
+    sha256 = "b13649cde6101809644e9c294d47befdb0f8093cae40a2c738e4438b3478235b";
   };
   kmod-crypto-null = {
     version = "6.18.44-r1";
@@ -687,7 +687,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-null-any" ];
-    sha256 = "1923c1268d34f9dd1bc7273608a1de23b0c4a0a7822e3c1afe22b0f746c03e64";
+    sha256 = "2dd8c4a9f5af8fd8c92abcc3f1be11f03c73de133e797c1c89d633cb27875d3b";
   };
   kmod-crypto-pcbc = {
     version = "6.18.44-r1";
@@ -697,7 +697,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-pcbc-any" ];
-    sha256 = "e41806ee3a403e0acf0067e87f3478e4b06fb96e2837c06fa8b6d3fd895b889c";
+    sha256 = "10bfe44ffebcf1f2c8152a68429d727df867c0f8a0ff75e3a1dc07d8a8b1f407";
   };
   kmod-crypto-rmd160 = {
     version = "6.18.44-r1";
@@ -707,7 +707,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-rmd160-any" ];
-    sha256 = "36501206a8123a509760be72504e2a0950049d9ee33f1892890c307d972c6d45";
+    sha256 = "20818f875a052e4301ca8a33309f64b8af0a42158de07db68a2d93b84714f163";
   };
   kmod-crypto-rng = {
     version = "6.18.44-r1";
@@ -720,7 +720,7 @@
       "kmod-crypto-sha512"
     ];
     provides = [ "kmod-crypto-rng-any" ];
-    sha256 = "9174149c5033c36ceb2934676ee305b04187ee6157a1fee6b963315612b146b2";
+    sha256 = "fecad6658aab0f84e996310c972337f84f27f85e73a5c9dc40d780753002b7fe";
   };
   kmod-crypto-seqiv = {
     version = "6.18.44-r1";
@@ -732,7 +732,7 @@
       "kmod-crypto-rng"
     ];
     provides = [ "kmod-crypto-seqiv-any" ];
-    sha256 = "c38a95385b6b5d106906ed29466ad532634e2c5ffea11b0767411c5b4a42ba6a";
+    sha256 = "b11cfa837e5ec62fb8bc7deb4584e95faccaba32fde7c0f1eee00a23b26d7863";
   };
   kmod-crypto-sha1 = {
     version = "6.18.44-r1";
@@ -742,7 +742,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-sha1-any" ];
-    sha256 = "a9b3c79fb4a42f15011884073096bcdd0500c5d117b451285681d7b1d890eef3";
+    sha256 = "4577418523b95e68b185e70e0d22aa7cc1f046ee063331599e3bf2a47659b59e";
   };
   kmod-crypto-sha256 = {
     version = "6.18.44-r1";
@@ -752,7 +752,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-sha256-any" ];
-    sha256 = "35920ac78cdcd8af9751d94243e26bae1c7b589b3cdfd2a89935fe60f68af9c7";
+    sha256 = "a3c9a7b7c763a57ba7ebef49d507fce4b0842f36c596a366fd6078ed3c456b8c";
   };
   kmod-crypto-sha3 = {
     version = "6.18.44-r1";
@@ -762,7 +762,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-sha3-any" ];
-    sha256 = "10cd7003c345eb8c1f66928e242d7589058ab464f8bd7e5b0d151f943a43b4e5";
+    sha256 = "d303603f5851d2d7f633ed9b58fcf0b341f2c59634739ca2f2f3d8aeaac66906";
   };
   kmod-crypto-sha512 = {
     version = "6.18.44-r1";
@@ -772,7 +772,7 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-crypto-sha512-any" ];
-    sha256 = "46a780406298e6d4a135d61cc5dfb7fcbb9b6edda876cbf73aa40dbcc1928f9f";
+    sha256 = "364395e8f82fb1469854b3642123e747d1dd37e0b55c2f1355868184d256df91";
   };
   kmod-crypto-test = {
     version = "6.18.44-r1";
@@ -782,7 +782,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-test-any" ];
-    sha256 = "66bae31dfb1dd745e5fb23ff555998a0a69df4f473b542f6cdfd41db1d739b2b";
+    sha256 = "d1b69b9e0f7b4a04651350fbe2a1588e452192dc56004ce4d6ba7ab625721e00";
   };
   kmod-crypto-user = {
     version = "6.18.44-r1";
@@ -794,7 +794,7 @@
       "kmod-crypto-rng"
     ];
     provides = [ "kmod-crypto-user-any" ];
-    sha256 = "f50deff5dbbc953a5c2111c72e30d8e6fc0e75dffbc56b1b8fa98d9d408555b6";
+    sha256 = "365fea1c1ee28c195713d426088b570803868065531dc763314fcc6f2c8e0bb6";
   };
   kmod-crypto-xcbc = {
     version = "6.18.44-r1";
@@ -805,7 +805,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-xcbc-any" ];
-    sha256 = "0dbad009d79273ab7091ee30446e17fd4b1efcf941f3c54ec4beaf0476696022";
+    sha256 = "b56eaa39d6bbcbb204306b1fad10c31c503d3d91a6a0191192cced58a8a95727";
   };
   kmod-crypto-xts = {
     version = "6.18.44-r1";
@@ -816,7 +816,7 @@
       "kmod-crypto-manager"
     ];
     provides = [ "kmod-crypto-xts-any" ];
-    sha256 = "e6291c5e071e6334f0cec327188229d045101633ceafceb7a89eafed1fef9054";
+    sha256 = "95238a2b2efe021154ab7b7785912a2ca47e54ce5768a4e3c41917a0700c2d2b";
   };
   kmod-crypto-xxhash = {
     version = "6.18.44-r1";
@@ -827,7 +827,7 @@
       "kmod-lib-xxhash"
     ];
     provides = [ "kmod-crypto-xxhash-any" ];
-    sha256 = "5e238cf57bcb06054e739f52084d2132adfd25c6994197102840bbfd3e990b6e";
+    sha256 = "51c41a01f08caeee9ade6b1f5a8c64ea0479c7ff462dda394a8aafa219891ac3";
   };
   kmod-cryptodev = {
     version = "6.18.44.1.14-r2";
@@ -838,14 +838,14 @@
       "kmod-crypto-hash"
     ];
     provides = [ "kmod-cryptodev-any" ];
-    sha256 = "e1acfed03556b9e455a02ca334f6b9fda28d0f7cc0e2403a2112536e201f9248";
+    sha256 = "3adb97773b7e039c3ef694fd6f53f6d6a4146f85e103edc3083651da07b3079e";
   };
   kmod-dax = {
     version = "6.18.44-r1";
     filename = "kmod-dax-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-dax-any" ];
-    sha256 = "1ca459c4309ecb61e39a64f19509b7dea56e6f6fb43fac4a60281a61342536d4";
+    sha256 = "47b18752308a01b96494c256a0c7ce4deab81447682bbab5664e17729dc66882";
   };
   kmod-dm = {
     version = "6.18.44-r1";
@@ -857,7 +857,7 @@
       "kmod-keys-encrypted"
     ];
     provides = [ "kmod-dm-any" ];
-    sha256 = "3ef5f7e6abe070ed9f2a698937fc9193d59a25bf5e0e417d0d4154fb7f8f05f6";
+    sha256 = "db1dcbc36516618fc2e1c84b6f8039c6d9c499b63d444588a29d83d5919f9e41";
   };
   kmod-dm-raid = {
     version = "6.18.44-r1";
@@ -872,7 +872,7 @@
       "kmod-md-raid456"
     ];
     provides = [ "kmod-dm-raid-any" ];
-    sha256 = "caec4455b3b66f4b92affa4b976f712e43c507575f825aa3040a1fe1458e0bd8";
+    sha256 = "54ee1621381b62c69695c71e43b29afbf5b18ab72f04c5e2b46a4e382c33afb6";
   };
   kmod-dm9000 = {
     version = "6.18.44-r1";
@@ -882,21 +882,21 @@
       "kmod-mii"
     ];
     provides = [ "kmod-dm9000-any" ];
-    sha256 = "950aa5c2c8cd0bfdcd8bef30ccc8651da1339e3f4f780221b7ed18df7ac81c13";
+    sha256 = "ddc0bbd0771afaa9ca487e1f727957db2f59be5eac564884b9406acdc0bef0a7";
   };
   kmod-dma-buf = {
     version = "6.18.44-r1";
     filename = "kmod-dma-buf-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-dma-buf-any" ];
-    sha256 = "7c21638fe1a534aaa2bacbcc3672b4fd225275d6e6c445be047f55aa5cbf67e5";
+    sha256 = "039de16cb8948a5b4901c6f316f93b588170cb471b44df22307c60b7c77557ee";
   };
   kmod-dnsresolver = {
     version = "6.18.44-r1";
     filename = "kmod-dnsresolver-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-dnsresolver-any" ];
-    sha256 = "45a9393bc6e37782d5490f83c479e2db93f576cfcb514c5cc78fc2026fd771bb";
+    sha256 = "9c37fb5462ad4fdeb227f7f03225f0fbadf2fe42c90a385897f3b30f691e200b";
   };
   kmod-dsa = {
     version = "6.18.44-r1";
@@ -908,7 +908,7 @@
       "kmod-phylink"
     ];
     provides = [ "kmod-dsa-any" ];
-    sha256 = "a6ca3f6d9b2b799f1a34cfc1a561eb3168efa4797d1a2ce2a0e7db8cd420af86";
+    sha256 = "802b13251d795f7405fe999e740a7af666b0bbcad807aa9af7225a37ed534581";
   };
   kmod-dsa-b53 = {
     version = "6.18.44-r1";
@@ -919,7 +919,7 @@
       "kmod-dsa-notag"
     ];
     provides = [ "kmod-dsa-b53-any" ];
-    sha256 = "2a66100d8f128a4e8ac16ed8621acf23c5d811abf36f8278df4b402474b2dab7";
+    sha256 = "14bbb777da414f12610280720f1120e2c2c32f636930d9ea1b8c10cc49dcde13";
   };
   kmod-dsa-b53-mdio = {
     version = "6.18.44-r1";
@@ -929,7 +929,7 @@
       "kmod-dsa-b53"
     ];
     provides = [ "kmod-dsa-b53-mdio-any" ];
-    sha256 = "b227536100afecaa74b5422c0cf26f39d6a4ccc42d0fbf226d5b917005eeb08e";
+    sha256 = "99116f94d029ca9af827e57839a7cb9d72549500d60bb766e694e396ec0db6ed";
   };
   kmod-dsa-ks8995 = {
     version = "6.18.44-r1";
@@ -940,7 +940,7 @@
       "kmod-dsa-notag"
     ];
     provides = [ "kmod-dsa-ks8995-any" ];
-    sha256 = "84d261040bc6498b234a387182e68a494786677aba7ae3a9098e6e4b65921e4d";
+    sha256 = "1b533479419936315d864580483a09116e122468951812967212b6e7945fabf5";
   };
   kmod-dsa-mv88e6060 = {
     version = "6.18.44-r1";
@@ -951,7 +951,7 @@
       "kmod-phy-marvell"
     ];
     provides = [ "kmod-dsa-mv88e6060-any" ];
-    sha256 = "0dc853c3863e7f29e5004f8ca35b534c6da6966551a1a27966981eee9dcd144d";
+    sha256 = "7132c65edc101d692f20dd7c98d22ab3608cbd48e2e306f226ffd78712eebe9f";
   };
   kmod-dsa-mv88e6xxx = {
     version = "6.18.44-r1";
@@ -963,7 +963,7 @@
       "kmod-ptp"
     ];
     provides = [ "kmod-dsa-mv88e6xxx-any" ];
-    sha256 = "f403b6fef9b5026c7e0bd3680ee259b83e823e52a18d74bd1acc1248dd8bbaf4";
+    sha256 = "19c9e2cfa6e3335cb0537a5af88c3b512a31a5de33aa51d38ed353a07f9cb532";
   };
   kmod-dsa-mxl862xx = {
     version = "6.18.44-r1";
@@ -975,7 +975,7 @@
       "kmod-phy-maxlinear"
     ];
     provides = [ "kmod-dsa-mxl862xx-any" ];
-    sha256 = "ff24d8738d1f94a6d9a4f1ae3504ab8acc5c3faf5967a76224016d23781efede";
+    sha256 = "881caf05956d6f530ae1bb54d4db48047b22c1310e39be771212aa10cdfeae84";
   };
   kmod-dsa-notag = {
     version = "6.18.44-r1";
@@ -985,7 +985,7 @@
       "kmod-dsa"
     ];
     provides = [ "kmod-dsa-notag-any" ];
-    sha256 = "01e1134b31a6ed76c6bc96ec6648f29058adc16d3ef79e5e00f7498e33d9f8b0";
+    sha256 = "1e3c4b406204c0ead0e147d5cb85fa9966b6c8ee5a40033c9c8c8a234942bf75";
   };
   kmod-dsa-qca8k = {
     version = "6.18.44-r1";
@@ -997,7 +997,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-dsa-qca8k-any" ];
-    sha256 = "7fb3851258d7d93160bc70c7bcc7cb65f3b39f0abe3ed7ff6523e281efb568e3";
+    sha256 = "c7d2e3f698e95c38851d4fea60d70d330311108ada7ac2ab1f60f834aff4bc24";
   };
   kmod-dsa-realtek = {
     version = "6.18.44-r1";
@@ -1009,7 +1009,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-dsa-realtek-any" ];
-    sha256 = "13537cb86a8ba85b0c40af7181f87d390bcf5186bdb9ed02ba66cc5f4fc75f03";
+    sha256 = "25b4504b4b10e8c8289828a96c24fac431c91f4b1424228b30246fc6bebaaf0c";
   };
   kmod-dsa-rtl8365mb = {
     version = "6.18.44-r1";
@@ -1019,7 +1019,7 @@
       "kmod-dsa-realtek"
     ];
     provides = [ "kmod-dsa-rtl8365mb-any" ];
-    sha256 = "aaa14177ef055d20e9cbed09c728d954f8752e98cb5fcf341bae00c1f3c1b965";
+    sha256 = "23eada34d5f4b143402b6b4f36859b0c266a7c1ce9c87bdf08d77742e4aac81f";
   };
   kmod-dsa-rtl8366rb = {
     version = "6.18.44-r1";
@@ -1029,7 +1029,7 @@
       "kmod-dsa-realtek"
     ];
     provides = [ "kmod-dsa-rtl8366rb-any" ];
-    sha256 = "3afe265edf6b0b640f10b852cf273a72f4182bb973006773ceb58fe632f6cb94";
+    sha256 = "39ee903db8a4aa3338df5eb134a44d8c1d54425bcca4ac02687d34edf5f9bef7";
   };
   kmod-dsa-vsc73xx = {
     version = "6.18.44-r1";
@@ -1041,7 +1041,7 @@
       "kmod-phy-vitesse"
     ];
     provides = [ "kmod-dsa-vsc73xx-any" ];
-    sha256 = "ba76d1c9d55eaee743659bbed05eee77384c08df299c76522c1413be0b148841";
+    sha256 = "8ef5864fc3341aa6f23bce70680581868f8c02e447b133cc5a51710465b88f51";
   };
   kmod-dsa-vsc73xx-platform = {
     version = "6.18.44-r1";
@@ -1051,7 +1051,7 @@
       "kmod-dsa-vsc73xx"
     ];
     provides = [ "kmod-dsa-vsc73xx-platform-any" ];
-    sha256 = "2e969c034c9f5e58db95c4e62607c7d3ea6f525212e57717e5b4ae3069a8bfc4";
+    sha256 = "f925b090f801ba9ad256a615bbc9eaf8c37d1a36dcbc129fb3ee93b8448f5b49";
   };
   kmod-dsa-vsc73xx-spi = {
     version = "6.18.44-r1";
@@ -1061,14 +1061,14 @@
       "kmod-dsa-vsc73xx"
     ];
     provides = [ "kmod-dsa-vsc73xx-spi-any" ];
-    sha256 = "6eba337730c7bcf0ca4ae59a46d51f436688eb26fc2ac5750d6e416e94680631";
+    sha256 = "6cb21b38333f9d49ad6208c2a776b23a47402a80c0e1bd3ca2fd43e555a6f4fc";
   };
   kmod-dummy = {
     version = "6.18.44-r1";
     filename = "kmod-dummy-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-dummy-any" ];
-    sha256 = "71d307c2da13622141776eb09b8f5916cec7e5b86576688fd1a1f439eb2a11d9";
+    sha256 = "2824523cc60bd6a3e14c999bcec121ffc234470e50abf159176ffa780ff470f9";
   };
   kmod-ebtables = {
     version = "6.18.44-r1";
@@ -1078,7 +1078,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ebtables-any" ];
-    sha256 = "106d5e078eaae2787ee753b1dc0a53553af66e907764a7f8625b6d0a03a81bab";
+    sha256 = "72df8d568812ba1797c5ec10a797329f6b185bf1b7dcfb5be1a2dff2449eba06";
   };
   kmod-ebtables-ipv4 = {
     version = "6.18.44-r1";
@@ -1088,7 +1088,7 @@
       "kmod-ebtables"
     ];
     provides = [ "kmod-ebtables-ipv4-any" ];
-    sha256 = "592bf66de5bfa211384318ea72d946aaf065ea61866da47a639c049f57167551";
+    sha256 = "e9d5d88125c7e53c88cc3f5bf5ab62dfa01aa2afbd7316bd3204b45df748d93f";
   };
   kmod-ebtables-ipv6 = {
     version = "6.18.44-r1";
@@ -1098,7 +1098,7 @@
       "kmod-ebtables"
     ];
     provides = [ "kmod-ebtables-ipv6-any" ];
-    sha256 = "dea3e3d0c0823a9b214e3b89e4ab67d2a411c9de0d77821715ce6c790f727f6b";
+    sha256 = "1135c68b2300ad6b5b2dd5674952c0c2d4f918afc4f5df45c2984ef8be847ead";
   };
   kmod-ebtables-watchers = {
     version = "6.18.44-r1";
@@ -1108,14 +1108,14 @@
       "kmod-ebtables"
     ];
     provides = [ "kmod-ebtables-watchers-any" ];
-    sha256 = "9ff6c75901fda6156b8f4ed96612a340ff381e5ca9b536ef2687ec25734fce8b";
+    sha256 = "cf6cd3f161c856d09ff55928e0f9cfaa4e70f58dee613af18495199dced07e22";
   };
   kmod-eeprom-93cx6 = {
     version = "6.18.44-r1";
     filename = "kmod-eeprom-93cx6-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-eeprom-93cx6-any" ];
-    sha256 = "16f70be907141ec05af1def8a5be6d75e31b480cd603a78c6e3272b5a0873f70";
+    sha256 = "6da27ad991dc0f139bd2f8ee3dab73f6ad38c5069d14d4b466a87fa8a70e6b5d";
   };
   kmod-eeprom-at24 = {
     version = "6.18.44-r1";
@@ -1126,21 +1126,21 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-eeprom-at24-any" ];
-    sha256 = "e302eaf41f6d7dccbf7b76934d65efd69a50e2b8019d2c91c59fbc281d48823a";
+    sha256 = "354cee08f5fc474c2211755429627e0d1e59cc02f91119f4ee5412e351031573";
   };
   kmod-eeprom-at25 = {
     version = "6.18.44-r1";
     filename = "kmod-eeprom-at25-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-eeprom-at25-any" ];
-    sha256 = "f03a5abcab73d5d7aabc5f59ce848e02df270d0e39a3035868d09325c51fa644";
+    sha256 = "f60b93e3a6e069115d5384f126fbcfee097aff02d998e0cecbb0b0f9de82aa97";
   };
   kmod-enc28j60 = {
     version = "6.18.44-r1";
     filename = "kmod-enc28j60-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-enc28j60-any" ];
-    sha256 = "e6b2e92c096d599ca631622f024f4b9f7cc030f4e095ff9e06e424c8ce48aa53";
+    sha256 = "551ce3e2c436a5bf16e13f8e2b5a0c74ae93a46d356ae0095f594aca88ee7c4a";
   };
   kmod-ethoc = {
     version = "6.18.44-r1";
@@ -1150,7 +1150,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-ethoc-any" ];
-    sha256 = "6ce46c7a2c57f3d6c3ef3cfbd7d28074ee1c97e6b49695a328bca427fcc90afe";
+    sha256 = "f6e92019edc98be0e865d55ffc4bac435f5e89779094796a45bb6dc9d8d32a23";
   };
   kmod-fakelb = {
     version = "6.18.44-r1";
@@ -1160,7 +1160,7 @@
       "kmod-mac802154"
     ];
     provides = [ "kmod-fakelb-any" ];
-    sha256 = "2d597cddf069b8f66cd5dc27f35d0cff4d27d5da44c58a63d6ec8ac42d875ba1";
+    sha256 = "b99917200e6fde8bd47213c9cdc52813075213f620081ea5a88168e5d1e45c2e";
   };
   kmod-fixed-phy = {
     version = "6.18.44-r1";
@@ -1170,7 +1170,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-fixed-phy-any" ];
-    sha256 = "6cba09dfcee3a1d22882077463694ba8e03c85d0903aa60472454cf96b7b9217";
+    sha256 = "618bae398331e096b80695e3c6b3875728411c99de926593c9fe40a14b1dd03c";
   };
   kmod-fou = {
     version = "6.18.44-r1";
@@ -1182,7 +1182,7 @@
       "kmod-udptunnel6"
     ];
     provides = [ "kmod-fou-any" ];
-    sha256 = "d88b97d9a8c356480d6d3deee0ec967e51269f1e63c8e1e5c3701c9338b55717";
+    sha256 = "56c7c5393412337e7d8f1d75b33a0140a83ad6e18ef32b2eae8238ef600128d0";
   };
   kmod-fou6 = {
     version = "6.18.44-r1";
@@ -1193,7 +1193,7 @@
       "kmod-ip6-tunnel"
     ];
     provides = [ "kmod-fou6-any" ];
-    sha256 = "c9e41ec8ff30ae651e8c66cefab5c472ee1e6a8126fd01957705221932d29878";
+    sha256 = "e73f4fdda72d8e1014d7ae3881a8b540785c725b6a9ec97150f453f06154d254";
   };
   kmod-fs-9p = {
     version = "6.18.44-r1";
@@ -1204,14 +1204,14 @@
       "kmod-fs-netfs"
     ];
     provides = [ "kmod-fs-9p-any" ];
-    sha256 = "47a1a22e5570143e9f5db7f94fef5d21440f6ef6dc0384491d3ecf4f464237b7";
+    sha256 = "04f0c7b4634f21657492233a96db8e010f4a732b3baee029ca056a0bd1ce7dd2";
   };
   kmod-fs-autofs4 = {
     version = "6.18.44-r1";
     filename = "kmod-fs-autofs4-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-fs-autofs4-any" ];
-    sha256 = "e4532f0852a9047413f7f563b838b0b839b632127791630a4be7dc1cbed98278";
+    sha256 = "935ad23e5fa085938a2780f8286fca84be7397746c267caea9572f51fd46c0a5";
   };
   kmod-fs-btrfs = {
     version = "6.18.44-r1";
@@ -1228,7 +1228,7 @@
       "kmod-lib-zstd"
     ];
     provides = [ "kmod-fs-btrfs-any" ];
-    sha256 = "e4b0cc0a3232f53b81238b55096d51a3fefac43722f2d977583dcc8c38cc72ed";
+    sha256 = "3198b829de91a88afe4fd6847c15d54b021cb3d28635e3bedd796f86cfd1b83e";
   };
   kmod-fs-cachefiles = {
     version = "6.18.44-r1";
@@ -1238,7 +1238,7 @@
       "kmod-fs-netfs"
     ];
     provides = [ "kmod-fs-cachefiles-any" ];
-    sha256 = "1c9ea679e2fa88afbec8e87e64079f2c6c8938e6e48871ee593c4e29cb70b883";
+    sha256 = "a2084ea91bc3518246815db861c19e1f1b625ca35d7d1266b20f6f11d202ea2a";
   };
   kmod-fs-cifs = {
     version = "6.18.44-r1";
@@ -1261,14 +1261,14 @@
       "kmod-oid-registry"
     ];
     provides = [ "kmod-fs-cifs-any" ];
-    sha256 = "3ade9ec8cc294ac23840a92c8d8565b277a45a342bcdc8f01551f5c63e4431cc";
+    sha256 = "67bf2c208d354c1328da6fd7d7404371830083ab4d7b6a414f3abfe888745b40";
   };
   kmod-fs-configfs = {
     version = "6.18.44-r1";
     filename = "kmod-fs-configfs-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-fs-configfs-any" ];
-    sha256 = "be7d16055c7cca1c8adc65816a4f52a704d9a442b4bb9a0bc8ee6f2ead7287f6";
+    sha256 = "edbd648b14bf8e3a5d4b8b914cd3c37e3cfa6c7c9f10acfbfcb1630fe3ff7c60";
   };
   kmod-fs-cramfs = {
     version = "6.18.44-r1";
@@ -1278,7 +1278,7 @@
       "kmod-lib-zlib-inflate"
     ];
     provides = [ "kmod-fs-cramfs-any" ];
-    sha256 = "a1c1cf353bf4fa2ad4c6adfa8687f17ae44cb8e707f3e750270270f8903fa184";
+    sha256 = "1ce8f7b6d0d8c2283f17ce8aa5aa172645104870ddf6bcdba8acabfbea7275e7";
   };
   kmod-fs-exfat = {
     version = "6.18.44-r1";
@@ -1288,14 +1288,14 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-exfat-any" ];
-    sha256 = "a5c6fba32140d3b2a9c9f42d73da6aa06a224923c8a161a07c3d8e06b1ae361b";
+    sha256 = "92502ec9682d0301a659367ca6894959ca59045cbdecde82806495d15c881cfc";
   };
   kmod-fs-exportfs = {
     version = "6.18.44-r1";
     filename = "kmod-fs-exportfs-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-fs-exportfs-any" ];
-    sha256 = "0f072417e90ac05bbb03309e94caffda517f16b92b24b6ce521b4be80bce4490";
+    sha256 = "291f02d815678afa09ed64185f8865ddc663a58b3016f8b9aa048f476a7fe0b0";
   };
   kmod-fs-ext4 = {
     version = "6.18.44-r1";
@@ -1307,7 +1307,7 @@
       "kmod-lib-crc16"
     ];
     provides = [ "kmod-fs-ext4-any" ];
-    sha256 = "b685d74928d7c044fa45a26d1f90e44d4301e030b6a345a37be54d5bfd3ea61d";
+    sha256 = "427291160f7113bfeb4511439ef5c5fdb1132cc3358470e7dce772797e66d3d9";
   };
   kmod-fs-f2fs = {
     version = "6.18.44-r1";
@@ -1319,7 +1319,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-f2fs-any" ];
-    sha256 = "9d1ea1cb2d7b074c9c69f5b2897fa371349cf48cc6056766603dcc4dbeef5d49";
+    sha256 = "ddc63b81da644674d6587aba6bcaeea4f5159243e1b72cfa5bad885f2af7e1c0";
   };
   kmod-fs-hfs = {
     version = "6.18.44-r1";
@@ -1330,7 +1330,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-hfs-any" ];
-    sha256 = "e2851e218d36313fe66e0efac36a789f9ff1aea6eca095d4295268da83a0d86f";
+    sha256 = "00e6813a5625d623e804bd1a6bcd8592878e0639577f2eed0f894aca67ab144d";
   };
   kmod-fs-hfsplus = {
     version = "6.18.44-r1";
@@ -1342,7 +1342,7 @@
       "kmod-nls-utf8"
     ];
     provides = [ "kmod-fs-hfsplus-any" ];
-    sha256 = "574636566175a67f02c9ab186d9409f254f967dc977877daaa6b81a38e0edd7b";
+    sha256 = "479d8c07a506bac43fc6c4b62997c014874ac31c7244bc9cbdd1bf54eff3c81d";
   };
   kmod-fs-isofs = {
     version = "6.18.44-r1";
@@ -1354,7 +1354,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-isofs-any" ];
-    sha256 = "a069d15ecacb79c2c5b1de59049a1314a6fcac2d4327112a4156e51e23fe7baf";
+    sha256 = "9b1a5676bc5ec7098cd24f7e8c3da4f9997aa9e9b3396e57c3671641fb599746";
   };
   kmod-fs-jfs = {
     version = "6.18.44-r1";
@@ -1365,7 +1365,7 @@
       "kmod-nls-ucs2-utils"
     ];
     provides = [ "kmod-fs-jfs-any" ];
-    sha256 = "48653ba518a690764e7e921f5e7f9f9495c00b90978be971b0da762b24631eb1";
+    sha256 = "07ccedebddca30e77f4f627a3cabbfc50e70ca27e595cf16e60269ad48de1432";
   };
   kmod-fs-ksmbd = {
     version = "6.18.44-r1";
@@ -1389,14 +1389,14 @@
       "kmod-oid-registry"
     ];
     provides = [ "kmod-fs-ksmbd-any" ];
-    sha256 = "b6ebfcbfc8451d53de7c8a4c49a7d92a7204565f28c72871203c0117bc096a40";
+    sha256 = "510510cd530136b1e62d2e905f2c4eb73c2876231fcc25f5322ab43fdb287308";
   };
   kmod-fs-minix = {
     version = "6.18.44-r1";
     filename = "kmod-fs-minix-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-fs-minix-any" ];
-    sha256 = "02f9d3b6c94379e2c21c693761235938f01a1cc7a6c9573dee73e40912f449d5";
+    sha256 = "788b40d51764d81dadc45734eb20a4aa3c80f4d5dacfa3660f5b3d9e68b9ec8a";
   };
   kmod-fs-msdos = {
     version = "6.18.44-r1";
@@ -1407,14 +1407,14 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-msdos-any" ];
-    sha256 = "9b3a1233ce0463496b89238281755f5f1bbb7e5a0e09d54e51de380a30c0058f";
+    sha256 = "cbc872fc06b6fa3f720b2b50f2722d690a34d0fa233bf813837618e333cfb2a0";
   };
   kmod-fs-netfs = {
     version = "6.18.44-r1";
     filename = "kmod-fs-netfs-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-fs-netfs-any" ];
-    sha256 = "c75bcc97c08d7a59291de013100f004bc48a5b0b26b96123e49cca8b604bbc3e";
+    sha256 = "4eb37ad0fcb755f005af7a2f674f091bb08ccf9222f5244549f70d93d175ee9b";
   };
   kmod-fs-nfs = {
     version = "6.18.44-r1";
@@ -1425,7 +1425,7 @@
       "kmod-fs-nfs-common"
     ];
     provides = [ "kmod-fs-nfs-any" ];
-    sha256 = "184f63a320f22abfc07037850c8e411e396fd68eecee0be5b5668fc322c5d4e1";
+    sha256 = "e599f673f1b9edd075e5b0d0f871520056a1ac2050a42da1198fccc9b9369239";
   };
   kmod-fs-nfs-common = {
     version = "6.18.44-r1";
@@ -1435,7 +1435,7 @@
       "kmod-oid-registry"
     ];
     provides = [ "kmod-fs-nfs-common-any" ];
-    sha256 = "f017156e14bffda44f6a29a22cfd253ec0be08cb82da092069102c8bdd4cd429";
+    sha256 = "c811b5cd981194abcdeaaa577a3a0945601134f5c1cc7655181095d8fa6d31c7";
   };
   kmod-fs-nfs-common-rpcsec = {
     version = "6.18.44-r1";
@@ -1454,7 +1454,7 @@
       "kmod-fs-nfs-common"
     ];
     provides = [ "kmod-fs-nfs-common-rpcsec-any" ];
-    sha256 = "f769f1c6ac746a8fe491bb1507afe4539b10a25a432f7305fb6a564498e52fd2";
+    sha256 = "7867c1786ab8de030d78bfabca434583b9472d60243358d8723ccdefd9f6ca91";
   };
   kmod-fs-nfs-v3 = {
     version = "6.18.44-r1";
@@ -1464,7 +1464,7 @@
       "kmod-fs-nfs"
     ];
     provides = [ "kmod-fs-nfs-v3-any" ];
-    sha256 = "b9cf314eaf6dff54f80a75aec90992a0c28292b0ca5ca3ad894ef69e0f6b13b1";
+    sha256 = "172aa160e43d384f2ebd6c63eb9f78d3aca23a21e26b8f275c1052fb4a9332b2";
   };
   kmod-fs-nfs-v4 = {
     version = "6.18.44-r1";
@@ -1474,7 +1474,7 @@
       "kmod-fs-nfs"
     ];
     provides = [ "kmod-fs-nfs-v4-any" ];
-    sha256 = "55768a761a38c6a32620eb179403bba26ef1d88f564ff63feaa33028bf7713da";
+    sha256 = "f6ae2cd0069982eda7a80af951b0a0063bc9dcc5a3d27b0380ea575fe1668157";
   };
   kmod-fs-nfsd = {
     version = "6.18.44-r1";
@@ -1486,7 +1486,7 @@
       "kmod-fs-nfs-common-rpcsec"
     ];
     provides = [ "kmod-fs-nfsd-any" ];
-    sha256 = "47a0c05520f09b08411a3001c4c7c60af0ac1761a16e7aee8d89dc819af93874";
+    sha256 = "6c11b5494037d658ea716eb6be2d12417863a2efadbb371e77cf8e364cf2475e";
   };
   kmod-fs-nilfs2 = {
     version = "6.18.44-r1";
@@ -1496,7 +1496,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-nilfs2-any" ];
-    sha256 = "131a92534062c4601d48581b4e0d3fb1f46a1e53e7ff0c43c2d9cbc6ad70c17e";
+    sha256 = "7e0031ba334b203eee68d828ce56dab5385a53e757f9bfadff454995e78ab6d3";
   };
   kmod-fs-ntfs = {
     version = "6.18.44.2026.05.03~9e031cf4-r1";
@@ -1506,7 +1506,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-ntfs-any" ];
-    sha256 = "6b98da43caa0a4669e549a01c1264ec61f40619b48131166f7b93869deb0a81d";
+    sha256 = "c6e7f75bf092eb339b6d991b075b1ce09ad47fa99002292f56781ec6a18b62ed";
   };
   kmod-fs-ntfs3 = {
     version = "6.18.44-r1";
@@ -1516,14 +1516,14 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-ntfs3-any" ];
-    sha256 = "2bc7df556fd423d197667f1f4de819ad4119268a1ce7cf46522b9afeb5320f16";
+    sha256 = "5e3cdde3eea066619e1fa6b979e72fcd72f6dc5c24eecc9b65e34493995f05a6";
   };
   kmod-fs-reiserfs = {
     version = "6.18.44-r1";
     filename = "kmod-fs-reiserfs-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-fs-reiserfs-any" ];
-    sha256 = "eda52f44fd983c053538bcb85a72d36574d0ed8ea36e4a71e6d54aa815bd17f7";
+    sha256 = "a8080955953567b33625b97aee2481a57fcbea62c9c25d4b6e532d9e9a2b223b";
   };
   kmod-fs-smbfs-common = {
     version = "6.18.44-r1";
@@ -1534,14 +1534,14 @@
       "kmod-nls-ucs2-utils"
     ];
     provides = [ "kmod-fs-smbfs-common-any" ];
-    sha256 = "836351ccb32e99b4ece0b59ddedb454372ec02eb1fa73c1ca5fbb0c6b2218fe0";
+    sha256 = "e7c371beede3650b34ec3b56baf54b7cb0ad8e5e79efa0bdf4c448a4a106ebb9";
   };
   kmod-fs-squashfs = {
     version = "6.18.44-r1";
     filename = "kmod-fs-squashfs-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-fs-squashfs-any" ];
-    sha256 = "65aed668138ce02cd85730db7f9e16ce9f05b6b27859a11a8c50f1062b4a274b";
+    sha256 = "18ca815e7b59c12fb2b694d7a64f1e6ea19805999eaeaad57e04c7b59afe244c";
   };
   kmod-fs-udf = {
     version = "6.18.44-r1";
@@ -1553,7 +1553,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-fs-udf-any" ];
-    sha256 = "3bc49ec5bbcc604b61f1b37d743ca6180d547f2e44df799a68cb88a390b5ae75";
+    sha256 = "954f9af747c1d6b91098954ffaa83679f17310981988143f451f147cebb25839";
   };
   kmod-fs-vfat = {
     version = "6.18.44-r1";
@@ -1566,7 +1566,7 @@
       "kmod-nls-utf8"
     ];
     provides = [ "kmod-fs-vfat-any" ];
-    sha256 = "06bf3255a1d9b33b4ace0aad5725d73ed8a5b3c5cfde45524d003b54440401fa";
+    sha256 = "56b0197b29148e82bd37b9923e579df2cf6f01fdae4a2cc25d0fe604dc5418a2";
   };
   kmod-fs-xfs = {
     version = "6.18.44-r1";
@@ -1576,14 +1576,14 @@
       "kmod-fs-exportfs"
     ];
     provides = [ "kmod-fs-xfs-any" ];
-    sha256 = "f1389e68a91d6693ea06ae6c3493a5dc75364e4af44942f0ab9553e8ff2538c6";
+    sha256 = "ba2905aa2769743d105641cd7a9393b6d38315bf866e29f3a054c059e9d6b36a";
   };
   kmod-fuse = {
     version = "6.18.44-r1";
     filename = "kmod-fuse-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-fuse-any" ];
-    sha256 = "2c3bd8d9430d9a0e0414fcb5665188dc60dd0588aebf05a9186d133ec28d7c2f";
+    sha256 = "9b5917b25244c9aa3892af1389a6459523016c4f3ad0debaefefd981f714a55f";
   };
   kmod-geneve = {
     version = "6.18.44-r1";
@@ -1595,14 +1595,14 @@
       "kmod-udptunnel6"
     ];
     provides = [ "kmod-geneve-any" ];
-    sha256 = "89d5bcd7fd8c8a90332586c7608a644eb334363060c959a254a59d580fb4b00f";
+    sha256 = "6ef56f1bc14095c1e7bc268c4bb57ef12db8a4fc1cce013a7c0f86f8e055531b";
   };
   kmod-google-firmware = {
     version = "6.18.44-r1";
     filename = "kmod-google-firmware-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-google-firmware-any" ];
-    sha256 = "37872d38cfda9f274ec71ee6ecfff16c7ee8c17d198de0e7d76f98ce8e79d5f3";
+    sha256 = "fa876815dd7efe249e72b8a7466d8fd56a9a7ad036d5d698ee910c9188ed282a";
   };
   kmod-gpio-beeper = {
     version = "6.18.44-r1";
@@ -1612,14 +1612,14 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-gpio-beeper-any" ];
-    sha256 = "f8698e9e5238db77cd27018b7dd749b65439bc704ec0967c2b0562c2950db253";
+    sha256 = "5a8a2eacb9971f9aa9161c9f830b2beeb5f87b7ab68c675401b1d8ba1002d36c";
   };
   kmod-gpio-button-hotplug = {
     version = "6.18.44-r6";
     filename = "kmod-gpio-button-hotplug-6.18.44-r6.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-gpio-button-hotplug-any" ];
-    sha256 = "5f94c4e73743ae84df42ac849b737af3a7e5808ba8ba9adbdae285fb94ad6a7a";
+    sha256 = "2c7c00406e408cc48c6556d6151966838e4c7d14d6d089cf2f399c011a730960";
   };
   kmod-gpio-line-mux = {
     version = "6.18.44-r1";
@@ -1629,14 +1629,14 @@
       "kmod-mux-core"
     ];
     provides = [ "kmod-gpio-line-mux-any" ];
-    sha256 = "c0437930d403c1764fda665d34b507c47ad5f32ea5cd1db1ccf9f9c62769c908";
+    sha256 = "ebb73df9e07633e5a0011aba807e3f7e2c2e672eaa70f7d60ae1352f8c6043c1";
   };
   kmod-gpio-nxp-74hc164 = {
     version = "6.18.44-r1";
     filename = "kmod-gpio-nxp-74hc164-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-gpio-nxp-74hc164-any" ];
-    sha256 = "18eaca529100f0f465ec40d6f9ee72d702b132bacd58f244708413ae0748c466";
+    sha256 = "760343c322d645a6c007a3351fa03f779430b8333b8f5136bcc41c9364cf79eb";
   };
   kmod-gpio-pca953x = {
     version = "6.18.44-r1";
@@ -1647,7 +1647,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-gpio-pca953x-any" ];
-    sha256 = "b4bc002c67ec70dc141c8c9f2d180b17a28b3dc1d97c92eab181d2a2ed1d23c7";
+    sha256 = "583c492ca77f61b35ceb363a88741c6a41be4f8acb7b49276c545edfc40b5060";
   };
   kmod-gpio-pcf857x = {
     version = "6.18.44-r1";
@@ -1657,7 +1657,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-gpio-pcf857x-any" ];
-    sha256 = "ec63c6e898d9c8b40f9f7f1eb6182eb8c1b4330d5d065554d6f10d6f631c42be";
+    sha256 = "f67fc74e1936bcecf35942e226e41250a60a1d498036a89e27c86e9727b4bb14";
   };
   kmod-gre = {
     version = "6.18.44-r1";
@@ -1667,7 +1667,7 @@
       "kmod-iptunnel"
     ];
     provides = [ "kmod-gre-any" ];
-    sha256 = "6fc8b92c55617145e0e848696a4451c5644b2c434a256444e842eda80b164f4d";
+    sha256 = "41b182af5eef36e85839f973b12bafb134028f1faf3766634ad9d0f662288f41";
   };
   kmod-gre6 = {
     version = "6.18.44-r1";
@@ -1679,7 +1679,7 @@
       "kmod-iptunnel"
     ];
     provides = [ "kmod-gre6-any" ];
-    sha256 = "d3d25c15abaf46f04341b279eb9e950744282461f7c5b70280bf56ed4ae6592a";
+    sha256 = "521bc616775572b9ef741848b89a8cc9fd07f4a66c161e2a08b990f0763be1f4";
   };
   kmod-hasivo-mcu-sensor = {
     version = "6.18.44-r1";
@@ -1689,7 +1689,7 @@
       "kmod-mfd-hasivo-stc8"
     ];
     provides = [ "kmod-hasivo-mcu-sensor-any" ];
-    sha256 = "a5a96ca909d6672d12b157f84673dd0bfa3017a626e621499752ac6afc2bb189";
+    sha256 = "74bf3a3b1a6f3ab22a328e1558b3385dd3d646bed6fe2378da9ee2abf663f4d1";
   };
   kmod-hasivo-mcu-wdt = {
     version = "6.18.44-r1";
@@ -1699,7 +1699,7 @@
       "kmod-mfd-hasivo-stc8"
     ];
     provides = [ "kmod-hasivo-mcu-wdt-any" ];
-    sha256 = "d486781277bf796831f57fb5e66f4b41c4923ed65c29546316a2196f7cc6a8bb";
+    sha256 = "9f9b3dd483f2001693fd8516b1ebc78ad29e30b3e5dc1adb5a75905213aa9a53";
   };
   kmod-hci-uart = {
     version = "6.18.44-r1";
@@ -1709,7 +1709,7 @@
       "kmod-bluetooth"
     ];
     provides = [ "kmod-hci-uart-any" ];
-    sha256 = "eed2849e311d6ad6b9526dfbd1b5c45d6a70c92a6e08747a10c1f9ed12eb5891";
+    sha256 = "776b67168685eefd81688c150142ed0e66d4854dfc958ccac9119a5ac7244a7f";
   };
   kmod-hid = {
     version = "6.18.44-r1";
@@ -1720,7 +1720,7 @@
       "kmod-input-evdev"
     ];
     provides = [ "kmod-hid-any" ];
-    sha256 = "c1a3542138f39d3af46b1f6be3985f4f8eb6eb03b5b567bf341f796d3ee8e725";
+    sha256 = "ea11fd026d05616011a0171bd3e81a4d4d96404bd294458d25f8a90ab5dcbb32";
   };
   kmod-hid-alps = {
     version = "6.18.44-r1";
@@ -1730,7 +1730,7 @@
       "kmod-hid"
     ];
     provides = [ "kmod-hid-alps-any" ];
-    sha256 = "f43198e94efa74cf3f08b3e75e80c2ba871572650c1fda4e8df566f5121809c3";
+    sha256 = "f9d9a5e6cc5b1c7e3cc24d8742639f9764113fbf2a656f7447a3832e97b49e1d";
   };
   kmod-hid-generic = {
     version = "6.18.44-r1";
@@ -1740,7 +1740,7 @@
       "kmod-hid"
     ];
     provides = [ "kmod-hid-generic-any" ];
-    sha256 = "6ccf4597e2839058c4fea24846ec33707b679c7ed677436ebe7ee8b61d8a0720";
+    sha256 = "9b4e07a72f54a8fab1e1842d5bb28ade957b914b01aa5d0d38819648747ee3dd";
   };
   kmod-hwmon-ad7418 = {
     version = "6.18.44-r1";
@@ -1752,7 +1752,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-hwmon-ad7418-any" ];
-    sha256 = "a1b297e8e480c86e0cfbab932f0221ae64b3d91f6fad60fb9874e159ea89d9b0";
+    sha256 = "51feb5bf7f5df627a15985566e69d9451bcf471f0ccab601e4cf0a492ab3b842";
   };
   kmod-hwmon-adcxx = {
     version = "6.18.44-r1";
@@ -1762,7 +1762,7 @@
       "kmod-hwmon-core"
     ];
     provides = [ "kmod-hwmon-adcxx-any" ];
-    sha256 = "4a7e1918fce7bd9be3c02f17bb2c7c820d339a5652331382a8c485710a1d1469";
+    sha256 = "1beab11b796b69b762260cd333d75656d71c4f1f676976061449d2db43db7bda";
   };
   kmod-hwmon-adt7410 = {
     version = "6.18.44-r1";
@@ -1774,7 +1774,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-hwmon-adt7410-any" ];
-    sha256 = "b3752b134af65089985720cff2b0a28fed9a7d589ae3c039141f54ad42c5781d";
+    sha256 = "d981d79fe4954b7540b6843d1a8d76b1b046f8f68aec732fd1e97b0cea408fe2";
   };
   kmod-hwmon-adt7470 = {
     version = "6.18.44-r1";
@@ -1786,7 +1786,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-adt7470-any" ];
-    sha256 = "acc8387d56d8691f1092e52646556324d315bec29ed31f44628d2af4ffab8446";
+    sha256 = "27e4ccae17727aade0c45e06a8034aa56e3ada9fc38f5837d54509113cb7185d";
   };
   kmod-hwmon-adt7475 = {
     version = "6.18.44-r1";
@@ -1798,7 +1798,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-adt7475-any" ];
-    sha256 = "cd11246fcd69600066fddc6169fcfc2a8b0fd7c25a636eb40bccb897697a3889";
+    sha256 = "9d126cdd88fc7880ffe1a9572f9a99cd67341599fafe4a77ced55f7ddd32a6f8";
   };
   kmod-hwmon-core = {
     version = "6.18.44-r1";
@@ -1808,7 +1808,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-core-any" ];
-    sha256 = "c90bac8e27c1d9e61965dac2895b5404937278e589815e52c2ed57df73717039";
+    sha256 = "0018140840575b5d11a3335fefedde401c40edf0268e65c8e99d7ccb31459bb6";
   };
   kmod-hwmon-dme1737 = {
     version = "6.18.44-r1";
@@ -1820,7 +1820,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-dme1737-any" ];
-    sha256 = "da50ccf650cbef34beab5be5a9c13204c6f37011e5a81d267917aebb04ce51e3";
+    sha256 = "e6182807fb737e29e37b617d401543d1dde2adcf02c1aebc6ffae1e18a10a5b4";
   };
   kmod-hwmon-emc2305 = {
     version = "6.18.44-r1";
@@ -1833,7 +1833,7 @@
       "kmod-thermal"
     ];
     provides = [ "kmod-hwmon-emc2305-any" ];
-    sha256 = "df054f1b81fb167245122c9be069aac6385b6dbbc742431a1e305bc5c9e1a1ad";
+    sha256 = "a6161b0f6eb03ed4d42f2bb646499ac01b4d6c0c4327a5279fb1ce0d13c7022c";
   };
   kmod-hwmon-g762 = {
     version = "6.18.44-r1";
@@ -1844,7 +1844,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-g762-any" ];
-    sha256 = "08a2d8b0af12cbc0f5852151d774f514a17c0d788e42b14944255a9bcbc1c21f";
+    sha256 = "dea6658b44813aaf62ade303b2f44341908255d041dd3b12a4601572d990a275";
   };
   kmod-hwmon-gpiofan = {
     version = "6.18.44-r1";
@@ -1856,7 +1856,7 @@
       "kmod-thermal"
     ];
     provides = [ "kmod-hwmon-gpiofan-any" ];
-    sha256 = "d8300041ed3fa552ff14d2a1f8d9cdf3b0fdd6a751ce70d827815c33811e35ce";
+    sha256 = "a453c871fb95b273741c72aba97b5a1b43a42c2915fda8e5fc7f8c7216393fe3";
   };
   kmod-hwmon-gsc = {
     version = "6.18.44-r1";
@@ -1868,7 +1868,7 @@
       "kmod-mfd"
     ];
     provides = [ "kmod-hwmon-gsc-any" ];
-    sha256 = "bb92fe4388380584a0ea99ffe195cef49f3672558e0bb0af675059ef026a4a71";
+    sha256 = "7563b484376a3078a39b73e962f24428d30c0fa5532e4e77dc3ffaaa8372f319";
   };
   kmod-hwmon-ina209 = {
     version = "6.18.44-r1";
@@ -1879,7 +1879,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-ina209-any" ];
-    sha256 = "2cdeaad717446e9d384ce2dc1e0090ca2e98e8f57440776943528aa5562d6a6e";
+    sha256 = "7ee236ab855bff74937be8ab52f21e0c48e49850a1c9bb1a7855b434fe83e61a";
   };
   kmod-hwmon-ina2xx = {
     version = "6.18.44-r1";
@@ -1891,7 +1891,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-ina2xx-any" ];
-    sha256 = "cdb89943415234e6e56bcccb4c470ab31369819703365a18bfea1c96f6fe1269";
+    sha256 = "c6e7fe266ff84a08dc05174a3e7bde0ac90bf73f28571c8c7e60fff8040cf9b7";
   };
   kmod-hwmon-ina3221 = {
     version = "6.18.44-r1";
@@ -1903,7 +1903,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-ina3221-any" ];
-    sha256 = "d89b05152f75210bc32ffe760e30217bf2f07648f39402768fd9542dfb1fa507";
+    sha256 = "b8e72fbd7d295c9d8514e8bedc2d214dec3fb45276272019d2aa1d539c8b8dc1";
   };
   kmod-hwmon-it87 = {
     version = "6.18.44-r1";
@@ -1916,7 +1916,7 @@
       "kmod-thermal"
     ];
     provides = [ "kmod-hwmon-it87-any" ];
-    sha256 = "154715532a1705147589c25914081156617b195fb3db852f9c82f398d7da4604";
+    sha256 = "dff2cdea3a50291a3bfafea6e9b9c6d1c71d082ebf912f12e5b20e42635e1a40";
   };
   kmod-hwmon-jc42 = {
     version = "6.18.44-r1";
@@ -1928,7 +1928,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-jc42-any" ];
-    sha256 = "05a686aa71068890ae5665d39066d96617f5ddd1079173a7feb0cf547c383f95";
+    sha256 = "d3788d97a379c75e185395b7d9b8a0473bd8e40159183f3e0402f28e6e7e4101";
   };
   kmod-hwmon-lm63 = {
     version = "6.18.44-r1";
@@ -1940,7 +1940,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-lm63-any" ];
-    sha256 = "2fcbf960bf62c58a9e8f6e6e3179fcec8d880cbcd120151f3e2e95cfd3d0cbd5";
+    sha256 = "78945571d9086e2faf9f307d43d3edd25c09a677d51e482184b46507893646ff";
   };
   kmod-hwmon-lm70 = {
     version = "6.18.44-r1";
@@ -1950,7 +1950,7 @@
       "kmod-hwmon-core"
     ];
     provides = [ "kmod-hwmon-lm70-any" ];
-    sha256 = "a41b1e4c81796ddcb9a6cf44c5c7f461319b5eb65acda800b4f443ae28fcd62d";
+    sha256 = "a3c28b2822bd27699e99ea1164a05fdf9bcf18caeb082d3d7889d6900f549af2";
   };
   kmod-hwmon-lm75 = {
     version = "6.18.44-r1";
@@ -1963,7 +1963,7 @@
       "kmod-thermal"
     ];
     provides = [ "kmod-hwmon-lm75-any" ];
-    sha256 = "aa59aef0c7258fdabcf527d29a9d890257ba276c6449065b44ec27034e9a2c42";
+    sha256 = "e5ef1b086e75a37d6468f627d7ee6ee6979f298da3f0be352238782fdab2a947";
   };
   kmod-hwmon-lm77 = {
     version = "6.18.44-r1";
@@ -1974,7 +1974,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-lm77-any" ];
-    sha256 = "a18f5a086a021668e3b27973493d9d8abeaabc5eb0e5189a284dd33777405d89";
+    sha256 = "19582438958a4199d2729f35c5bffd3785ea0643a5419df1111e6436377da91d";
   };
   kmod-hwmon-lm85 = {
     version = "6.18.44-r1";
@@ -1986,7 +1986,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-lm85-any" ];
-    sha256 = "a7e967165d57b9c426aa2062b2061417e640ee4700112381c63105eee7eaab84";
+    sha256 = "9dc963964d85b45e549129174a3f6e0ae3d91cddb3f5b18dc934cd4948c29ba4";
   };
   kmod-hwmon-lm90 = {
     version = "6.18.44-r1";
@@ -1997,7 +1997,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-lm90-any" ];
-    sha256 = "77d9e5a07b00728546c2228cf596335b077c84052d3fbfe7421101fa2bc95857";
+    sha256 = "93cdd5244f6ae918da50dc1a922f14319dd1d7e695cd8b684c0b61d06694055a";
   };
   kmod-hwmon-lm92 = {
     version = "6.18.44-r1";
@@ -2009,7 +2009,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-hwmon-lm92-any" ];
-    sha256 = "9fb9b94b006637ea8347fff09469b67880fea625c141475ed5cbb0cea68335e3";
+    sha256 = "154c1525c7227f5481e76d6c464bd1a0479ee3f2f30d50bb581d766a28773025";
   };
   kmod-hwmon-lm95241 = {
     version = "6.18.44-r1";
@@ -2020,7 +2020,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-lm95241-any" ];
-    sha256 = "13b6f06a5dd05535428e4a67d459ea91fad84b7cb88537872bdbbb87c4a7dcca";
+    sha256 = "b09efe3b347e9a265e793028efab6e633b258a3965c33c8285c0f73ccf377afc";
   };
   kmod-hwmon-ltc4151 = {
     version = "6.18.44-r1";
@@ -2031,7 +2031,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-ltc4151-any" ];
-    sha256 = "777d91c583c8aa138d57e69a582f228ec5602ed39aadb09298d0530feb29fb2f";
+    sha256 = "7fcc4878236be4218f06d206d6a8216e6d59dcdc410d613d41db5b300dc538cb";
   };
   kmod-hwmon-max6697 = {
     version = "6.18.44-r1";
@@ -2043,7 +2043,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-max6697-any" ];
-    sha256 = "10ec454f6216cea9810b66f48f262ad0acbd2cf50ed6ce93c712b4c8c8bc7749";
+    sha256 = "751cfe4a23fd4341a39817f4b1397730763e3ebedd6e89fe441ef5e75240a0f3";
   };
   kmod-hwmon-mcp3021 = {
     version = "6.18.44-r1";
@@ -2054,7 +2054,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-mcp3021-any" ];
-    sha256 = "9ee3062fcd4b90f4c5d2f8e3328a0dc1b9cd9c5223b1be5047f16a69b0299df8";
+    sha256 = "95acaf31e38fa704a3d2d87eac67ee72d4c3489965ef0007581f33498035c850";
   };
   kmod-hwmon-nct7802 = {
     version = "6.18.44-r1";
@@ -2065,7 +2065,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-nct7802-any" ];
-    sha256 = "0ef20dd8a0b34ddc4aa5984f3085096e2980290e2d95fc6169d28cf021af37d1";
+    sha256 = "89830df496126532ee2c289eeaaf82d2f192497d1b4ecdb539e301f52d9eb6f0";
   };
   kmod-hwmon-sch5627 = {
     version = "6.18.44-r1";
@@ -2077,7 +2077,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-hwmon-sch5627-any" ];
-    sha256 = "921cf39d38bfb9d5b2dfa0399a08df00e48b28d88a9a7c6d9b56940a0f255b73";
+    sha256 = "a7eabe72aa44db3b7acd748ec8c1a5ba45b8753c54c5d89cb5665b95330c8615";
   };
   kmod-hwmon-sht21 = {
     version = "6.18.44-r1";
@@ -2088,7 +2088,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-sht21-any" ];
-    sha256 = "182a6231e647b2d9cb504b76d46a24327e36e9894652641c83b30df3bcf99046";
+    sha256 = "03a856809c44a67a017a82a0b03a5cbfeaae63d43fbcac5beaa86e85cc2c984e";
   };
   kmod-hwmon-sht3x = {
     version = "6.18.44-r1";
@@ -2100,7 +2100,7 @@
       "kmod-lib-crc8"
     ];
     provides = [ "kmod-hwmon-sht3x-any" ];
-    sha256 = "beaeb506f0a5542182cfa663ea9005220ecd1fff84b881f279e74e80ae40379e";
+    sha256 = "e55a3cd18f63342d16cb0548d9ad29fec7595a3c7b71cb93ff1cf1dda3768adf";
   };
   kmod-hwmon-tc654 = {
     version = "6.18.44-r1";
@@ -2111,7 +2111,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-tc654-any" ];
-    sha256 = "f9c503c7b4d216a2588fd42d54525a189e710cc08725e58bf1af9e40649c8107";
+    sha256 = "e628c4036913b2632c43bc9744876d2606e8893f4cddad298c715e040ed63472";
   };
   kmod-hwmon-tmp102 = {
     version = "6.18.44-r1";
@@ -2124,7 +2124,7 @@
       "kmod-thermal"
     ];
     provides = [ "kmod-hwmon-tmp102-any" ];
-    sha256 = "96a760fa017dc699c5f590d30f2e6a78780a8d69c70b77ffb0b62a0987a41971";
+    sha256 = "aa3cdff42e257addb4dbd77aa188b80c54a251bb2eeeb21e013f709768a0b8aa";
   };
   kmod-hwmon-tmp103 = {
     version = "6.18.44-r1";
@@ -2136,7 +2136,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-tmp103-any" ];
-    sha256 = "e9622c8cb9d1e3d9aa973c50843b1f33135639114c5bcea6f5e188f192463955";
+    sha256 = "3b48b3d18efa4182578a1c714c7a4f2614d900f89578eae0c8b191a00147ed62";
   };
   kmod-hwmon-tmp421 = {
     version = "6.18.44-r1";
@@ -2147,7 +2147,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-tmp421-any" ];
-    sha256 = "bc368e543cf55ed67c67ee02fb307775b10e6339933f37e2bd4f11497b136c32";
+    sha256 = "95251e5420acf06c060c9150bf4a3a7cdb3b1d7200f67ace38b5d992868395e3";
   };
   kmod-hwmon-tps23861 = {
     version = "6.18.44-r1";
@@ -2159,7 +2159,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-hwmon-tps23861-any" ];
-    sha256 = "926c8ec8476f45e29c25b8cb2dbe7ca3e6eae6dc0f87288220a63e2941303f72";
+    sha256 = "90ff657e57f821b8cf774ff5cdad68764510043375ef3ba7ad365fab75b9db7e";
   };
   kmod-hwmon-vid = {
     version = "6.18.44-r1";
@@ -2169,7 +2169,7 @@
       "kmod-hwmon-core"
     ];
     provides = [ "kmod-hwmon-vid-any" ];
-    sha256 = "d600bbb3d84d2308870720521e01dc835ca060c20734501b4e88ec303f362b2d";
+    sha256 = "53976794feae930a1375f7e0f1b7ce7d798ccab1a9afdf85494c9c9f028c016e";
   };
   kmod-hwmon-w83793 = {
     version = "6.18.44-r1";
@@ -2181,7 +2181,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-hwmon-w83793-any" ];
-    sha256 = "67e687069ec9630513efb8b8a1223b8eb56bc6534d67d5d1f735ea74a856c872";
+    sha256 = "d23060b4f82dcb75e8140e238549bbcdb906de7a3fc697a00f868589b61ff35d";
   };
   kmod-i2c-algo-bit = {
     version = "6.18.44-r1";
@@ -2191,7 +2191,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-i2c-algo-bit-any" ];
-    sha256 = "00cb3d44feb467692d19e1dd83ed4556daad12553190469f35859a5f79413a96";
+    sha256 = "640f1a1aa89c6cb47cef35c356e636c7868a0d4e63fcef8805096177e187e5a2";
   };
   kmod-i2c-algo-pca = {
     version = "6.18.44-r1";
@@ -2201,7 +2201,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-i2c-algo-pca-any" ];
-    sha256 = "f3aa4ed0dbc3afffe89427f6788939e17a0aef6ee43e3d52126f64cfe9dec892";
+    sha256 = "02a84c9d5a0d0d72bdbe83b5805b961ea8857f03a759de2403010cbb817e1d1d";
   };
   kmod-i2c-algo-pcf = {
     version = "6.18.44-r1";
@@ -2211,14 +2211,14 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-i2c-algo-pcf-any" ];
-    sha256 = "3000097162151c01d54c2b6f60b330d7be3555bdfb0a29d2d63ddddfc3106e93";
+    sha256 = "336459af4948fe78884daa3161ee84c5c6219b6ef21f69294382531698a2cb72";
   };
   kmod-i2c-core = {
     version = "6.18.44-r1";
     filename = "kmod-i2c-core-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-i2c-core-any" ];
-    sha256 = "449120e0afd29bec526d86f4d81b193e69ffc84fd8b558d8ee6b84ef3a3277b0";
+    sha256 = "dc028bf7de52fdbef893e4fd3daeae864a54d2e33014db04f2f927b54356bb4d";
   };
   kmod-i2c-designware-core = {
     version = "6.18.44-r1";
@@ -2229,7 +2229,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-i2c-designware-core-any" ];
-    sha256 = "925a0a2847075cfb49883b4a774d16ac10269115634462169ca35740d21037a2";
+    sha256 = "c12c308805fc0f57c924458de81d0d130472ff2be45cc0344db0c12088e78f88";
   };
   kmod-i2c-designware-platform = {
     version = "6.18.44-r1";
@@ -2239,7 +2239,7 @@
       "kmod-i2c-designware-core"
     ];
     provides = [ "kmod-i2c-designware-platform-any" ];
-    sha256 = "a3aae0152fc12f1caaa5e607ba7c184f4c18a9a484d12d877e9b618917a83318";
+    sha256 = "9b9a6e25e35b1335e04f5d410801e0d6802b42ab9cef18e0f3848b2e5a54f442";
   };
   kmod-i2c-gpio = {
     version = "6.18.44-r1";
@@ -2249,7 +2249,7 @@
       "kmod-i2c-algo-bit"
     ];
     provides = [ "kmod-i2c-gpio-any" ];
-    sha256 = "af6740217e42dc9c514968f8c896b176f643b01f34d9a91efdb668ed7c4e6fa5";
+    sha256 = "2bf814eb4b125274bc4190b9cb355067e93637fac446f221b9bcacd44fda9380";
   };
   kmod-i2c-mux = {
     version = "6.18.44-r1";
@@ -2259,7 +2259,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-i2c-mux-any" ];
-    sha256 = "09deeec052106ef55f66c51d7aafbd10a236e61f0642a246d0477fe51ca9d5e0";
+    sha256 = "49ae3cfc72d4831e44a74fd108c1b75767ad879f4e3d455df3f4c1172f89ff1e";
   };
   kmod-i2c-mux-gpio = {
     version = "6.18.44-r1";
@@ -2269,7 +2269,7 @@
       "kmod-i2c-mux"
     ];
     provides = [ "kmod-i2c-mux-gpio-any" ];
-    sha256 = "283ed06b5250ae23736f1819797041169be138a52ca39942607be1fe9ca96783";
+    sha256 = "fbb99d74acf1364eb0f5ac7cd6307e44b270b945431a04d26f6df9533c300f45";
   };
   kmod-i2c-mux-pca9541 = {
     version = "6.18.44-r1";
@@ -2279,7 +2279,7 @@
       "kmod-i2c-mux"
     ];
     provides = [ "kmod-i2c-mux-pca9541-any" ];
-    sha256 = "75bbd879fe6d0e0c7780218e9f034ce05de9ae98d902de5575219dd97b2cdef9";
+    sha256 = "fab13244f0109dbe861048b1350467e64cab76b3ca3086d9b332c85222abdf6c";
   };
   kmod-i2c-mux-pca954x = {
     version = "6.18.44-r1";
@@ -2289,7 +2289,7 @@
       "kmod-i2c-mux"
     ];
     provides = [ "kmod-i2c-mux-pca954x-any" ];
-    sha256 = "bd99788634dda4e79cbc72b4e32054e4c1aff2ea5d519043a89a7b607151ba85";
+    sha256 = "1b56b1f1f228c8bdced763940c68640cf57901a27b55a8cdf6804b2167b6425d";
   };
   kmod-i2c-mux-pinctrl = {
     version = "6.18.44-r1";
@@ -2299,7 +2299,7 @@
       "kmod-i2c-mux"
     ];
     provides = [ "kmod-i2c-mux-pinctrl-any" ];
-    sha256 = "3d57ed96c899c73f0f484fe9ff0f58a68aa493aa7fef6c4a58515970b2430473";
+    sha256 = "5a98269734e1562badeeb06771670f62a0e6750a3a19989fc840a90cf96047c8";
   };
   kmod-i2c-mux-reg = {
     version = "6.18.44-r1";
@@ -2309,7 +2309,7 @@
       "kmod-i2c-mux"
     ];
     provides = [ "kmod-i2c-mux-reg-any" ];
-    sha256 = "517f9fdcbad9b359bdf352fa1fd7eeec2215044b2c57b5bbe76438890845f3e8";
+    sha256 = "11a1adcb7f0974ab6b4c3ae2213d22a84a5ac0c664eefb628d468fcdda25e8cd";
   };
   kmod-i2c-pxa = {
     version = "6.18.44-r1";
@@ -2319,7 +2319,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-i2c-pxa-any" ];
-    sha256 = "3c51523019e1e9934cae62d76f2065cb0c7b637c94cdd607dca2199c9f6f834f";
+    sha256 = "c64a8cac06433ae94601a6fd0b7ae676a7a8db4c81d4323ab1a0affa85510e81";
   };
   kmod-i2c-smbus = {
     version = "6.18.44-r1";
@@ -2329,14 +2329,14 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-i2c-smbus-any" ];
-    sha256 = "193b735e0351b81f0b3e862ab4f75b69eb4f1f8be658dd5a94c425eb43625cb9";
+    sha256 = "fdf20e7f9306700a44b70e44c96d820145bf9bf387cdfdeb5b004217a29278ed";
   };
   kmod-ieee802154 = {
     version = "6.18.44-r1";
     filename = "kmod-ieee802154-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ieee802154-any" ];
-    sha256 = "7d11e7dc840cd514c34a697406be0d45764d74327434fec907e277e0329391fb";
+    sha256 = "ad993323a55c19ce2d1ebc228a00568ef928fa36bce456b7ca1451a6d70f72ec";
   };
   kmod-ieee802154-6lowpan = {
     version = "6.18.44-r1";
@@ -2347,14 +2347,14 @@
       "kmod-ieee802154"
     ];
     provides = [ "kmod-ieee802154-6lowpan-any" ];
-    sha256 = "1d2f25d29aa42b13e3fd9c5be9f9c952a04a3b0f64e73568695fd903906b2ce7";
+    sha256 = "c60fb66deeb932a61e715bcde39c3b97f1653d3022e93edee7983c303ff93ce4";
   };
   kmod-ifb = {
     version = "6.18.44-r1";
     filename = "kmod-ifb-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ifb-any" ];
-    sha256 = "73329e12f280661f697c2697513cd41e07abe64782bd7868a80699a9e645a495";
+    sha256 = "cdefaadb5a89ec5e610418071548143a5dd0a3124b66330688f9cbe44ae23928";
   };
   kmod-iio-ad7405 = {
     version = "6.18.44-r1";
@@ -2365,7 +2365,7 @@
       "kmod-industrialio-backend"
     ];
     provides = [ "kmod-iio-ad7405-any" ];
-    sha256 = "ff016519715fc6fff56e4c6a3d552c23fd1f7aec30e96f278c96cd5347c6983e";
+    sha256 = "b84863c15140376871c50bfa1e195a68e7eb2953e41981d80a7394f332763164";
   };
   kmod-iio-ad799x = {
     version = "6.18.44-r1";
@@ -2377,7 +2377,7 @@
       "kmod-industrialio-triggered-buffer"
     ];
     provides = [ "kmod-iio-ad799x-any" ];
-    sha256 = "258a25f239296090dd77ee53818088ee8d14e746b97c9028ea4acb8c76c07b96";
+    sha256 = "8fe9b0af8cd5f2593f516bd324c57c2df7a9c838d79a8d0e0fe70d6621ec3861";
   };
   kmod-iio-ads1015 = {
     version = "6.18.44-r1";
@@ -2390,7 +2390,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-ads1015-any" ];
-    sha256 = "0f2ef1b4fbf64950a501912b4da3a6e9d1b079a967888a85863a3f0cf5ec3bf2";
+    sha256 = "6c1223db4c289557f860512a75bc4022415d6ba694f1da3ad1ceb0b90ee90ab0";
   };
   kmod-iio-am2315 = {
     version = "6.18.44-r1";
@@ -2402,7 +2402,7 @@
       "kmod-industrialio-triggered-buffer"
     ];
     provides = [ "kmod-iio-am2315-any" ];
-    sha256 = "eb8b3c4cad0c547943d57ea16907359058a83d158186c905818cb97f23cdf48e";
+    sha256 = "1fdd0bf769426b81b07afffb88fb4700d9e1a588bf77722b4e95144686c56e25";
   };
   kmod-iio-bh1750 = {
     version = "6.18.44-r1";
@@ -2413,7 +2413,7 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-iio-bh1750-any" ];
-    sha256 = "1d45b1e50dd9349dedc4935f01e29af46f336e350836a53c5306f0d94621bf0d";
+    sha256 = "064ef7710db53b70c915542a929b5630c2822371fb24d0cfc27857aa43a82993";
   };
   kmod-iio-bme680 = {
     version = "6.18.44-r1";
@@ -2425,7 +2425,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-iio-bme680-any" ];
-    sha256 = "9509dc1fb705cb451dd2bc2e3d1195adb79be8dd49bbd9002906499325c3b5ef";
+    sha256 = "9bd4cc6e9880e2a90198edc871c4d8d3248deb45995b79d1d3431b26b2326a5f";
   };
   kmod-iio-bme680-i2c = {
     version = "6.18.44-r1";
@@ -2437,7 +2437,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-bme680-i2c-any" ];
-    sha256 = "b50c589ca317719a8dc6ae069a23a8ee8ae0e6d836e6706ee71ac3ab972a7395";
+    sha256 = "29d852a2b1cb7d227ed8b2fec190863b9e5a9c5e97c584eb0581593c6ab32cda";
   };
   kmod-iio-bme680-spi = {
     version = "6.18.44-r1";
@@ -2449,7 +2449,7 @@
       "kmod-regmap-spi"
     ];
     provides = [ "kmod-iio-bme680-spi-any" ];
-    sha256 = "43da2fc99e48903edc36035a50b8d60fd29f9ff69f0671103771258ef7af8490";
+    sha256 = "ed5358fd5cc23f9e7aa66671aab3349eb4aed74f73c7ef50e9e499dfb50f1458";
   };
   kmod-iio-bmp280 = {
     version = "6.18.44-r1";
@@ -2461,7 +2461,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-iio-bmp280-any" ];
-    sha256 = "fc37d1878babed3e85ec702730dd0cf2c454ea8e85f59bcd17fedbbc0a9f9f8f";
+    sha256 = "19b5c8b34faf3ac1730e51b18a029c4a0f00c4fb8abda0a6257f72485ecdf5af";
   };
   kmod-iio-bmp280-i2c = {
     version = "6.18.44-r1";
@@ -2474,7 +2474,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-bmp280-i2c-any" ];
-    sha256 = "4aed31d527ed2682bc7572ba9dabdaa71f2205ebd32fdaaaa40b51636fb136c6";
+    sha256 = "3aede60f73d1aeca85db2f5b50f3ac2821271c301d0d212995cb9a701023fa88";
   };
   kmod-iio-bmp280-spi = {
     version = "6.18.44-r1";
@@ -2486,7 +2486,7 @@
       "kmod-spi-bitbang"
     ];
     provides = [ "kmod-iio-bmp280-spi-any" ];
-    sha256 = "97cf31bab2d112b7c9bd340195f32c2c96c09ebeaf0d421d6caba3202777277c";
+    sha256 = "cae7fcca459849a416d157d62b6bef62d536ff71885e5750233dfb6f500a9b3c";
   };
   kmod-iio-ccs811 = {
     version = "6.18.44-r1";
@@ -2498,7 +2498,7 @@
       "kmod-industrialio-triggered-buffer"
     ];
     provides = [ "kmod-iio-ccs811-any" ];
-    sha256 = "78d4c7042cfad61aea888d72774416122a7171bf4fa107f3bc37b072c85ef8b4";
+    sha256 = "1b2b461d348c635896b0600db0d1005ae99fdf63f709270f053a5d4af4405829";
   };
   kmod-iio-core = {
     version = "6.18.44-r1";
@@ -2508,7 +2508,7 @@
       "kmod-dma-buf"
     ];
     provides = [ "kmod-iio-core-any" ];
-    sha256 = "a96f4478b5c68666b461c32c73bdd0133ddcd8a4322e2fcd13eae92f2d991f15";
+    sha256 = "526afee3c34afb025cb866141d7cb3f00aa6f3119336162038b5491bbe89c69c";
   };
   kmod-iio-dht11 = {
     version = "6.18.44-r1";
@@ -2518,7 +2518,7 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-iio-dht11-any" ];
-    sha256 = "0333fe8736c28b36ad6d48398208b4202136ccc9e27392363a64632e0162e4d5";
+    sha256 = "92ac3fec2737ed40ecd5d1f9cf417d350573705bb67a0615af0d17e14260b297";
   };
   kmod-iio-dps310 = {
     version = "6.18.44-r1";
@@ -2529,7 +2529,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-dps310-any" ];
-    sha256 = "9bbd733345621a0298649fd1f363dee7597bc6d0f70f7e82c3993bb13b2972bb";
+    sha256 = "8910d2e50208437c8bc48197a07d39a9721ad563adfc100e8828cc436d5a3eb8";
   };
   kmod-iio-fxas21002c = {
     version = "6.18.44-r1";
@@ -2541,7 +2541,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-iio-fxas21002c-any" ];
-    sha256 = "47d8a36814ca2d27efffa9e36079ac716503b4e749f134692bbafb3fb2dc55c5";
+    sha256 = "abb9477c87a38d1c234d14a34de9a2d7e0bc827360546340cc203f9ae078ab78";
   };
   kmod-iio-fxas21002c-i2c = {
     version = "6.18.44-r1";
@@ -2554,7 +2554,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-fxas21002c-i2c-any" ];
-    sha256 = "0ec4491ffee13f0c5996125bbc35cb30603fda2b84005d79577f1e81a9d90d69";
+    sha256 = "a1650f7e33a7990e67eab786071a39e5e1cdbc4a70ff17c5a66c746374a462de";
   };
   kmod-iio-fxas21002c-spi = {
     version = "6.18.44-r1";
@@ -2566,7 +2566,7 @@
       "kmod-regmap-spi"
     ];
     provides = [ "kmod-iio-fxas21002c-spi-any" ];
-    sha256 = "064190b55982f7aebc3c7a35d139ebb6e431f6f1449fbbc8a4f56103a50d0ce7";
+    sha256 = "72fbd80204e70fd43d7ae51b94a331cd5a43f3748f5916a0b9c601402488fe09";
   };
   kmod-iio-fxos8700 = {
     version = "6.18.44-r1";
@@ -2577,7 +2577,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-iio-fxos8700-any" ];
-    sha256 = "65044123998fa29525a8e2a9a1b837701b6eb962be0e38a6176d05e7b654e7b4";
+    sha256 = "c8aea8925de42af48c4414db97be2fb3b25badf6e81532a5ae5d13c83b9c1168";
   };
   kmod-iio-fxos8700-i2c = {
     version = "6.18.44-r1";
@@ -2590,7 +2590,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-fxos8700-i2c-any" ];
-    sha256 = "477c85f38de19cccfb801f71cd5ba8474f76af7816582c90582886fa37bf96d1";
+    sha256 = "9ca71730345f6d8ee9c8771ea8576a534079319db18830f1d735409b62636553";
   };
   kmod-iio-fxos8700-spi = {
     version = "6.18.44-r1";
@@ -2602,7 +2602,7 @@
       "kmod-regmap-spi"
     ];
     provides = [ "kmod-iio-fxos8700-spi-any" ];
-    sha256 = "2f94cd0328da6ef4a5d0421e888f627b2b025622aae4862c351f2185e4ee35ec";
+    sha256 = "32179135c99e58ec39417084f11f58ad08a1a5e59efb0998f1ba43efb1c6f963";
   };
   kmod-iio-hmc5843 = {
     version = "6.18.44-r1";
@@ -2615,7 +2615,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-hmc5843-any" ];
-    sha256 = "394c7b700dd80957e4391801382d9f37f2e605087007f040400310b5aa649ad2";
+    sha256 = "ecc4d721c51d4e419c75f1f40ccc6e505307dccb0a74f5b35bbe6895798a139d";
   };
   kmod-iio-htu21 = {
     version = "6.18.44-r1";
@@ -2626,7 +2626,7 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-iio-htu21-any" ];
-    sha256 = "d87d8eca10ba29cdfc38269b88856357103dd4bc729f940b28d8a3ce46b343f0";
+    sha256 = "5b540a70e56dde9f8c1057ded8f7b0d069c88322b6c22f85ab9ccd3ffa4ea3c2";
   };
   kmod-iio-kfifo-buf = {
     version = "6.18.44-r1";
@@ -2636,7 +2636,7 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-iio-kfifo-buf-any" ];
-    sha256 = "fa61688f806d5e19804cf13b58f443fcf5bdb8a6ca033805a664d2b0abfa1727";
+    sha256 = "b2d88157300e601ff44f41674ec115783506ec37b3f3a3e1ccae9eb25fb81464";
   };
   kmod-iio-lsm6dsx = {
     version = "6.18.44-r1";
@@ -2649,7 +2649,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-iio-lsm6dsx-any" ];
-    sha256 = "8b6f5f72bfc08e5b8c81869058a2f0fb9de1a52a12206515d977545a377e71bf";
+    sha256 = "e09b88789d4d198241ed1707ec45ac89f2aaa49d3265779a2d58d41fe473a64b";
   };
   kmod-iio-lsm6dsx-i2c = {
     version = "6.18.44-r1";
@@ -2662,7 +2662,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-lsm6dsx-i2c-any" ];
-    sha256 = "313d63b7c7530dfdb257c796849a1e07f29042f6d31417b671556e625025ecfd";
+    sha256 = "6caf29777b484224287bc577250667ffa5253c1fae00cf4f33ac17c2202e6c64";
   };
   kmod-iio-lsm6dsx-spi = {
     version = "6.18.44-r1";
@@ -2674,7 +2674,7 @@
       "kmod-regmap-spi"
     ];
     provides = [ "kmod-iio-lsm6dsx-spi-any" ];
-    sha256 = "90d48d674e6227a8a93233aba70653c010a992b2df1c3a15995c3a101b7be357";
+    sha256 = "a31f53e789d8fab787d83fec565ed17ec21c2fdc1b0279085917a12b3a00cb38";
   };
   kmod-iio-mcp3422 = {
     version = "6.18.44-r1";
@@ -2685,7 +2685,7 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-iio-mcp3422-any" ];
-    sha256 = "9fc62e132d4e49f7b66c0f862e44f86169b805c20563acd267b2de152428f8e2";
+    sha256 = "cf6db5602f1a11b0969434ccd0da53fe03e6c1db230f4ae07738cc407d0cb871";
   };
   kmod-iio-richtek-rtq6056 = {
     version = "6.18.44-r1";
@@ -2698,7 +2698,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-richtek-rtq6056-any" ];
-    sha256 = "6c9dd6b889d7b7faf537a7e5442758f21bbf63c37074e2790d6cde971d68fd8b";
+    sha256 = "5eddeb1310eab57f672e602c084ffe86a8ab8566041d285074b132b911e9ed16";
   };
   kmod-iio-si7020 = {
     version = "6.18.44-r1";
@@ -2709,7 +2709,7 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-iio-si7020-any" ];
-    sha256 = "5281748cec0177879f98df5ce21e727cd704fcd0e1aff14b57ae9d3c17449072";
+    sha256 = "53cb2213e48f342a74cfa190581b9b5131bf2980265b3c2837bbc21886b47fc8";
   };
   kmod-iio-sps30 = {
     version = "6.18.44-r1";
@@ -2722,7 +2722,7 @@
       "kmod-lib-crc8"
     ];
     provides = [ "kmod-iio-sps30-any" ];
-    sha256 = "7e8bde4d18a570bec2e36bfb83d7ab264b68dc7aba4e4aa8e1c677767148cb94";
+    sha256 = "345f1a399bc98712cb2e8f27c9c5c11abca56066496d9f60a57217958301230e";
   };
   kmod-iio-st_accel = {
     version = "6.18.44-r1";
@@ -2734,7 +2734,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-iio-st_accel-any" ];
-    sha256 = "8c060423006fd735ba01953bda8a49ee58bdb1725d136e65a1d5d7c053e796b1";
+    sha256 = "d7ba1971a3553d099e4dd8ee6f3a44b6ae852b711028d85a863cad135a35d465";
   };
   kmod-iio-st_accel-i2c = {
     version = "6.18.44-r1";
@@ -2747,7 +2747,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-iio-st_accel-i2c-any" ];
-    sha256 = "2a91174cc92dc56da589cfff2ba76a3a983ec999cb3b9f001be306dcd1c252cf";
+    sha256 = "ee5947f4458455f62203784b932473a8e7a2fc7d3e9ce1bf9cb1057c27686ed2";
   };
   kmod-iio-st_accel-spi = {
     version = "6.18.44-r1";
@@ -2759,7 +2759,7 @@
       "kmod-regmap-spi"
     ];
     provides = [ "kmod-iio-st_accel-spi-any" ];
-    sha256 = "b0759b4f3920149d9a9e6ed4ca286e269ca22344bef1405fbfbcc577cc7c6394";
+    sha256 = "2fb29fbb35e73abc05dfed08efa17c16c9ec9ad1893cdd4df2de64bb67aba4bf";
   };
   kmod-iio-tsl4531 = {
     version = "6.18.44-r1";
@@ -2770,14 +2770,14 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-iio-tsl4531-any" ];
-    sha256 = "19d78a1463f1ff0401cd99e5441217ece71347fcc98a2833e436ce5171c32961";
+    sha256 = "0885a965d5d4315cb1fe0500392d0f652ac299c949e56eda38f01c9a9ab7a9be";
   };
   kmod-ikconfig = {
     version = "6.18.44-r1";
     filename = "kmod-ikconfig-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ikconfig-any" ];
-    sha256 = "306d075bd9da354658eb300af645ac4faed81f2020eae629804e1b879b0a2e88";
+    sha256 = "b9f3edfec4bfac8d06d31602e76c07e337105f49d9f248f5d665a11e64660684";
   };
   kmod-industrialio-backend = {
     version = "6.18.44-r1";
@@ -2787,7 +2787,7 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-industrialio-backend-any" ];
-    sha256 = "575d65b76e5d21967f315b614ac6171d81ba15bc8330e5c77f726d914b309b29";
+    sha256 = "32e04a1a708f83e14ee923f6d67e738db3ef80250405893567e4605381615c4e";
   };
   kmod-industrialio-buffer-cb = {
     version = "6.18.44-r1";
@@ -2797,7 +2797,7 @@
       "kmod-iio-core"
     ];
     provides = [ "kmod-industrialio-buffer-cb-any" ];
-    sha256 = "ab153a5e79c040839cdf310662cf7429910b9c6e12eba1e25f13e1ab49c575de";
+    sha256 = "7bceab3e7f4d557871bfa0080ba4cf48ca198bbf4ae582d6a42840783870a094";
   };
   kmod-industrialio-hw-consumer = {
     version = "6.18.44-r1";
@@ -2808,7 +2808,7 @@
       "kmod-iio-kfifo-buf"
     ];
     provides = [ "kmod-industrialio-hw-consumer-any" ];
-    sha256 = "ea63216383ee284d7ad9c0175bb2e21be61a5bc36a63ffb8148e46ad2af05b51";
+    sha256 = "9c85b0071eb536a60bcd398810c5063b611cb9ded60a70301bcae80a4d8d359d";
   };
   kmod-industrialio-triggered-buffer = {
     version = "6.18.44-r1";
@@ -2819,14 +2819,14 @@
       "kmod-iio-kfifo-buf"
     ];
     provides = [ "kmod-industrialio-triggered-buffer-any" ];
-    sha256 = "d0179276c8701b6cd2fd333579c088cd352ce3e90ab42d6975426d7815b2f708";
+    sha256 = "ece806a6e17f9b6f24760f228ce6baefe5abc75ec5a223cd28f6ef23fb65bf15";
   };
   kmod-inet-diag = {
     version = "6.18.44-r1";
     filename = "kmod-inet-diag-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-inet-diag-any" ];
-    sha256 = "c972872b1d24cf32c86322001df52f6b634dca4079dbbdff720aa03baea3c3a4";
+    sha256 = "626cf40b3ffcfe24b8a9e8c602a92dfb73c9d394c6949c58e1ff8e4d856805b2";
   };
   kmod-inet-mptcp-diag = {
     version = "6.18.44-r1";
@@ -2836,7 +2836,7 @@
       "kmod-inet-diag"
     ];
     provides = [ "kmod-inet-mptcp-diag-any" ];
-    sha256 = "aa2f9994e480b657af6958b2829a6628759edb64a6d957b9db6c8b03c9c6fe5f";
+    sha256 = "2344d3199114069665684cc31e0b38fa04317181fd4858c5fe091b25a74f9ba4";
   };
   kmod-input-adc-keys = {
     version = "6.18.44-r1";
@@ -2847,14 +2847,14 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-adc-keys-any" ];
-    sha256 = "e80e8e2d5aaffb299d3ca98ad0aaa6d09908477298790c46d81dbfa75346bf3b";
+    sha256 = "c0eb719d760d56ee083d5bf723101ec6bb1b6a8e1c920e5727b0f07bd264fb96";
   };
   kmod-input-core = {
     version = "6.18.44-r1";
     filename = "kmod-input-core-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-input-core-any" ];
-    sha256 = "74009d36a564a5437859397018ea3519b010a10c17ae39afbe201136bb47a421";
+    sha256 = "70944bd82a104261790afa6a84d526d3ce9d414babc5bf38a0717aea1a25dec7";
   };
   kmod-input-evdev = {
     version = "6.18.44-r1";
@@ -2864,7 +2864,7 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-evdev-any" ];
-    sha256 = "f143508ec8c8bdb37791df3a34589cd0dad2c2fc3201c4de6889007fd5251b18";
+    sha256 = "1ac28d65799c0bcd9bdb0a99b2cfe7d52793608abbcb80f9b25b97bf1988955d";
   };
   kmod-input-gpio-encoder = {
     version = "6.18.44-r1";
@@ -2874,7 +2874,7 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-gpio-encoder-any" ];
-    sha256 = "683acc1310078e1e93fc5bc7c40959fb83c441ae118ae385f044c5d0f239336a";
+    sha256 = "366e0ec7e1504bd2ad1a92260d6c93d75dc12e4886b5fefac385fdf1fc6cc771";
   };
   kmod-input-gpio-keys = {
     version = "6.18.44-r1";
@@ -2884,7 +2884,7 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-gpio-keys-any" ];
-    sha256 = "7eec18b7ab953d128c52cf1c10538de641cd44ee52b1d796c14bc952ce4a6537";
+    sha256 = "fda9cdf5afd7b954ed419334f41a86d6bb6ae640bbebb2642bcdb8b5bad2f497";
   };
   kmod-input-gpio-keys-polled = {
     version = "6.18.44-r1";
@@ -2894,7 +2894,7 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-gpio-keys-polled-any" ];
-    sha256 = "c4598c0c28b31c916bc47e08d5d929bda8158801c2003deb1b43a7e9fc33cfc6";
+    sha256 = "c91dd4e3ee137148a63b60fc66dd2cae739724f39b13b08a0397180131517b67";
   };
   kmod-input-joydev = {
     version = "6.18.44-r1";
@@ -2904,7 +2904,7 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-joydev-any" ];
-    sha256 = "cc033ff35c5337f9d41f8c241df2252d59b41b25cb8c0aa500c2e2405daec208";
+    sha256 = "6c7a00a60d1a892b3adce8dc91f5c86257389f82a4d60038a2432379049234ef";
   };
   kmod-input-leds = {
     version = "6.18.44-r1";
@@ -2914,7 +2914,7 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-leds-any" ];
-    sha256 = "4da5ba5796b9b0f567177757b9e6e5f468f2abfe252b49437d634fa314221c2b";
+    sha256 = "e9508be9eb0133db9b2f489a1e6a8b5a10473830044f3eb88f0b7fac56ed3936";
   };
   kmod-input-matrix-keypad = {
     version = "6.18.44-r1";
@@ -2925,7 +2925,7 @@
       "kmod-input-matrixkmap"
     ];
     provides = [ "kmod-input-matrix-keypad-any" ];
-    sha256 = "7ef22243acfa926015b824d4eff06d057dc58dbfb244531adf80e33e618bee4f";
+    sha256 = "acccfcf848abfc6ddd141d9ae793c19458a9316bad749ca77825467a9393d7c0";
   };
   kmod-input-matrixkmap = {
     version = "6.18.44-r1";
@@ -2935,7 +2935,7 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-matrixkmap-any" ];
-    sha256 = "c19cb2a5692ac3e7744e20354490d0af075ccea995f3b80f1834fb9f34dba7e2";
+    sha256 = "7ccf58306485c74ea734b4de6b460c6042bc4367aa53de605797c6d5ea0e9259";
   };
   kmod-input-mouse-ps2 = {
     version = "6.18.44-r1";
@@ -2947,14 +2947,14 @@
       "kmod-input-serio-libps2"
     ];
     provides = [ "kmod-input-mouse-ps2-any" ];
-    sha256 = "b50c89999c1a32b6e0b878ceb4f19c4ace170d7d1ab1aa1a12459b8a1a7a3e09";
+    sha256 = "20fa218da414ef2e4e8d108f8648d7bc86859112339c8328b7187d1c8bf922c7";
   };
   kmod-input-serio = {
     version = "6.18.44-r1";
     filename = "kmod-input-serio-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-input-serio-any" ];
-    sha256 = "917ff541464927433b5fb10272cdc543b11ea91105b79cce914e317d6511957d";
+    sha256 = "0cafe7674f5d0e5278d3d8fd18c10525e1377a05d69d2abbd0399a7cb3ff9505";
   };
   kmod-input-serio-libps2 = {
     version = "6.18.44-r1";
@@ -2964,7 +2964,7 @@
       "kmod-input-serio"
     ];
     provides = [ "kmod-input-serio-libps2-any" ];
-    sha256 = "da2bfedf0a4babbf3efc6b639d46e5aa4211767ff60f87fe50c08d45247c9546";
+    sha256 = "270ad5f352af866f24fafec925a2e9f9f3eff61454907abe3ffc87362beafdfe";
   };
   kmod-input-touchscreen-ads7846 = {
     version = "6.18.44-r1";
@@ -2976,7 +2976,7 @@
       "kmod-spi-bitbang"
     ];
     provides = [ "kmod-input-touchscreen-ads7846-any" ];
-    sha256 = "b826ad2d361ddfa2ff248975a3f004bce98e2dcd7fa121db3dd2c1f4ccb39ac0";
+    sha256 = "afe3f2d3f5a499a88460546564acc1ddb448a25bfa9fbd15dbd38d6e57a5d848";
   };
   kmod-input-touchscreen-edt-ft5x06 = {
     version = "6.18.44-r1";
@@ -2988,7 +2988,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-input-touchscreen-edt-ft5x06-any" ];
-    sha256 = "17a3d855949c3d54729eaac06d21e8a31a37cf59b3e568a45b62ab9bbe38582d";
+    sha256 = "046d1cc33a8044ccab4d3e78621c4e09fe1483828d20f44fb099e3c915ffe9ed";
   };
   kmod-input-uinput = {
     version = "6.18.44-r1";
@@ -2998,14 +2998,14 @@
       "kmod-input-core"
     ];
     provides = [ "kmod-input-uinput-any" ];
-    sha256 = "54fccb3e01608142eed7490405dea510eb5502841e44a90ff23dd16e758396ed";
+    sha256 = "1e1d82930e887134032f18a3303005ed96663cd24e113a6a2755f6afe85a9464";
   };
   kmod-iosched-bfq = {
     version = "6.18.44-r1";
     filename = "kmod-iosched-bfq-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-iosched-bfq-any" ];
-    sha256 = "f9ac30dc2f5520d8728c96cef2d2a9441344daf3a7ffede126d978ecdfa85c61";
+    sha256 = "a73e852cd42fb861e61db1628bb962d18b9bb2ecf4717e8675c3b315e9dd00e5";
   };
   kmod-ip-vti = {
     version = "6.18.44-r1";
@@ -3017,7 +3017,7 @@
       "kmod-iptunnel4"
     ];
     provides = [ "kmod-ip-vti-any" ];
-    sha256 = "dcb4e179d65d55fc7b162be1257d69f0c07d286eab6883f2ccbac7a4d5dba5c4";
+    sha256 = "a3f80b1a447df5c67ae15833a9ab82d42902367baa672924829a2754c198b25a";
   };
   kmod-ip6-tunnel = {
     version = "6.18.44-r1";
@@ -3027,7 +3027,7 @@
       "kmod-iptunnel6"
     ];
     provides = [ "kmod-ip6-tunnel-any" ];
-    sha256 = "4ca53734ebdc9bd74fc2fdbc3475af291b1bc124424e59fafc5acbc6117637a4";
+    sha256 = "ad53b90421c058368129fa97bae640dcd6e76c616044de1086fd2794ca25dce9";
   };
   kmod-ip6-vti = {
     version = "6.18.44-r1";
@@ -3039,7 +3039,7 @@
       "kmod-iptunnel"
     ];
     provides = [ "kmod-ip6-vti-any" ];
-    sha256 = "6f0cdbb771fd17d4726ca1f717c50a040b6f7cf0ea493916a1455f3cb5c15a4d";
+    sha256 = "0098a7d04a34b6610f8ef4d9fb43a29896abc6ece448d8fe38f53c23c7964292";
   };
   kmod-ip6tables = {
     version = "6.18.44-r1";
@@ -3051,7 +3051,7 @@
       "kmod-nf-reject6"
     ];
     provides = [ "kmod-ip6tables-any" ];
-    sha256 = "de76dfa946694d4c48bbd2cb95e696a00d0597136e83eddd16cfc5109f8715d5";
+    sha256 = "82a62c7f7111fbfa3fabcb7707111972acc89cf407cd51b6410fdff644c44618";
   };
   kmod-ip6tables-extra = {
     version = "6.18.44-r1";
@@ -3061,7 +3061,7 @@
       "kmod-ip6tables"
     ];
     provides = [ "kmod-ip6tables-extra-any" ];
-    sha256 = "f413bfded6c6b356e755b7c98584e0b8d6da651620cef799e448cd9e60befae7";
+    sha256 = "b417fe9b3d5e04e291e928839866633174a5e82b3a7349857e29898acda1f032";
   };
   kmod-ipip = {
     version = "6.18.44-r1";
@@ -3072,7 +3072,7 @@
       "kmod-iptunnel4"
     ];
     provides = [ "kmod-ipip-any" ];
-    sha256 = "fe8ac85de1fa1371598a91a0d98d67c64a1a1384492ee29c0a27d4d3b75c268d";
+    sha256 = "e957def6c40119a08333d2687a2694dea5dd4259d07ce2e5cea4a9833ce662b1";
   };
   kmod-ipoa = {
     version = "6.18.44-r1";
@@ -3082,7 +3082,7 @@
       "kmod-atm"
     ];
     provides = [ "kmod-ipoa-any" ];
-    sha256 = "0de452da01179be14adf85ace3a20846add1d786f417a6b8a806a3323a9697bd";
+    sha256 = "4eb8addca57dc8c37469fe6d24dd9e61d8c8ac2003c3fb85f007ad980d58be60";
   };
   kmod-ipsec = {
     version = "6.18.44-r1";
@@ -3099,7 +3099,7 @@
       "kmod-crypto-sha1"
     ];
     provides = [ "kmod-ipsec-any" ];
-    sha256 = "e6f7c3ff49595e693d2815f025bf9931527815b60b58fab6252c084e81a7d861";
+    sha256 = "b36ac43b6bd575aab3bbb495e4da6f33bd3059c5c6c1e02e8e74dc1745ba2c39";
   };
   kmod-ipsec4 = {
     version = "6.18.44-r1";
@@ -3110,7 +3110,7 @@
       "kmod-iptunnel4"
     ];
     provides = [ "kmod-ipsec4-any" ];
-    sha256 = "8e3f351be6091bde33e248ce033fadd4e817ab1ba3a0b3685ce3df5b2cfc4095";
+    sha256 = "71beec91a724e31953af5cfeacb715db1e3c73618f0fd07393ccfccc6863a6e3";
   };
   kmod-ipsec6 = {
     version = "6.18.44-r1";
@@ -3121,7 +3121,7 @@
       "kmod-iptunnel6"
     ];
     provides = [ "kmod-ipsec6-any" ];
-    sha256 = "3ec9c23e45af4c614dda0e1fd570d1ee569f41a90b956c1fe936c6e84b986230";
+    sha256 = "1eec3a9ff09bd79184b4ce35a1c4fb17146e40751a5f821f9fbffd883bf844f5";
   };
   kmod-ipt-account = {
     version = "6.18.44.3.30-r1";
@@ -3131,7 +3131,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-account-any" ];
-    sha256 = "e72160a99795141858e0c25c59d9004d9a118270aae8b4cc964684c0a3752a99";
+    sha256 = "5456eb1183245f0897cc7fdb5c5618e24c4266ed7a8040814c5a9a1279b3c9cd";
   };
   kmod-ipt-asn = {
     version = "6.18.44.3.30-r1";
@@ -3141,7 +3141,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-asn-any" ];
-    sha256 = "1fc5dcfc968cdf6206190f612f8d217cfe3973a0f43c4f27bdcc83005edd65b3";
+    sha256 = "0c36e757d35defa9434bd57e923c01a1a8aa02486de324b70d501e6a796f2b72";
   };
   kmod-ipt-chaos = {
     version = "6.18.44.3.30-r1";
@@ -3153,7 +3153,7 @@
       "kmod-ipt-tarpit"
     ];
     provides = [ "kmod-ipt-chaos-any" ];
-    sha256 = "57503003cb8dce6b612ee3046347f731ef7891ce4239fd5841146dbe73e0a20e";
+    sha256 = "a99d30d21ba96d8ccabdb8d4aeab38e50c48c1d9527b719c3b485c60a581bb6b";
   };
   kmod-ipt-checksum = {
     version = "6.18.44-r1";
@@ -3163,7 +3163,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-checksum-any" ];
-    sha256 = "905eb399caa3bfdcb474e9785c977c972381224e6c098b661c2eb2a7d5a44509";
+    sha256 = "6e80fdb1fc996184368abbded48d8b2bbc3b05a199291da71c547edddb6399a2";
   };
   kmod-ipt-cluster = {
     version = "6.18.44-r1";
@@ -3174,7 +3174,7 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-ipt-cluster-any" ];
-    sha256 = "ec186ffe16ac2d96821fed8967289160acde89c02c1500a119707166a8906aa4";
+    sha256 = "ba9c6d5d99fb2423bc93d21035c6f9a7d69d60b3b5fa7d9e0017c7f1e3e018f7";
   };
   kmod-ipt-condition = {
     version = "6.18.44.3.30-r1";
@@ -3184,7 +3184,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-condition-any" ];
-    sha256 = "9b095fbed3a625f5779844e08847daf455c842babd54790000e38fa6cd19239f";
+    sha256 = "d22a5e710309b98dc1681a59aa20fc25e9d7c8ebaf57a2353ebe69ba33ff31bf";
   };
   kmod-ipt-conntrack = {
     version = "6.18.44-r1";
@@ -3195,7 +3195,7 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-ipt-conntrack-any" ];
-    sha256 = "47aecf1a59d6007edb94f54d766128812e2a2903591d5ba7387fde17521b766d";
+    sha256 = "844b52293529abb8692bbd9c98c8802d82b16b4fd43eac4265f83298963e469f";
   };
   kmod-ipt-conntrack-extra = {
     version = "6.18.44-r1";
@@ -3207,7 +3207,7 @@
       "kmod-nf-conncount"
     ];
     provides = [ "kmod-ipt-conntrack-extra-any" ];
-    sha256 = "3730b823439c0f8c3894e832729da0e1945e8637bd7b3cb5b39d63ff49b86efd";
+    sha256 = "75b69c3e7739a2e455ddb5cd467f55a335f5cb86d6cc1c38ee34e0e3b30f0605";
   };
   kmod-ipt-conntrack-label = {
     version = "6.18.44-r1";
@@ -3218,7 +3218,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-conntrack-label-any" ];
-    sha256 = "788acac4347b42a196eb31afabc6b472680e190d8113eb499ea4b900c0a8cb74";
+    sha256 = "5376123aaa38ced813980102c6573342283b1b90b6ba7239a04484935c7966f1";
   };
   kmod-ipt-coova = {
     version = "6.18.44.1.8-r1";
@@ -3229,7 +3229,7 @@
       "libxtables12"
     ];
     provides = [ "kmod-ipt-coova-any" ];
-    sha256 = "2e396cea1508ac3a9c9121b3583d1e7fac13c1dfad20cd7ce71e21f1ae3209aa";
+    sha256 = "8f1758dc00e71390a02bb3a481ee48cfeba2b8dff79d347e62cf2aa3725d1af0";
   };
   kmod-ipt-core = {
     version = "6.18.44-r1";
@@ -3241,7 +3241,7 @@
       "kmod-nf-reject"
     ];
     provides = [ "kmod-ipt-core-any" ];
-    sha256 = "c1a34bf85ff233568e1820158e4a7994d5444ea87c698993ad9ecb4f61d0f9ab";
+    sha256 = "b15b6437fd344411a24ae7be0615a73fd8bbb7dee8e2e19955f5bf23ac803b14";
   };
   kmod-ipt-debug = {
     version = "6.18.44-r1";
@@ -3253,7 +3253,7 @@
       "kmod-ipt-raw6"
     ];
     provides = [ "kmod-ipt-debug-any" ];
-    sha256 = "bc6b8a64f0d2cc272e275985ee5b79c156c49b50422df8c717d99bafada7a559";
+    sha256 = "45b048d2b94e84d486037a70763c16131d5410aa03ab1db8d09d5f2d33404966";
   };
   kmod-ipt-delude = {
     version = "6.18.44.3.30-r1";
@@ -3263,7 +3263,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-delude-any" ];
-    sha256 = "361878c42b17f7eec30196e62efd140f5690bbb36fcb31d984e78cef9ab5c1e2";
+    sha256 = "4c633ef3110b4625c28e6fd6e2c2dff62f38b0ddf17072da06d161e9d027ded7";
   };
   kmod-ipt-dhcpmac = {
     version = "6.18.44.3.30-r1";
@@ -3273,7 +3273,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-dhcpmac-any" ];
-    sha256 = "89a7472b77697be3445e15c767ac994462cbc23790e77c1d1c4419babb398c3c";
+    sha256 = "54b0e0abc1a355dc10de4a22ac4404027ba45a00bc7bd193b55bb2a42b2d3163";
   };
   kmod-ipt-dnetmap = {
     version = "6.18.44.3.30-r1";
@@ -3284,7 +3284,7 @@
       "kmod-ipt-nat"
     ];
     provides = [ "kmod-ipt-dnetmap-any" ];
-    sha256 = "f6410b75d8a9e3d62e6e3cb9974621206feb16e7d7e5b1009010629d35a0674d";
+    sha256 = "cedfbaf04f0a72cdfadf7dff7f73ba51514ef741d8d6073d8dcad3955b19593b";
   };
   kmod-ipt-extra = {
     version = "6.18.44-r1";
@@ -3294,7 +3294,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-extra-any" ];
-    sha256 = "e38b26b7d1a1834ffb238ac71715776191c93eead0cfde67f4f28b6b06f3124f";
+    sha256 = "fada25f0106bbe306ea7a2a6054186046b632689ba5cdda780323d48145c73fe";
   };
   kmod-ipt-filter = {
     version = "6.18.44-r1";
@@ -3306,7 +3306,7 @@
       "kmod-lib-textsearch"
     ];
     provides = [ "kmod-ipt-filter-any" ];
-    sha256 = "da084c4ca19c1d407dd6789fdd51127ea6233f3212d9eb44ce5e6d14ebcfe355";
+    sha256 = "bd380108a7a65f8260679daaf5212cf67de0d242477f95d42585fe2014e6edcc";
   };
   kmod-ipt-fuzzy = {
     version = "6.18.44.3.30-r1";
@@ -3316,7 +3316,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-fuzzy-any" ];
-    sha256 = "f2545a81e560ad7b60795cd6445022a52b3c738affa5ec6347e9303f94b13ec6";
+    sha256 = "ea306cf2694cf7c9947657f6374f39b76491ddebf0867e7f44c00b4d25335f40";
   };
   kmod-ipt-geoip = {
     version = "6.18.44.3.30-r1";
@@ -3326,7 +3326,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-geoip-any" ];
-    sha256 = "89e65d73b9a2615bfefa85d2da62509e02cd5726529d8495bdbf27cdcd2d30f1";
+    sha256 = "e54b5007bd10be73b1cc838e0991155e2f6ca41e95791f6d2bfae6fbd5c07b16";
   };
   kmod-ipt-hashlimit = {
     version = "6.18.44-r1";
@@ -3336,7 +3336,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-hashlimit-any" ];
-    sha256 = "a2f31c8407a07292f276d2bb2f2dae16b3c6808358cef209deacc52117d5365c";
+    sha256 = "d17973b84eeb4618afdac555597f6d7a793c0a250a8f7499c6d4941dce2a42fc";
   };
   kmod-ipt-iface = {
     version = "6.18.44.3.30-r1";
@@ -3346,7 +3346,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-iface-any" ];
-    sha256 = "17f0289230a343a1e8e263b45feb28e492ca3976cc87236926c2d5843d1ce824";
+    sha256 = "67f3bbb7ff55b052c3c64ba37168499047c74c518f328c34b89517a5f2cd6853";
   };
   kmod-ipt-ipmark = {
     version = "6.18.44.3.30-r1";
@@ -3356,7 +3356,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-ipmark-any" ];
-    sha256 = "3d2b81cf7775764b65a289c16a0481968d0316057c1b7f287f606d5d40809f59";
+    sha256 = "20653b83a1c5fe91f3339a2c1fbd31f9c688020812e7afc1e80ed330c962c07b";
   };
   kmod-ipt-ipopt = {
     version = "6.18.44-r1";
@@ -3366,7 +3366,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-ipopt-any" ];
-    sha256 = "64496faab4eeaee59c2896bfbd20594694743adfe16e6c8f02b2702dac7a9f81";
+    sha256 = "407a03621848c0267e1a81ff576a1ba35128e5dd3c881cf030577566fcdc7093";
   };
   kmod-ipt-ipp2p = {
     version = "6.18.44.3.30-r1";
@@ -3377,7 +3377,7 @@
       "kmod-lib-textsearch"
     ];
     provides = [ "kmod-ipt-ipp2p-any" ];
-    sha256 = "6a2c766c264580f0618eb0e98e7c1e94bbf5f0f33f93e299e0ac9b71722eb052";
+    sha256 = "ecc4e4be38ae81931472927c79fa09cec06447f4d12ac98a5cd441d7192dcecb";
   };
   kmod-ipt-iprange = {
     version = "6.18.44-r1";
@@ -3387,7 +3387,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-iprange-any" ];
-    sha256 = "476b385819c0154d98dcbb00fd198ad2c15aa300d16a264922ac000e7318dbf2";
+    sha256 = "be9d4be447459c52f881e9065a2a908a7fb23b7fb1fd6a0e4535088b4e1ca71a";
   };
   kmod-ipt-ipsec = {
     version = "6.18.44-r1";
@@ -3397,7 +3397,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-ipsec-any" ];
-    sha256 = "fe74579bcb488180277e78ebb4054a0ae0111d974632e9e1dd2d5c7fcb572cc2";
+    sha256 = "277885f182cb8a20e56370c8b9a6c57b27b66ab01e385e806b9b608c534d2e51";
   };
   kmod-ipt-ipset = {
     version = "6.18.44-r1";
@@ -3408,7 +3408,7 @@
       "kmod-nfnetlink"
     ];
     provides = [ "kmod-ipt-ipset-any" ];
-    sha256 = "3c9de453f3924344441e09f53d8cf02ba435fa9addf562a087f1c64b2fb7628a";
+    sha256 = "97da079c12be7046b6100e6663c3f1dc2e9bca8d956bc6c8619b6c2385b97ec9";
   };
   kmod-ipt-ipv4options = {
     version = "6.18.44.3.30-r1";
@@ -3418,7 +3418,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-ipv4options-any" ];
-    sha256 = "eb96ca451e8737ac9b89edf52f4183ee1bcb2d2a39eac6c1bca9fff253f32be2";
+    sha256 = "e24c020bf3a4f26806c7e2e3c23113f14dcc601dd6e828709d4c61f66950c78e";
   };
   kmod-ipt-led = {
     version = "6.18.44-r1";
@@ -3428,7 +3428,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-led-any" ];
-    sha256 = "5c4f9143e6c39b6a30a79580c75aa8d72d53212ec595d4c0fd299705fb61012c";
+    sha256 = "4fb668bf5296231d833acf015a099f121e72cae5f5faabd9ebee359397a0206f";
   };
   kmod-ipt-length2 = {
     version = "6.18.44.3.30-r1";
@@ -3438,7 +3438,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-length2-any" ];
-    sha256 = "36cd5c1989fe735913387bf70e7ce3062a11c4b5e5ebf8173f809457d4e2a123";
+    sha256 = "e43d8db23c1655a799f951d7cc0652e4be438967c56ab14ae40be70faea847c6";
   };
   kmod-ipt-logmark = {
     version = "6.18.44.3.30-r1";
@@ -3448,7 +3448,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-logmark-any" ];
-    sha256 = "94eb2ffc26932e5fb661c3fc25461b10cbbfa79e38686e7939de362928a540f0";
+    sha256 = "78bd43f4775fd8a65efab674a4877640f0db0878fd38fbe91d2990da5a76358f";
   };
   kmod-ipt-lscan = {
     version = "6.18.44.3.30-r1";
@@ -3458,7 +3458,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-lscan-any" ];
-    sha256 = "ab66406375dd40cd1b06a5a52540f7fe96dc5259a337133ac3930d5dc5c8b5f1";
+    sha256 = "c742625bc15a3b4a6cfa1e0c026ca430e1ec2e8eeeef4f8c24f6a01711866756";
   };
   kmod-ipt-lua = {
     version = "6.18.44.3.30-r1";
@@ -3469,7 +3469,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-lua-any" ];
-    sha256 = "126a98cb619a9a7b63a4e02f0f564491baa25772972a6638dcb324bcf53b9ee4";
+    sha256 = "13e353a4827be2542ffa45e6f113c62d19ef8303045a6663195e783a00c8f62b";
   };
   kmod-ipt-nat = {
     version = "6.18.44-r1";
@@ -3480,7 +3480,7 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-ipt-nat-any" ];
-    sha256 = "76c96d253decfdf2bb643279d8cc53c0a30638f7b72427073f632a0db07f3d0b";
+    sha256 = "9023cfcfacb10f0160aab8b0fe7acd63b83195a49c88d78dff63dbcc1abd5bae";
   };
   kmod-ipt-nat-extra = {
     version = "6.18.44-r1";
@@ -3491,7 +3491,7 @@
       "kmod-ipt-nat"
     ];
     provides = [ "kmod-ipt-nat-extra-any" ];
-    sha256 = "3c7dc9598780f172817bb297cd92be8774ad35cc9dcf67e4093b0ccb93269b73";
+    sha256 = "1a138977d4ee53ed255a71123fad9a218f8a3f8e91e693590a0f7377f297e73b";
   };
   kmod-ipt-nat6 = {
     version = "6.18.44-r1";
@@ -3505,7 +3505,7 @@
       "kmod-nf-nat6"
     ];
     provides = [ "kmod-ipt-nat6-any" ];
-    sha256 = "c244cdf1840bff479a6a1faf1ed2024c1ee1dcf02ed463f3825751cfdcea118a";
+    sha256 = "22e4e631cd15b72af09bb98151023253b90778b59a0be7aa5a0ff2fd995678d3";
   };
   kmod-ipt-nflog = {
     version = "6.18.44-r1";
@@ -3516,7 +3516,7 @@
       "kmod-nfnetlink-log"
     ];
     provides = [ "kmod-ipt-nflog-any" ];
-    sha256 = "72d5f91e06b5808e6da23a761932e3b3feb0bbcc7edd586dffcb665ee84d26ca";
+    sha256 = "c01896855239ba99326df607e7cc2794efef40a969ff1cdb5fc967bc2409fff9";
   };
   kmod-ipt-nfqueue = {
     version = "6.18.44-r1";
@@ -3527,7 +3527,7 @@
       "kmod-nfnetlink-queue"
     ];
     provides = [ "kmod-ipt-nfqueue-any" ];
-    sha256 = "e18f69583a17e35a716719fc14a8148f616282afa00b850876ab1e9a96a5f101";
+    sha256 = "79efb5ba5aa336c6975db910b5e4bc533abab6ebe216dc3d1fb4db28e899ce7f";
   };
   kmod-ipt-offload = {
     version = "6.18.44-r1";
@@ -3538,7 +3538,7 @@
       "kmod-nf-flow"
     ];
     provides = [ "kmod-ipt-offload-any" ];
-    sha256 = "a5218f5a9cd7960152b1ff1334c911010d9828f8333bc031c70a651b2322df8b";
+    sha256 = "9783f244b29a8e5ece7f9081e4fbec4fdeba350dcf4248fc74abb4df6d3c7214";
   };
   kmod-ipt-physdev = {
     version = "6.18.44-r1";
@@ -3549,7 +3549,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-physdev-any" ];
-    sha256 = "bd8ad300f9f22eed5ff58d8533c68efe7bec5908034b8e8d1aa04771ca6a75de";
+    sha256 = "5a20f2f31c28043c3bf69bec1328a010dc8f397df287be5cfef45fe2913c8328";
   };
   kmod-ipt-proto = {
     version = "6.18.44.3.30-r1";
@@ -3559,7 +3559,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-proto-any" ];
-    sha256 = "8afa0048956297e6d287139908ad92860ec2985d0e6ceb808580f26de8277b26";
+    sha256 = "585f7ebffc3477228b26723546c588f8aec5677de1074762c7a76413ffe70421";
   };
   kmod-ipt-psd = {
     version = "6.18.44.3.30-r1";
@@ -3569,7 +3569,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-psd-any" ];
-    sha256 = "d7afd27c23094189909b1913cd410568032908806ba3c165b8df48e4694efb1b";
+    sha256 = "98ac010218a4e8a0a8f689c57c5de0605f3033fb7a866a906dc2b36d997c61d9";
   };
   kmod-ipt-quota2 = {
     version = "6.18.44.3.30-r1";
@@ -3579,7 +3579,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-quota2-any" ];
-    sha256 = "8ee4463b5c1e6d70ae9efbfe3d68eb7a2478958f8a8ee6dc19c0f3db1244fd79";
+    sha256 = "9fe71a25de9fafda96dd46bc9cc391851744b981d0a3af534618fd7ede957332";
   };
   kmod-ipt-raw = {
     version = "6.18.44-r1";
@@ -3589,7 +3589,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-raw-any" ];
-    sha256 = "80191efea18b1e36baa5b2804784087ceefe14c3f0d44f36fcc49ffd0f714559";
+    sha256 = "78f59a8e6b6434c15cee479b254efc2d2037b61408442cad63fe64519a53cca9";
   };
   kmod-ipt-raw6 = {
     version = "6.18.44-r1";
@@ -3600,7 +3600,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-raw6-any" ];
-    sha256 = "90209ef80850de99ab5c367762dcaeea1abc5ba000d620fb0190ecd7b1f9602e";
+    sha256 = "7313fe9f578a6bccd300dee29ba27846dc3e4a6ddffb5c5000f1e76108263302";
   };
   kmod-ipt-rpfilter = {
     version = "6.18.44-r1";
@@ -3610,7 +3610,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-rpfilter-any" ];
-    sha256 = "b6583bb4d70aee13e63993f0922c15fbfd3e4b54e162386665af087343f005e3";
+    sha256 = "87c35ccef7e0357e9ae43cd1f7a1d1fe77c2c4f2f54255a2d3afe2d9a99a4702";
   };
   kmod-ipt-socket = {
     version = "6.18.44-r1";
@@ -3622,7 +3622,7 @@
       "kmod-nf-socket"
     ];
     provides = [ "kmod-ipt-socket-any" ];
-    sha256 = "13544b708024baaa4c911f173e002d4e78f5cbfae1cb5ce144a86f28dc1672b8";
+    sha256 = "b6fe7738a63a0a203622f0a1073316ab27939b354227910b73b19e1629323c62";
   };
   kmod-ipt-sysrq = {
     version = "6.18.44.3.30-r1";
@@ -3633,7 +3633,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-sysrq-any" ];
-    sha256 = "e7f2e3e34d4138cd49c386d64b3947007959c004871f791ed3f1ebe0d1037fde";
+    sha256 = "f2f34742591bce0f3260199fbd36824b2b6752b362cdfc9a148b7c1eac2cacbb";
   };
   kmod-ipt-tarpit = {
     version = "6.18.44.3.30-r1";
@@ -3643,7 +3643,7 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-tarpit-any" ];
-    sha256 = "503ad55062a0229941fc80ac512f501fcb8eca6d86fc0158676dab32ab65e8d6";
+    sha256 = "1fb3b21c41b18873dcadaf89f7418d35a436e031ff91e579417695532af6c518";
   };
   kmod-ipt-tee = {
     version = "6.18.44-r1";
@@ -3655,7 +3655,7 @@
       "kmod-nf-dup-inet"
     ];
     provides = [ "kmod-ipt-tee-any" ];
-    sha256 = "c7435b4e7817af832f421dc0d28c2d3f71e7b35b3cbf61a42352490b0c3fbb7b";
+    sha256 = "2547404aa2677c148a4890d15dd87402943d18a77884f327fdc549b28868c7d7";
   };
   kmod-ipt-tproxy = {
     version = "6.18.44-r1";
@@ -3667,7 +3667,7 @@
       "kmod-nf-tproxy"
     ];
     provides = [ "kmod-ipt-tproxy-any" ];
-    sha256 = "b507245985472469bd6958d01984bff7e6015a9d276eebc92baf83c1b66d5c78";
+    sha256 = "2cc89ff9d480845398159f7712cbe51ce84ee989f3163081a8579730f681a2f9";
   };
   kmod-ipt-u32 = {
     version = "6.18.44-r1";
@@ -3677,42 +3677,42 @@
       "kmod-ipt-core"
     ];
     provides = [ "kmod-ipt-u32-any" ];
-    sha256 = "dfab8b7219a368339d741764a7050661746d8e4a47bcebb52a233f4d36e7fa67";
+    sha256 = "d9f63cb617835474622c7dd116277dc354fda5cb85e82f6f84d5204feb01ef6a";
   };
   kmod-iptables = {
     version = "6.18.44-r1";
     filename = "kmod-iptables-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-iptables-any" ];
-    sha256 = "791bf8cf34ee89ebaed021b1d45b4b14a73c3347c6f5fac5bd9171b31702d53d";
+    sha256 = "158feaf5677c9fe25df0ded9cf0653b646e2fd333fae4f0ffafc5c939185ac90";
   };
   kmod-iptunnel = {
     version = "6.18.44-r1";
     filename = "kmod-iptunnel-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-iptunnel-any" ];
-    sha256 = "045315bb6f7658a5d4db6c0d59ee0733fddb722412c51005bdbf9cb6ac037e1a";
+    sha256 = "6de158eb1450c8c22a64da1232880c20a9d9f5d8eda0572ea1cea4f5ff22f8d4";
   };
   kmod-iptunnel4 = {
     version = "6.18.44-r1";
     filename = "kmod-iptunnel4-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-iptunnel4-any" ];
-    sha256 = "4d829a6610b95e5a336bcf060592a2d69bec34ad132053ac80cc4873f290d5fb";
+    sha256 = "af451af55f7e3089ee72ecff33af2f534217802c5db7c58b3117854b8ccd555d";
   };
   kmod-iptunnel6 = {
     version = "6.18.44-r1";
     filename = "kmod-iptunnel6-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-iptunnel6-any" ];
-    sha256 = "28f53ed55a0d1de53cdc22d606b3a06c5f1c2e149d97b6668fce74a559225835";
+    sha256 = "220a94751190903689bdee4dc180eb636ce0d1c37822e5aaa1751fbff17fc9fa";
   };
   kmod-ipvlan = {
     version = "6.18.44-r1";
     filename = "kmod-ipvlan-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ipvlan-any" ];
-    sha256 = "7b667544d97e07618f8843d1bbafac488470b9f7f7f30b7a59a0a82ebba2b806";
+    sha256 = "9163fd184e24d1c15f38ad097d7aef6487561f745771b857c05bbeb60b59b379";
   };
   kmod-iscsi-initiator = {
     version = "6.18.44-r1";
@@ -3723,7 +3723,7 @@
       "kmod-scsi-core"
     ];
     provides = [ "kmod-iscsi-initiator-any" ];
-    sha256 = "ceea72968b776230835a9a0850260659d4f64803f6fe27be1d134c06c943ceb3";
+    sha256 = "2c8fc2abb2b602994c77a6e58072e71d697b5a7c13736aaba7f037fb6785d4a7";
   };
   kmod-jool-netfilter = {
     version = "6.18.44.4.1.15-r1";
@@ -3734,7 +3734,7 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-jool-netfilter-any" ];
-    sha256 = "6b918f2693ab0587fe23f34eb8f5eafe0c317e7681a54d36e1422311fe3577a1";
+    sha256 = "4277defdd2fc5b8403e908f20adee91874b6920911a5560525af1e2100e2ba9d";
   };
   kmod-keys-encrypted = {
     version = "6.18.44-r1";
@@ -3748,7 +3748,7 @@
       "kmod-keys-trusted"
     ];
     provides = [ "kmod-keys-encrypted-any" ];
-    sha256 = "9f6b76f33c1d70467de643670b248b970954fb5a27db082dc9a62aedbe5093c8";
+    sha256 = "6efe00b4202ddad6ecca1a240192deabdd9731da7c0cade15cf4128ea398a445";
   };
   kmod-keys-trusted = {
     version = "6.18.44-r1";
@@ -3761,7 +3761,7 @@
       "kmod-tpm"
     ];
     provides = [ "kmod-keys-trusted-any" ];
-    sha256 = "502640925baac0c17aefbb1382365e987a1eae3cd46954057019822e665e3b71";
+    sha256 = "2df9aa04dd86181c012767cd14b2d5e53c10efec866fa4a5276a5bdf373107dd";
   };
   kmod-l2tp = {
     version = "6.18.44-r1";
@@ -3772,7 +3772,7 @@
       "kmod-udptunnel6"
     ];
     provides = [ "kmod-l2tp-any" ];
-    sha256 = "1d42c88742fadb5cce85e5f029e1c051d4000bca72ea84218b28b5b5c92764fc";
+    sha256 = "af118e13fc3a87e0a1f70bb24a79decf328289466cfe651766af404872a5e920";
   };
   kmod-l2tp-eth = {
     version = "6.18.44-r1";
@@ -3782,7 +3782,7 @@
       "kmod-l2tp"
     ];
     provides = [ "kmod-l2tp-eth-any" ];
-    sha256 = "d116500412ee2c5896aac2e30dffe069a3b751f3024483a5aebc4471626da9d4";
+    sha256 = "004963b81ba4dbf26ccbd3da97992349c09dbc7e5a52f79de976526da3262c40";
   };
   kmod-l2tp-ip = {
     version = "6.18.44-r1";
@@ -3792,21 +3792,21 @@
       "kmod-l2tp"
     ];
     provides = [ "kmod-l2tp-ip-any" ];
-    sha256 = "d71fcc6e9d9815bd5cae15d1d65f426461a0ec8560425417558ccf7a70dc99d7";
+    sha256 = "14953e3d5542f56bfa8992e4444ca2ba6a0d67d0f6cf05ef896f2f2036c8a6a3";
   };
   kmod-leds-gpio = {
     version = "6.18.44-r1";
     filename = "kmod-leds-gpio-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-leds-gpio-any" ];
-    sha256 = "a71e4ad1dd9b6fec352d3d9ad398a50b20ee2f3c7ac4b9630a97870cd386b809";
+    sha256 = "8628105e5d47f5007356243542588ea21fceb094b9df04084384f0f19bb666ea";
   };
   kmod-leds-group-multicolor = {
     version = "6.18.44-r1";
     filename = "kmod-leds-group-multicolor-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-leds-group-multicolor-any" ];
-    sha256 = "2453e5f2bc8b0e74ab52d13a58ca207d9191a1ae621b3500d684f3a06210146f";
+    sha256 = "4fcef21cd520f735c36a5da849a4a9066a8d58ab4a2ec82bfd5000d1255b4700";
   };
   kmod-leds-ktd202x = {
     version = "6.18.44-r1";
@@ -3817,7 +3817,18 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-leds-ktd202x-any" ];
-    sha256 = "23f1791e573fe24cc6944fe340472a94cb2b627d3862bad2c22ad1941118a18e";
+    sha256 = "6a1547ec4ae657ae0df6f57b4b533f623d81c2bd178f48f369bf55d873f0070c";
+  };
+  kmod-leds-lp5521 = {
+    version = "6.18.44-r1";
+    filename = "kmod-leds-lp5521-6.18.44-r1.apk";
+    depends = [
+      "kernel"
+      "kmod-i2c-core"
+      "kmod-leds-lp55xx-common"
+    ];
+    provides = [ "kmod-leds-lp5521-any" ];
+    sha256 = "8d8f9817d85c971775640f39eefd10f18fc1130fb362cc82c60b88a38bc040ff";
   };
   kmod-leds-lp5523 = {
     version = "6.18.44-r1";
@@ -3828,7 +3839,7 @@
       "kmod-leds-lp55xx-common"
     ];
     provides = [ "kmod-leds-lp5523-any" ];
-    sha256 = "c5829997898007dc8add69b2b101325152fea62f99698c1ec2990648939bbb13";
+    sha256 = "29eb899f9df524a55edc6dce8334044690403711d556469b53aa81ff39fd8c51";
   };
   kmod-leds-lp5562 = {
     version = "6.18.44-r1";
@@ -3839,7 +3850,7 @@
       "kmod-leds-lp55xx-common"
     ];
     provides = [ "kmod-leds-lp5562-any" ];
-    sha256 = "81531d244e9ebfbc20b8abc8c1d4672a01b8e1a21c36da841900380fd18ce1d0";
+    sha256 = "49c63f386347bfa196c69d766f217907a9132b5a710d628f124809e4f87529fd";
   };
   kmod-leds-lp55xx-common = {
     version = "6.18.44-r1";
@@ -3849,7 +3860,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-leds-lp55xx-common-any" ];
-    sha256 = "f04e5be188428594feaadf316e29b93aa8bc25dc3fc0cf0e246ca4ea85eecfa1";
+    sha256 = "5105a0c9e576fc65b6145cc34773dfa866f2c59187d75991ed2e61ee999cbf1d";
   };
   kmod-leds-pca955x = {
     version = "6.18.44-r1";
@@ -3859,7 +3870,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-leds-pca955x-any" ];
-    sha256 = "6aaf9b8cc41553acccd2fbc9adf09f1348105a2eb2baa22061a371d5c7678211";
+    sha256 = "9e67bbc31e70e7a0fe81b5fc36dcff446c4924bb33da75b2d05eaf58d87c1460";
   };
   kmod-leds-pca963x = {
     version = "6.18.44-r1";
@@ -3869,7 +3880,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-leds-pca963x-any" ];
-    sha256 = "208c5cb7464fa67ff37d622cf4c0796bac8c6f2e6cd3ff35d85ec84a32e50824";
+    sha256 = "2c7109bf014ff6b5ec4c25b5959dc1ed8b246d31e44198858b6541727e175db0";
   };
   kmod-leds-st1202 = {
     version = "6.18.44-r1";
@@ -3880,7 +3891,7 @@
       "kmod-ledtrig-pattern"
     ];
     provides = [ "kmod-leds-st1202-any" ];
-    sha256 = "f7587ad09b9d399fe141164ebb07014990074d49e11a2a953ed6629d8fcaac5d";
+    sha256 = "651cafbebddb718a0b76239e39cd3ae06c9ae3cbf03dda41c91d14066a5eaf9e";
   };
   kmod-leds-tlc591xx = {
     version = "6.18.44-r1";
@@ -3891,63 +3902,63 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-leds-tlc591xx-any" ];
-    sha256 = "7d0ca19fe1f92a6758f0e2723267cbefde59591da69c6fccf7c828a942ba303d";
+    sha256 = "50d6e5207fc929db6a62f680e1562a3f4a94f9c17b103d5800adb148a60c655f";
   };
   kmod-leds-uleds = {
     version = "6.18.44-r1";
     filename = "kmod-leds-uleds-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-leds-uleds-any" ];
-    sha256 = "7e9e4a0cd1b314b60c458ac11c6e9da28fa2b9642a5ad3492c38cfe4d021d927";
+    sha256 = "9d826d7f1623d42a4a87f0241a4073104c76218d809d30956855ac4f4032823f";
   };
   kmod-ledtrig-activity = {
     version = "6.18.44-r1";
     filename = "kmod-ledtrig-activity-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ledtrig-activity-any" ];
-    sha256 = "73004e83f88a86235333c4da910863d2c26b4443de39ebf6623a9025ffe417df";
+    sha256 = "ff0fcaf8ea29802833854847f2012893c94abdd5f747ed79972370344ab4d119";
   };
   kmod-ledtrig-gpio = {
     version = "6.18.44-r1";
     filename = "kmod-ledtrig-gpio-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ledtrig-gpio-any" ];
-    sha256 = "46bb5156c7c624c216950f63686c2501835ce0e758709a020d214222d62866ad";
+    sha256 = "2010dee38bfc78d68aaa26f10b856905aade0d91bee340d4d1f2ba1c15ded25a";
   };
   kmod-ledtrig-network = {
     version = "6.18.44-r1";
     filename = "kmod-ledtrig-network-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ledtrig-network-any" ];
-    sha256 = "9d16d14961dbd23328fee54b6e5a42b3b81f46fc05708ad5f5e9746ef7fd61d8";
+    sha256 = "1bbbcca125e3e40146f87c6a7f6aed833e53477c096aab6c338c627f1bcc4a46";
   };
   kmod-ledtrig-oneshot = {
     version = "6.18.44-r1";
     filename = "kmod-ledtrig-oneshot-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ledtrig-oneshot-any" ];
-    sha256 = "2032528d04a11818e35ec4dbb78803df1ef219dd4c51c06b0428659f2653a446";
+    sha256 = "5327343872db37a5fe879a51f3ec41e725651cb93d6860a534f38840d30462d1";
   };
   kmod-ledtrig-pattern = {
     version = "6.18.44-r1";
     filename = "kmod-ledtrig-pattern-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ledtrig-pattern-any" ];
-    sha256 = "27f0f690239c20c7f8a0a4d6aa49dc8db2995aaf3c8f4d189b5c45c65fbc3649";
+    sha256 = "63d1e5d4af3fe916ecf6dda2c54241f7c6e59f50625c277910ce9c31227c88d3";
   };
   kmod-ledtrig-transient = {
     version = "6.18.44-r1";
     filename = "kmod-ledtrig-transient-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ledtrig-transient-any" ];
-    sha256 = "2768d46f80ab950d3273bfd421d42debb977681bb770ac21125f334b49bbb252";
+    sha256 = "e765c6ff74e0b16e9ce866a973d70956abf35b60aa15ddbae2dd4718f2685915";
   };
   kmod-ledtrig-tty = {
     version = "6.18.44-r1";
     filename = "kmod-ledtrig-tty-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ledtrig-tty-any" ];
-    sha256 = "425c9fe65323398bfc4f27e6b10e640c53ea0832341b57579ff95bc6d30abd55";
+    sha256 = "cfa83c6a409f077735751a1a0f8debe07ca53684e11142efb636956552530a61";
   };
   kmod-lib-842 = {
     version = "6.18.44-r1";
@@ -3958,49 +3969,49 @@
       "kmod-crypto-crc32"
     ];
     provides = [ "kmod-lib-842-any" ];
-    sha256 = "4cc2407b283e888a6c462f23a0a73167d28151891061e8bfb44343c0af319c4e";
+    sha256 = "4782ebc1cbe8368d9bf07ec02cfea4333d073264892b350440ddf2a8fe27356a";
   };
   kmod-lib-cordic = {
     version = "6.18.44-r1";
     filename = "kmod-lib-cordic-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-cordic-any" ];
-    sha256 = "a1ddc4fdbd914cb59cf8d1714238fdf702f51376e2d2a921f7a8b5123aae2066";
+    sha256 = "acd56f370f681b1b252034ba7db29d7dfc9f04fdfcad40aa7760e92ffce75830";
   };
   kmod-lib-crc-ccitt = {
     version = "6.18.44-r1";
     filename = "kmod-lib-crc-ccitt-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-crc-ccitt-any" ];
-    sha256 = "ab8c776614d8a6507e84f3d9bb5cb4d36036c6d86fc5329e962581f290515738";
+    sha256 = "3882a6e28995794853feb26f7d8d819bfa45be7e2f78adf24d9572a60e84976e";
   };
   kmod-lib-crc-itu-t = {
     version = "6.18.44-r1";
     filename = "kmod-lib-crc-itu-t-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-crc-itu-t-any" ];
-    sha256 = "4ba46c3c5bb9991ada686a51b11f6426874122cf48d15dd1ecb2ef0c61c1bd93";
+    sha256 = "553e55790685755aa2be2ef1a827c456c1a051cc71d500c491c5a900ea371b11";
   };
   kmod-lib-crc16 = {
     version = "6.18.44-r1";
     filename = "kmod-lib-crc16-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-crc16-any" ];
-    sha256 = "a9169e9503626dc27710194b961bb32821c1f178ca7b7dc2b467c14e41d231f4";
+    sha256 = "44c91bfe8a3c735fdd6b60c9835e9bffa47b89d918814e679d54b95d7a95a8a8";
   };
   kmod-lib-crc7 = {
     version = "6.18.44-r1";
     filename = "kmod-lib-crc7-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-crc7-any" ];
-    sha256 = "4a59d4070dbbac983beab623d26a6ac25dab606e953cbd4d5d50e3486acbb77b";
+    sha256 = "675626cf850d93f92c03509cbaecd7fce505e54c30324ede1078d62d0a0d67cb";
   };
   kmod-lib-crc8 = {
     version = "6.18.44-r1";
     filename = "kmod-lib-crc8-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-crc8-any" ];
-    sha256 = "8b2f7a4efe091e0201ae4a8ef6beb39037f7975278abea4b10815ed760070870";
+    sha256 = "ef97d4cb4c12ba5fb403eb96e50a4b15154c782e6f9ee5fd650220a4b292fbe4";
   };
   kmod-lib-lz4 = {
     version = "6.18.44-r1";
@@ -4011,14 +4022,14 @@
       "kmod-lib-lz4-decompress"
     ];
     provides = [ "kmod-lib-lz4-any" ];
-    sha256 = "be5ed21df7fc7fe2d055c94d90f2d75cabfa8dc9265db773732cb84459c72b5a";
+    sha256 = "eac4258b47c67d80d65415026e418e468a10ba8d52749fb208a2fe7316fe87f4";
   };
   kmod-lib-lz4-decompress = {
     version = "6.18.44-r1";
     filename = "kmod-lib-lz4-decompress-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-lz4-decompress-any" ];
-    sha256 = "92c0e250751676ca182f827a665b0ac48c1915c7acc09e0d30a8fe6bfef5d00b";
+    sha256 = "92d7662e47238a6909c73c3ff4d9377b3a2dacfee166189ad1b964ac976879ab";
   };
   kmod-lib-lz4hc = {
     version = "6.18.44-r1";
@@ -4029,7 +4040,7 @@
       "kmod-lib-lz4-decompress"
     ];
     provides = [ "kmod-lib-lz4hc-any" ];
-    sha256 = "99826284c6111bee7321507eb333a4c0ee57ad1440b9eeeabe73ee60f28d495f";
+    sha256 = "7bc9ed392d49312d36e887b8e4f57a88c239580405ac48a0f4c1915919c2580e";
   };
   kmod-lib-lzo = {
     version = "6.18.44-r1";
@@ -4039,49 +4050,49 @@
       "kmod-crypto-acompress"
     ];
     provides = [ "kmod-lib-lzo-any" ];
-    sha256 = "4ee1f5f030c55439c338733930a725a815d2ac323b00db855ab93f708c305ef9";
+    sha256 = "81ae055849339e49f54ef424fdddeeea4b1efde65bcea00e1d550c3406bb374e";
   };
   kmod-lib-raid6 = {
     version = "6.18.44-r1";
     filename = "kmod-lib-raid6-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-raid6-any" ];
-    sha256 = "0e7c32c73ae633d7a1cba7a1f8d0ea79f77c6472f2f2eeefd65055b60c3464c8";
+    sha256 = "9c30020f3b1a71e5f4415a2c07d44484875039edead5d4622178c804f466206d";
   };
   kmod-lib-textsearch = {
     version = "6.18.44-r1";
     filename = "kmod-lib-textsearch-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-textsearch-any" ];
-    sha256 = "4216d3abbce8797eb92ead71ae785d47da98aba094dd90312e5737e89c1ca6f4";
+    sha256 = "ef45ffb3c8399a04a6db055ede51f034a1117cb6782499482fa5922c53ad634d";
   };
   kmod-lib-xor = {
     version = "6.18.44-r1";
     filename = "kmod-lib-xor-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-xor-any" ];
-    sha256 = "b197a744da4a7af1bdaf8825e8ded1e35d5cca0ea145667019e163e7bb96f007";
+    sha256 = "8bf46c554644deead8df9aac24224442061b578c81986d6e98c2d99028be6544";
   };
   kmod-lib-xxhash = {
     version = "6.18.44-r1";
     filename = "kmod-lib-xxhash-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-xxhash-any" ];
-    sha256 = "d45718f0535cbce9459936ee99226fa81af52de14a79e0dd6b8884714e5cf8f6";
+    sha256 = "de6a74ea8069b23b8cc5870765a14f2af3396197365468124303d6c60669ab21";
   };
   kmod-lib-zlib-deflate = {
     version = "6.18.44-r1";
     filename = "kmod-lib-zlib-deflate-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-zlib-deflate-any" ];
-    sha256 = "d9dea7e1e5df488c67c2f582c6f1f6e05096588e5d2dce146da41261feee951c";
+    sha256 = "f982c5e69b67bcf32165b555ca39d45047ce337691ac93173307b555480aa83e";
   };
   kmod-lib-zlib-inflate = {
     version = "6.18.44-r1";
     filename = "kmod-lib-zlib-inflate-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lib-zlib-inflate-any" ];
-    sha256 = "299d60cce89ae19674212edc1697c942d343a12433a6372c9ff9562e4610d7fe";
+    sha256 = "7949d8a74e69d29de16041f2f8c8f1599848f8f61dc46c04ec0ffba33ea92b29";
   };
   kmod-lib-zstd = {
     version = "6.18.44-r1";
@@ -4092,28 +4103,28 @@
       "kmod-lib-xxhash"
     ];
     provides = [ "kmod-lib-zstd-any" ];
-    sha256 = "33b912ccda5bb30474675b3c13bfe587e5aba78db19d0ecde54fbb6cc2528b11";
+    sha256 = "423d902b87e75e629a8bcf400b283b69850234458fdff2ac202d49f1cb622477";
   };
   kmod-libphy = {
     version = "6.18.44-r1";
     filename = "kmod-libphy-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-libphy-any" ];
-    sha256 = "b4c84f38156df480f8f7f0494b7e576c735560ec3dfa2ac7428edd835a2d1c98";
+    sha256 = "45521a85680b49cc6685d33ca0208c7f3d6adc48eec80ae581f9fa8b5402897d";
   };
   kmod-lkdtm = {
     version = "6.18.44-r1";
     filename = "kmod-lkdtm-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-lkdtm-any" ];
-    sha256 = "2d785b4fb0c1a58779f56700ab460847a357a8194bcc591499fc4e80ef172a51";
+    sha256 = "a918b934d56b55e7a732ccc9f55ea9f87cad31bf628d3cf3c5773e700852d3eb";
   };
   kmod-loop = {
     version = "6.18.44-r1";
     filename = "kmod-loop-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-loop-any" ];
-    sha256 = "e2597fdc2474855926e1c0a994b615251d2c7c3af8a9466faae5c7bdf9bcc052";
+    sha256 = "377503acefc96f8c7a3e7773d31ea8a80b990104d6c9db7b71dcbff9667778d6";
   };
   kmod-lp = {
     version = "6.18.44-r1";
@@ -4123,7 +4134,7 @@
       "kmod-ppdev"
     ];
     provides = [ "kmod-lp-any" ];
-    sha256 = "c0d3812cc8a28d04e9d3b0050212667963db635c1bce7a0d0a163390ace2a708";
+    sha256 = "99ab958b6dcb7b79859bf6719e83a89bb826b86620a9fd34f110008ca1b04b2c";
   };
   kmod-mac80211 = {
     version = "6.18.44.6.18.39-r3";
@@ -4137,7 +4148,7 @@
       "kmod-crypto-gcm"
     ];
     provides = [ "kmod-mac80211-any" ];
-    sha256 = "06a48b702a41c5259fce36806d16ee878085108ccf67566abd4dbcf130a22bec";
+    sha256 = "89d61f918663f1a7a0d15d96c9a2aaa23c134a137f450a2987b5b39e4804f1a0";
   };
   kmod-mac80211-hwsim = {
     version = "6.18.44.6.18.39-r3";
@@ -4147,7 +4158,7 @@
       "kmod-mac80211"
     ];
     provides = [ "kmod-mac80211-hwsim-any" ];
-    sha256 = "f9315744b040fc06a104318502150a94ebb18b09d0e6fc99e6d558215ca3a87e";
+    sha256 = "74e37680eab8fbbb98a24392177640dda77e67ead8102e823ad454c5104103db";
   };
   kmod-mac802154 = {
     version = "6.18.44-r1";
@@ -4159,7 +4170,7 @@
       "kmod-lib-crc-ccitt"
     ];
     provides = [ "kmod-mac802154-any" ];
-    sha256 = "2b9255522984e9175519d2fb64fcf3c1cdfde992aba23668b8260de5f2702019";
+    sha256 = "f1cb23c2eaf16613f5daefdbc57b04e5269505d3ca8ca5aa4e77e5dacc676b22";
   };
   kmod-macremapper = {
     version = "6.18.44.1.1.0-r2";
@@ -4170,7 +4181,7 @@
       "kmod-cfg80211"
     ];
     provides = [ "kmod-macremapper-any" ];
-    sha256 = "2435dc2ec43764f46a000cd52eec603acde9b8080cd22d65517b9559e49bfd18";
+    sha256 = "3ef895da40abffeec1ca21cc2261077f1e6cba9b007d83c012e2b28a78067366";
   };
   kmod-macsec = {
     version = "6.18.44-r1";
@@ -4180,14 +4191,14 @@
       "kmod-crypto-gcm"
     ];
     provides = [ "kmod-macsec-any" ];
-    sha256 = "73a2c87731ba2ccc5b262132763486ef993dde31d41e16197cce202902f5ec0c";
+    sha256 = "75e2dd50b10740a98d4ab9eddc043f6581da26a95b2b6bb55d672ba8e1bab3e3";
   };
   kmod-macvlan = {
     version = "6.18.44-r1";
     filename = "kmod-macvlan-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-macvlan-any" ];
-    sha256 = "00a1a24b89e9053d0b3bab9cff1d64fab9378ac60d7222c500a523374c5b3982";
+    sha256 = "78c9478c9db19c458f3b4bae7e7170ad4e456db39ebe77ad8a49c738184e08a0";
   };
   kmod-md-linear = {
     version = "6.18.44-r1";
@@ -4197,14 +4208,14 @@
       "kmod-md-mod"
     ];
     provides = [ "kmod-md-linear-any" ];
-    sha256 = "658b16e0c5b17f997d93cb201eb3edefa9b9c5c9d2c079aef0f2de0c7a9c11c1";
+    sha256 = "2f255eecb40319837704bfc50ea0014765ed754f3b7efd0220db50770fb5f043";
   };
   kmod-md-mod = {
     version = "6.18.44-r1";
     filename = "kmod-md-mod-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-md-mod-any" ];
-    sha256 = "2522a9cf38e174c614d8579d0e4112c18a8a28ee54161ac2ba6f7bf29400448a";
+    sha256 = "612f34fff579dc772c39e158ac0ff21f283e8d29b3aed3132e1a77d8a9c722ab";
   };
   kmod-md-raid0 = {
     version = "6.18.44-r1";
@@ -4214,7 +4225,7 @@
       "kmod-md-mod"
     ];
     provides = [ "kmod-md-raid0-any" ];
-    sha256 = "e998878452bfe71ac2ac132f7f011b972a5f99ddbf53dcc5cf27dcce9d337d6f";
+    sha256 = "6ee6ac0bf1d9de7187dd124d970ca94d1e9bf94a1f530ae978b98d00cd980c0e";
   };
   kmod-md-raid1 = {
     version = "6.18.44-r1";
@@ -4224,7 +4235,7 @@
       "kmod-md-mod"
     ];
     provides = [ "kmod-md-raid1-any" ];
-    sha256 = "912cb24f7055e7e22994a0f420cdc20bb3d6a5ae25234741d433f50887a93f3c";
+    sha256 = "d02d57893e7012ebbd9810879d7b35cab8d64dbfba47ae6ed2c62f5128710e0b";
   };
   kmod-md-raid10 = {
     version = "6.18.44-r1";
@@ -4234,7 +4245,7 @@
       "kmod-md-mod"
     ];
     provides = [ "kmod-md-raid10-any" ];
-    sha256 = "c361d10940bd8966376c8e92c73edb81921e67bea491fb1c3a78efcd569362bc";
+    sha256 = "c9305320a7229a248935b6cad88edd0896774fd1621147a65795f1484f8b2714";
   };
   kmod-md-raid456 = {
     version = "6.18.44-r1";
@@ -4246,7 +4257,7 @@
       "kmod-md-mod"
     ];
     provides = [ "kmod-md-raid456-any" ];
-    sha256 = "707af09f090df807071d6af4c809d885e1740c5f1db48e4bd730953906ce4e93";
+    sha256 = "f6e9ca09ac4502814c74d4644490c32068efdfbc5fce3396fb54a98f9e63a259";
   };
   kmod-mdio-devres = {
     version = "6.18.44-r1";
@@ -4256,7 +4267,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-mdio-devres-any" ];
-    sha256 = "86466b4252a5ac38fd3d14e9106d19f7d676d3a6828f8353947bb8a9d3a015a5";
+    sha256 = "1139a79d67346fb5e472b477b5021bfda6917a2cd2d0fe61cd4998b7f593ef65";
   };
   kmod-mdio-gpio = {
     version = "6.18.44-r1";
@@ -4266,7 +4277,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-mdio-gpio-any" ];
-    sha256 = "9a9f31ec8e23368e1059bd053c4d3219d930bc7e200d94d7a533629bbdab3488";
+    sha256 = "810fe3f4ec1023e459f9a553fd7425d82cce86fb742f54fbcee648c8751d11e6";
   };
   kmod-mdio-netlink = {
     version = "6.18.44.1.3.2-r1";
@@ -4276,21 +4287,21 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-mdio-netlink-any" ];
-    sha256 = "c380ae7367af433299a625248907179e5aa462d2b6210dcf1799c90eaa605fca";
+    sha256 = "4802188a2efbe7e913866d07a79fbba2d986ffdd1633e91614c4057f9ff2b031";
   };
   kmod-media-controller = {
     version = "6.18.44-r1";
     filename = "kmod-media-controller-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-media-controller-any" ];
-    sha256 = "8f682496516a619a3813520a515a3e1c87a3a167d273f8a05915289425a20595";
+    sha256 = "90bf1006ccaa0232288b7103563bece7b1702c0a79c843f673f674d1de014764";
   };
   kmod-mfd = {
     version = "6.18.44-r1";
     filename = "kmod-mfd-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mfd-any" ];
-    sha256 = "acf343587d91be87ed9f64a1c371a624afbd1d011574dd333d5316b37ec01a49";
+    sha256 = "d076586cef65c05f2849a373633b7ec14cd12ebb99daf34235920c205aecdf6e";
   };
   kmod-mfd-hasivo-stc8 = {
     version = "6.18.44-r1";
@@ -4301,42 +4312,42 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-mfd-hasivo-stc8-any" ];
-    sha256 = "27ecdc3baa02ca54d9e843235342b19e6860fc910f18026b754fb28a1704a87a";
+    sha256 = "baf75aefd07a5223c78039b10500286ed24bb16cbd070d2d38340ab102a4ed0e";
   };
   kmod-mhi-bus = {
     version = "6.18.44-r1";
     filename = "kmod-mhi-bus-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mhi-bus-any" ];
-    sha256 = "9aee86c21a94e3662b2caa4721f1f689e89b3d0766348673077cbb6f7158b6ff";
+    sha256 = "82014cec105c2a7cdacb456dc14b88dba3bae1170cb540fd85b19ba1c621be5a";
   };
   kmod-mii = {
     version = "6.18.44-r1";
     filename = "kmod-mii-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mii-any" ];
-    sha256 = "06a2478515a3399fd1e430cd60996f6e12985b9f84f7ab931b04cb21b7a5687e";
+    sha256 = "e38da5184ba6444857a51dc3aaa4d654231b7e258873711c9c7e6fde295402a2";
   };
   kmod-misdn = {
     version = "6.18.44-r1";
     filename = "kmod-misdn-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-misdn-any" ];
-    sha256 = "a7b2818eb4dc7a50d2e9f2e9fc98b5b58e64f11dbfba608156c05cac46b5533f";
+    sha256 = "47555c300f55b2409888feda98c94ad45c812cb43319706c990af5dfc7559e8f";
   };
   kmod-mlxfw = {
     version = "6.18.44-r1";
     filename = "kmod-mlxfw-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mlxfw-any" ];
-    sha256 = "ca710374b99a73439f473f5cfcc3618fbd5c5dc60717691d406d7cb180af6075";
+    sha256 = "eb59f13879df71ec9dc13507e1d922dc5ce4c6f001e8717d9a54c74ac72c5ce6";
   };
   kmod-mmc = {
     version = "6.18.44-r1";
     filename = "kmod-mmc-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mmc-any" ];
-    sha256 = "abd8088103802e9b87c36ab57e5b7016e1bc7440f428fce27eb714a49b2de547";
+    sha256 = "c9c61358c9b474a040955cd350b0e3a14d604fa9adbd353bf3e24a36aaa029fb";
   };
   kmod-mmc-spi = {
     version = "6.18.44-r1";
@@ -4348,7 +4359,7 @@
       "kmod-mmc"
     ];
     provides = [ "kmod-mmc-spi-any" ];
-    sha256 = "85750749cca7258bbca58d12e4d5171ce07620ca1a384411a45ed21c6ac54e4d";
+    sha256 = "fa9d1bac84855c1f0aa4faa81bc9568fb91b11a14184188633d4ed6a711d5a5f";
   };
   kmod-mpls = {
     version = "6.18.44-r1";
@@ -4358,7 +4369,7 @@
       "kmod-iptunnel"
     ];
     provides = [ "kmod-mpls-any" ];
-    sha256 = "785e08694960987b059841a8c6d48aca8952edd3560757b1b6a6acb022b49ad0";
+    sha256 = "a71c67c71aff7bcfb221b5cc87ff8344239d22a047838307a202cbfeb5178e51";
   };
   kmod-mppe = {
     version = "6.18.44-r1";
@@ -4369,7 +4380,7 @@
       "kmod-ppp"
     ];
     provides = [ "kmod-mppe-any" ];
-    sha256 = "2ec15d3c8d49894110a4163e7ca2e6182d7712720f06114445d0e185ef3572de";
+    sha256 = "a2b476ed552fc732abf20084653bddd46711d0d1f13f188a455fb793970ba072";
   };
   kmod-mrf24j40 = {
     version = "6.18.44-r1";
@@ -4380,7 +4391,7 @@
       "kmod-regmap-spi"
     ];
     provides = [ "kmod-mrf24j40-any" ];
-    sha256 = "8fbd9f8ed03443e1f20502d6aa8cda0993e2f22985baa1c4531ee553f56ceaa2";
+    sha256 = "77b946624ee0db5dff747a22955ab789465ac378f4d576c97a7fa24daead4c45";
   };
   kmod-mt76-connac = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4391,7 +4402,7 @@
       "kmod-mt76-core"
     ];
     provides = [ "kmod-mt76-connac-any" ];
-    sha256 = "4e6405760e5f682aec2b4abb83700d581a1e78bc29d58a51ba7a4d482a7d3603";
+    sha256 = "7393f63cf02465355269e6da42ac1cfaa7e391e48200257d042006305440f298";
   };
   kmod-mt76-core = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4401,7 +4412,7 @@
       "kmod-mac80211"
     ];
     provides = [ "kmod-mt76-core-any" ];
-    sha256 = "db99bce8406afaae29d193f007933ee9ea5f86984e6e63875596694a02bfdd4e";
+    sha256 = "c8f3e9a60087f936153bc79bca93fe591408674e3a1a309ee24593e33fbc706e";
   };
   kmod-mt76-sdio = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4413,7 +4424,7 @@
       "kmod-mt76-core"
     ];
     provides = [ "kmod-mt76-sdio-any" ];
-    sha256 = "73ed25c1936a22fbf137b489fdcd70f6807da86ec15ffe01af6ae5fedb9e4743";
+    sha256 = "a1ec08e5df47099ef7d64f1df14ca1add509dff1e002fbe40da1e329ae56492b";
   };
   kmod-mt7663-firmware-ap = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4423,7 +4434,7 @@
       "kmod-mac80211"
     ];
     provides = [ "kmod-mt7663-firmware-ap-any" ];
-    sha256 = "115a87ed0586f23b481f8a6146285903cd23d4363e37714e7f692aab4c527e3f";
+    sha256 = "a5bc48dd169e6b2ce4c1b1f65e4bccad1ad95ec48cffe6aa0b9257dc07ac10e7";
   };
   kmod-mt7663-firmware-sta = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4433,7 +4444,7 @@
       "kmod-mac80211"
     ];
     provides = [ "kmod-mt7663-firmware-sta-any" ];
-    sha256 = "835a63478e32f1491459f07598ff60a4dd338fd813d06b4a1e325280361f0512";
+    sha256 = "9f45814aecbe8aa2653851a8d48c3b7e5a93d12b3acc2c1b1d96fc142a608e81";
   };
   kmod-mt7921-common = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4446,7 +4457,7 @@
       "kmod-mt792x-common"
     ];
     provides = [ "kmod-mt7921-common-any" ];
-    sha256 = "144e04a89cbf9a634750af637502bf21c3a38a94b11e558c64579b675fadc2e1";
+    sha256 = "af1876bcf6db1b3f0cfc2f6070e52efb5615171e00c281e3fcdd7e9cb3c6acde";
   };
   kmod-mt7921-firmware = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4456,7 +4467,7 @@
       "kmod-mac80211"
     ];
     provides = [ "kmod-mt7921-firmware-any" ];
-    sha256 = "28a2bc283d4a16c2d8f97d74915598f6981ca974bd266ee2f977561c69ee4f8c";
+    sha256 = "a97c82374fbaf8a8bd9e3c80c82828da837e6a98253365844a96e4e7d6bae1a8";
   };
   kmod-mt7921s = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4468,7 +4479,7 @@
       "kmod-mt7921-common"
     ];
     provides = [ "kmod-mt7921s-any" ];
-    sha256 = "72536979cb6232a9459c5e0f4fd4c4d8dc08c07169e2eeb03677dbdd21dd8055";
+    sha256 = "8d94e8b70a09ab9b92f06f677560f6cd1798e9ba4c99a9fb2d790643128f6382";
   };
   kmod-mt7922-firmware = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4478,7 +4489,7 @@
       "kmod-mac80211"
     ];
     provides = [ "kmod-mt7922-firmware-any" ];
-    sha256 = "99fe1e4bc6e5464432dd1db22a51d02767eaf7d6b8aa3fa2d67afcb9be5eb0f0";
+    sha256 = "8fff14153d4c9fe43cf9fd2ae74d293f144882344f9342887647203b9dfa748e";
   };
   kmod-mt792x-common = {
     version = "6.18.44.2026.07.01~59676919-r1";
@@ -4489,42 +4500,42 @@
       "kmod-mt76-connac"
     ];
     provides = [ "kmod-mt792x-common-any" ];
-    sha256 = "704f615f83fde61c39bf40215bc1ac5e470aecc08e22abe1886508629342e885";
+    sha256 = "adf7256740abf7c6f21eae67632b00084dd72782b9523e5d333626d0be339a8e";
   };
   kmod-mtd-rw = {
     version = "6.18.44.2021.02.28~e8776739-r1";
     filename = "kmod-mtd-rw-6.18.44.2021.02.28~e8776739-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mtd-rw-any" ];
-    sha256 = "e18e80b3e0b54e03783e582d69ec5a17839d1062ff91a45694debfe267a38c06";
+    sha256 = "e0053c4434b96004e7616bb1662b5530cd09cd1e418e785014a9e42852b49a44";
   };
   kmod-mtdoops = {
     version = "6.18.44-r1";
     filename = "kmod-mtdoops-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mtdoops-any" ];
-    sha256 = "57f4250f333612734d33a9f0c38176a1dbed55da2bf5408fb903f736191cb781";
+    sha256 = "819da6afb6aa2f61120bb07495a6ca86c84004cd9e2191955c7f5675beafea31";
   };
   kmod-mtdram = {
     version = "6.18.44-r1";
     filename = "kmod-mtdram-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mtdram-any" ];
-    sha256 = "e636de3fc6a9cc08c16fa09a6362c029eaa62262c1c946bd7e13eb1a045861c4";
+    sha256 = "112108291ed77ebcdba82243b9279766351289dcf5bb262b5d3d3d8629d796fe";
   };
   kmod-mtdtests = {
     version = "6.18.44-r1";
     filename = "kmod-mtdtests-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mtdtests-any" ];
-    sha256 = "48edbea2e6d8f85b5e723868993e581b8c72c3f65913f45e8909de1e38c3a954";
+    sha256 = "41fa8b0780d847e43e553a35d1cab649617d0f4039901c59c90251727f058cf4";
   };
   kmod-mux-core = {
     version = "6.18.44-r1";
     filename = "kmod-mux-core-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-mux-core-any" ];
-    sha256 = "e1bfeb8a852d003f77fb27cc5136df65a94b3bfcc853039ec66c56e52ffc10f0";
+    sha256 = "748210bf127d543544f53711ddd756e5fb31ed3816379e9f1501fdb194666767";
   };
   kmod-mux-gpio = {
     version = "6.18.44-r1";
@@ -4534,7 +4545,7 @@
       "kmod-mux-core"
     ];
     provides = [ "kmod-mux-gpio-any" ];
-    sha256 = "46c204ec3b848f542b9569b7206ab78110fb62bcaffcd741cf446c4809190e9e";
+    sha256 = "b707e16f90592de61d76949b24f4da5f81e01984c88fff639badad1937aff77d";
   };
   kmod-mux-mmio = {
     version = "6.18.44-r1";
@@ -4545,7 +4556,7 @@
       "kmod-regmap-mmio"
     ];
     provides = [ "kmod-mux-mmio-any" ];
-    sha256 = "6f6e3905f0c7679b06aab1c7bd8f1bf93c4e3736f36bfc3388769f70f596e530";
+    sha256 = "6da59a7cee34809f7270ec79c97b867f55a196d9ad2b4d0495eb6ed1ee09bfdd";
   };
   kmod-mwifiex-sdio = {
     version = "6.18.44.6.18.39-r3";
@@ -4557,7 +4568,7 @@
       "mwifiex-sdio-firmware"
     ];
     provides = [ "kmod-mwifiex-sdio-any" ];
-    sha256 = "09dd5f8fa6a91526366858dd210c5f091de2544b6dff4eb29d0f97cea2e97a4c";
+    sha256 = "46978bc5eca9e7954c4fa262ee736924e1ebb523d3e85c34afda5d31f102271c";
   };
   kmod-nat46 = {
     version = "6.18.44.2025.11.04~adb2f72e-r1";
@@ -4567,14 +4578,14 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-nat46-any" ];
-    sha256 = "68ebe728f6ea08dc238cdc2ef70a0f658fe67b5ed2738e5d953112f9659953a0";
+    sha256 = "1ea74355af222875175d08951343995405a52e9965fcc7991eb93f207c1b0787";
   };
   kmod-nbd = {
     version = "6.18.44-r1";
     filename = "kmod-nbd-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nbd-any" ];
-    sha256 = "fb5f2057d96dc4aaaba19dbba7c637e0cbbf314064e7974e5189758fac7624ae";
+    sha256 = "a65c5cd460d8bc8cb4fd12b53022616e9fce8f38d87ed3ba36d7a5180be1e633";
   };
   kmod-net-selftests = {
     version = "6.18.44-r1";
@@ -4584,21 +4595,21 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-net-selftests-any" ];
-    sha256 = "9ca0d899d6dcce3e7761affbd719bc3f59f6a71c8520d7a15957ccb1676d2b25";
+    sha256 = "06fd8cb2cec74d1e8b1e33759ebdb791b51dbcccbb8ebeb913c51a5b7751093e";
   };
   kmod-netatop = {
     version = "6.18.44.3.1-r1";
     filename = "kmod-netatop-6.18.44.3.1-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-netatop-any" ];
-    sha256 = "95b72d3c0eca901da69bdd1fb218e6e0434a471f11d71993c5453a5b14ccbf49";
+    sha256 = "2f4aec21b2c3cc3f9235d6a7af415b790d0cbbe1b7c652db94702170d973dc22";
   };
   kmod-netconsole = {
     version = "6.18.44-r1";
     filename = "kmod-netconsole-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-netconsole-any" ];
-    sha256 = "cd4d4e6328738dbb18b3c24965a766987d6a14de400fd98078c7164e691f1713";
+    sha256 = "ff64fe5fd127fa5f372da1ded850788ffb455358cc7d6645f7ef25d7d5f7845f";
   };
   kmod-netem = {
     version = "6.18.44-r1";
@@ -4608,14 +4619,14 @@
       "kmod-sched"
     ];
     provides = [ "kmod-netem-any" ];
-    sha256 = "1becb05ff11459a40ff5baa2818521d483be2dcbd698dc982e952f03a3577b45";
+    sha256 = "7b7270f272bce6a87c93c441c4d4486c9e8ecbae4161ad39351fccec19d03089";
   };
   kmod-netlink-diag = {
     version = "6.18.44-r1";
     filename = "kmod-netlink-diag-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-netlink-diag-any" ];
-    sha256 = "604a93b81c843f640dfe5adea491ac3202ca5de5bc6b60d86eae3e7bb01407da";
+    sha256 = "35dd7457da9af42e2078b6647a993e9c21bc3c6ab20269ea78581b0480cb72ba";
   };
   kmod-nf-conncount = {
     version = "6.18.44-r1";
@@ -4625,14 +4636,14 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-nf-conncount-any" ];
-    sha256 = "e54802a9ad0eec950def7d6fbf3518bd635930512cd0d98f3fe58e8b229a7b0e";
+    sha256 = "9fcc0cf4de0f8b4b4e4f360d4bc00e63e0e2fdfc609c03a0fc3b7ec0bdf162f7";
   };
   kmod-nf-conntrack = {
     version = "6.18.44-r1";
     filename = "kmod-nf-conntrack-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nf-conntrack-any" ];
-    sha256 = "958b580c49d3a81c9a56e0ee4c488012c6b14db0c79257a62a05c69881262436";
+    sha256 = "17d4a4b2f997cac04c7bf4c4197cabd7f70a79af1f521d67da9fab00d3192047";
   };
   kmod-nf-conntrack-netlink = {
     version = "6.18.44-r1";
@@ -4643,7 +4654,7 @@
       "kmod-nfnetlink"
     ];
     provides = [ "kmod-nf-conntrack-netlink-any" ];
-    sha256 = "b49eefc55de63e1bf20ecab6600857ec5d701e337ebf6a8a60774b20fbc7d918";
+    sha256 = "93a62e41768c54edf91b500428083f8a1bd7830412da592bb656fdcaf603a89b";
   };
   kmod-nf-dup-inet = {
     version = "6.18.44-r1";
@@ -4653,7 +4664,7 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-nf-dup-inet-any" ];
-    sha256 = "d00be9c7390f5eccaa46f7c76176d82ac4c2a24c6a7e401a993fffcb6c5763f4";
+    sha256 = "d9bc0d56ccb1768d788c6be6ca757b65f145d8cae5e54c35027704e1c8a932a6";
   };
   kmod-nf-flow = {
     version = "6.18.44-r1";
@@ -4664,7 +4675,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nf-flow-any" ];
-    sha256 = "4b841c8cdbd5fe8bf03e119fabef940d54f6431880adc931b7c183cac873a285";
+    sha256 = "8d6725ae0d14521006e6a0b5a9f133f5ffec290a8f8289d4f20ce8fe3ddcdb66";
   };
   kmod-nf-ipt = {
     version = "6.18.44-r1";
@@ -4674,7 +4685,7 @@
       "kmod-iptables"
     ];
     provides = [ "kmod-nf-ipt-any" ];
-    sha256 = "342bf460e3e13c8799ea29e3c989e33378e90e2ebfd6b6f4968638f28bc2eb53";
+    sha256 = "581a5a0d27d7776ba573b1d1e8475daf824a849d4ca2194090b7c9fff759869d";
   };
   kmod-nf-ipt6 = {
     version = "6.18.44-r1";
@@ -4685,7 +4696,7 @@
       "kmod-nf-log6"
     ];
     provides = [ "kmod-nf-ipt6-any" ];
-    sha256 = "7ec6e1eda048e73b9643c76f308b46a02d8f0ac7510e3a2f3706e996353f763d";
+    sha256 = "fd4592966ec757e515601ee2d993185396d53e9daf571712d82d22bb4cb1ec0d";
   };
   kmod-nf-ipvs = {
     version = "6.18.44-r1";
@@ -4697,7 +4708,7 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-nf-ipvs-any" ];
-    sha256 = "c357b17b711bdd3966b82ac1e908e3a8814d2816fb8b8151d0e8821015ac931b";
+    sha256 = "09f419f8c3f34b8fbb61692f78a1fd3cd33f06eb26eb9201a16f3999c86c7d5b";
   };
   kmod-nf-ipvs-ftp = {
     version = "6.18.44-r1";
@@ -4709,7 +4720,7 @@
       "kmod-nf-nathelper"
     ];
     provides = [ "kmod-nf-ipvs-ftp-any" ];
-    sha256 = "f7f1d2eba950da2501969007c414c6846200fdf416546a668ac660f1eef186df";
+    sha256 = "f2a6364d6a7237e8f30e64819cc3a6e49d0bf5a38c2456e2df8e6431989cee8c";
   };
   kmod-nf-ipvs-sip = {
     version = "6.18.44-r1";
@@ -4720,14 +4731,14 @@
       "kmod-nf-nathelper-sip"
     ];
     provides = [ "kmod-nf-ipvs-sip-any" ];
-    sha256 = "400e9b00dde292c0e3b4dadffa1718d139a71260999c2750c88f9cfae3c33b9b";
+    sha256 = "752800f59848b62847fd12baca996107a386dbf6b46488cadd16abbd6bdb6c74";
   };
   kmod-nf-log = {
     version = "6.18.44-r1";
     filename = "kmod-nf-log-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nf-log-any" ];
-    sha256 = "de7291e193c034246c950fc922c20a547267b72811cbf9f17c0cbc0e37ba2c60";
+    sha256 = "52b68f35dabd3efef8dc2650e8e3215611cf5b982a91bff03fc0d6e1be96b02d";
   };
   kmod-nf-log6 = {
     version = "6.18.44-r1";
@@ -4737,7 +4748,7 @@
       "kmod-nf-log"
     ];
     provides = [ "kmod-nf-log6-any" ];
-    sha256 = "5e02abc2bb76d36cb89f4b90cd0fd1728fc53b96b875bc1182ecf4989c39e043";
+    sha256 = "3da284d12ab24f9de791ad0db34586c775e595e72c8ba51b0ed4dcb3ed66a7ec";
   };
   kmod-nf-nat = {
     version = "6.18.44-r1";
@@ -4747,7 +4758,7 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-nf-nat-any" ];
-    sha256 = "da63678991e5b40f52cbffae74fe43ff7f5b65cf03373207b44c0b19aedba4cc";
+    sha256 = "f7cae0a43766e87e25e303634e41e423f71c55dbe086fb53771c55e48fa4ca6f";
   };
   kmod-nf-nat6 = {
     version = "6.18.44-r1";
@@ -4757,7 +4768,7 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-nf-nat6-any" ];
-    sha256 = "406caa73b5f8ab7db4759cab2bea661f95359a038d764f9c346a65b35ccb0476";
+    sha256 = "319c45293c546c4078001fa2e26258b2e870c9d87548fa8222b96cd41a103562";
   };
   kmod-nf-nathelper = {
     version = "6.18.44-r1";
@@ -4767,7 +4778,7 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-nf-nathelper-any" ];
-    sha256 = "e82516f7bc2f11b9d189bf8e8f8d3ae801f94b1e8380095270d3e3743c9e6bd2";
+    sha256 = "47c1c94e2c6013e71da9e1faf4164de325e24f614632aeeb0ddec3245eb606f5";
   };
   kmod-nf-nathelper-amanda = {
     version = "6.18.44-r1";
@@ -4778,7 +4789,7 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-nf-nathelper-amanda-any" ];
-    sha256 = "e8bd09f1d11ef967b9b1abf09764d7f9bb3a41fd5ee0a35cdd88ed4a1a575fa3";
+    sha256 = "b223f3a74ac45a0473b9a9de24751da18fb1e867f5c14e2fd55b08c1b0a84d51";
   };
   kmod-nf-nathelper-broadcast = {
     version = "6.18.44-r1";
@@ -4788,7 +4799,7 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-nf-nathelper-broadcast-any" ];
-    sha256 = "4b918e9c043ec12ccb8270972b83cf2caf4489264a59d5942785edf98d046e9b";
+    sha256 = "9b2df4a59b67ffe42cec3238cf703de1f5da69ceec63480597c9a84ff067bce0";
   };
   kmod-nf-nathelper-extra = {
     version = "6.18.44-r1";
@@ -4807,7 +4818,7 @@
       "kmod-nf-nathelper-tftp"
     ];
     provides = [ "kmod-nf-nathelper-extra-any" ];
-    sha256 = "1382a97429ac43fa4c854cbd2716b999f56078ac28a63d17f50533f9d21dbcec";
+    sha256 = "66877486ac55bf15880ba9a57722701c2b79790113b29b405c7abb370064d161";
   };
   kmod-nf-nathelper-h323 = {
     version = "6.18.44-r1";
@@ -4817,7 +4828,7 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-nf-nathelper-h323-any" ];
-    sha256 = "f9578626a2870f9d530b966f7afd7284138090b53dba2de96dd3523d0284d774";
+    sha256 = "dfdcd3716dadba6dbb67c5b6c181141056dbf188df5992329572638d791e3b2b";
   };
   kmod-nf-nathelper-irc = {
     version = "6.18.44-r1";
@@ -4827,7 +4838,7 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-nf-nathelper-irc-any" ];
-    sha256 = "5fbe0390b09deb90378e412675674c10736d5198eac97a87ff6e767abf70cb9f";
+    sha256 = "fd84232c051f7464a2b652601ce6625af8f3a8f97a636308a44d8ea455a905ff";
   };
   kmod-nf-nathelper-netbios = {
     version = "6.18.44-r1";
@@ -4838,7 +4849,7 @@
       "kmod-nf-nathelper-broadcast"
     ];
     provides = [ "kmod-nf-nathelper-netbios-any" ];
-    sha256 = "29b60feaee85331c7a166e23e8d07b0216817b59be76f9b69d1b7f8ed2fee8ea";
+    sha256 = "8e78fbce6122f7f66ab17bc12108d7614aa1fba250156f5cc80f49645aa799e9";
   };
   kmod-nf-nathelper-pptp = {
     version = "6.18.44-r1";
@@ -4848,7 +4859,7 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-nf-nathelper-pptp-any" ];
-    sha256 = "b96b8c6536dde03e60169b48873ce384222c6c1038c2e6d024e142b05a3c3050";
+    sha256 = "9d3a0ec0abdabcc614c39e350ddb2039a04c71ae7b8bc4e20dc4fe886bc7fbc8";
   };
   kmod-nf-nathelper-rtsp = {
     version = "6.18.44.3.30-r1";
@@ -4862,7 +4873,7 @@
       "kmod-ipt-nathelper-rtsp"
       "kmod-nf-nathelper-rtsp-any"
     ];
-    sha256 = "8ebf6e4d616c2c8bb9cbeac6d57be8eba3385b3387d28b8de80a9161418c2287";
+    sha256 = "a3635d96fd3a582b2ff646a456d6b1f402b99c638557429deca7627081f86b64";
   };
   kmod-nf-nathelper-sane = {
     version = "6.18.44-r1";
@@ -4872,7 +4883,7 @@
       "kmod-nf-conntrack"
     ];
     provides = [ "kmod-nf-nathelper-sane-any" ];
-    sha256 = "ecd391bf635a1657da9535434c8fd08b6f0886bec850c9d86165518e39b26549";
+    sha256 = "0a815f100f1671cc3ebf4445546a98237e5ac33b61f22f588e44469387e90fbc";
   };
   kmod-nf-nathelper-sip = {
     version = "6.18.44-r1";
@@ -4882,7 +4893,7 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-nf-nathelper-sip-any" ];
-    sha256 = "d744951c6acbe2977446be54a555637b08eeadbeb1e338ebd2aa617595dcfea5";
+    sha256 = "4c9b81adb7cceb1a5c77b2bebbe5eee19d0232d97ccd08349899b96997bd1987";
   };
   kmod-nf-nathelper-snmp = {
     version = "6.18.44-r1";
@@ -4894,7 +4905,7 @@
       "kmod-nf-nathelper-broadcast"
     ];
     provides = [ "kmod-nf-nathelper-snmp-any" ];
-    sha256 = "8d96469e5f8830ad0a2189cd55311a8e695b9d6e9d169d6e4b4149358b29ea54";
+    sha256 = "f9bb6e634c0c67ee7b0b2f4bdd3a873e4886ed47f4a210045dca9fd9482f4795";
   };
   kmod-nf-nathelper-tftp = {
     version = "6.18.44-r1";
@@ -4904,42 +4915,42 @@
       "kmod-nf-nat"
     ];
     provides = [ "kmod-nf-nathelper-tftp-any" ];
-    sha256 = "00804017d8223b1c8892306edf45b2a814ca426a825083f3a7ec9498388b4dd6";
+    sha256 = "68d0d5dd1d51e2aa715735a31a01abbb125697699433b30ed9defa4fc204b956";
   };
   kmod-nf-reject = {
     version = "6.18.44-r1";
     filename = "kmod-nf-reject-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nf-reject-any" ];
-    sha256 = "b73ce89a49db34403565ee7084043107978fc298920ac9f09b2729c6bf380466";
+    sha256 = "46e3b01dece98742412e5b842ee6939334e5e1b0c8a243635c49ebed0a745df7";
   };
   kmod-nf-reject6 = {
     version = "6.18.44-r1";
     filename = "kmod-nf-reject6-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nf-reject6-any" ];
-    sha256 = "2e5f067ba09c094de47a7e4afe7cfb392b3a419cd9a02c6aeed50d7af02dbf2b";
+    sha256 = "27adec5b4d4cf15f772de5f0cb4ab9c9339e300132e0b6d5b42d9e79bca1e751";
   };
   kmod-nf-socket = {
     version = "6.18.44-r1";
     filename = "kmod-nf-socket-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nf-socket-any" ];
-    sha256 = "76df53b59fa7bdae6f6b8942f665e8dbe0d938997f5b03154c38885d71fa6fe1";
+    sha256 = "90c79fc5893b8bf80c314eb402bda4bc43fba81a7d300800c9ea0a83139c2718";
   };
   kmod-nf-tproxy = {
     version = "6.18.44-r1";
     filename = "kmod-nf-tproxy-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nf-tproxy-any" ];
-    sha256 = "22164d7036508fd0904dc16d4855a53635dd76924ea957df813957437fe58f05";
+    sha256 = "72e0cf1b87948f614670ab487b3987860afb031cfae917c0f70a6cd823dd19ad";
   };
   kmod-nfnetlink = {
     version = "6.18.44-r1";
     filename = "kmod-nfnetlink-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nfnetlink-any" ];
-    sha256 = "6cc32146091569155f7f8f19812cba09216a5c59c591b9d89004981f8921be9a";
+    sha256 = "82b1d0d378fcf89f6d3239244385188c25bb0a1d440057800813a9343803f5ef";
   };
   kmod-nfnetlink-cthelper = {
     version = "6.18.44-r1";
@@ -4951,7 +4962,7 @@
       "kmod-nfnetlink-queue"
     ];
     provides = [ "kmod-nfnetlink-cthelper-any" ];
-    sha256 = "2eef0c287426cf1e03dda23c55cc65c0dbac354ddd8a590c328e0a50bedd133d";
+    sha256 = "9f011a8af49eeb3f3a949dd5975f8c5ae0131fdc482e4e49b68c994644a00399";
   };
   kmod-nfnetlink-cttimeout = {
     version = "6.18.44-r1";
@@ -4962,7 +4973,7 @@
       "kmod-nfnetlink"
     ];
     provides = [ "kmod-nfnetlink-cttimeout-any" ];
-    sha256 = "6f8c752a52f70f65696ec1df4507b2cad4c8b0db7c946df3047be3e7030ca360";
+    sha256 = "771768cb118361d5db6f75c6d34eaf6a7a07c0e0837260ffc1babf7b5b68e727";
   };
   kmod-nfnetlink-log = {
     version = "6.18.44-r1";
@@ -4972,7 +4983,7 @@
       "kmod-nfnetlink"
     ];
     provides = [ "kmod-nfnetlink-log-any" ];
-    sha256 = "d1353b1ffb976ef22814b37a610b119bdacdd46a1c01038bcf2ae1afa5c1b56d";
+    sha256 = "a7fc4c50bd41587fbba664a6a071f01ec16af6e9b1766d3ab238deb0a635cced";
   };
   kmod-nfnetlink-queue = {
     version = "6.18.44-r1";
@@ -4982,7 +4993,7 @@
       "kmod-nfnetlink"
     ];
     provides = [ "kmod-nfnetlink-queue-any" ];
-    sha256 = "60f996683db68d650ee09771925f90f434a50dd6abc2abc0f7bb0464f58ac7fb";
+    sha256 = "36245b531da7ebc05910b61d2777d75858384ded5a9e04ce3ace14d0d09c63cc";
   };
   kmod-nft-arp = {
     version = "6.18.44-r1";
@@ -4992,7 +5003,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-arp-any" ];
-    sha256 = "98bece85e602580638af3d3c68939da8294e7ed9254877d142562f35b9de6352";
+    sha256 = "43d1cc681030651b4c3a0705ed818a9997b8b35d2e3069edca760c53b009e824";
   };
   kmod-nft-bridge = {
     version = "6.18.44-r1";
@@ -5002,7 +5013,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-bridge-any" ];
-    sha256 = "35ea494da071b305914015d54b8aca8fd5f9d167606ae3ba0e97d1b07d2a669c";
+    sha256 = "060cb4e8153f864be2dd03ffc21061b75797eda57279e1dddffdbe5c3af784a3";
   };
   kmod-nft-compat = {
     version = "6.18.44-r1";
@@ -5013,7 +5024,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-compat-any" ];
-    sha256 = "57984b54438b9965588854b0adbbea4ac0a45d845a149dcea4fd94ba42c4b766";
+    sha256 = "cf1b7c7836cb84ff4562f1d304612ae19486be6611918f87673b158d77c122f0";
   };
   kmod-nft-connlimit = {
     version = "6.18.44-r1";
@@ -5024,7 +5035,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-connlimit-any" ];
-    sha256 = "00aa52381ae518cb98e4c249d2b07405fb9a46e9e371d67f87bffbefb2b53e3f";
+    sha256 = "7f0f337726d969d43b2b8440d4960801cb99f489813efcdc1caed84fe92d5298";
   };
   kmod-nft-core = {
     version = "6.18.44-r1";
@@ -5039,7 +5050,7 @@
       "kmod-nfnetlink"
     ];
     provides = [ "kmod-nft-core-any" ];
-    sha256 = "f658f726ceeb393c6a38c81235a1bacc54028267850b94e0a05121b2db61cdde";
+    sha256 = "266bd87375269fa5708be9f9365e73e477239340f76e5ec00a28af0cbef5c089";
   };
   kmod-nft-dup-inet = {
     version = "6.18.44-r1";
@@ -5050,7 +5061,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-dup-inet-any" ];
-    sha256 = "9bfa8eebc3097f572294d3e29d47fa9762954b7df22c5f1699c8c10c8e44d09c";
+    sha256 = "4ce40c2482698d5e5f3f636a7cd03f5b53c0361b65bea8f71f10659f4f9f7019";
   };
   kmod-nft-fib = {
     version = "6.18.44-r1";
@@ -5060,7 +5071,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-fib-any" ];
-    sha256 = "5811441e598b82650268c20aec3607bf7cc1caf02f910ed1d8f089ba2f04aa77";
+    sha256 = "ef4c3a06881f0260ad3d7ee9cef53ef06091b9c9ba7d72d25a9051d904b2e52f";
   };
   kmod-nft-nat = {
     version = "6.18.44-r1";
@@ -5071,7 +5082,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-nat-any" ];
-    sha256 = "704c159ad7eececeba814ba016406b8f055ad07e3acbbe7b321ccd71d7959e05";
+    sha256 = "8d30b4d7324aac358cc9c8fbd109b65a60c65b8cdee702781c3901cfd931bea0";
   };
   kmod-nft-netdev = {
     version = "6.18.44-r1";
@@ -5081,7 +5092,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-netdev-any" ];
-    sha256 = "01a0d04b6e1533ea90d9b64e6aac0f7088903ff1c1ab54ca7eac5a641dacb4d8";
+    sha256 = "1270f055e120b6413d61ae7a67462edfbb4e91b315f8753b3ef28abd7aef842f";
   };
   kmod-nft-offload = {
     version = "6.18.44-r1";
@@ -5092,7 +5103,7 @@
       "kmod-nft-nat"
     ];
     provides = [ "kmod-nft-offload-any" ];
-    sha256 = "72859b1f90de377d74d16d2b9ce4b42e277f577a56b110361a9e57d7ee6fdb79";
+    sha256 = "ccc6b2824c5023684723dd3213c6cc95b804987f6eec4fb8512fa89ceae802ca";
   };
   kmod-nft-queue = {
     version = "6.18.44-r1";
@@ -5103,7 +5114,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-queue-any" ];
-    sha256 = "d9ef56aec823328091de994f8436bd8352eb05ebe4bef575856609f09ccd87fc";
+    sha256 = "5c48b14298d5bca5a5682c7b1bbbc3d4ff431a32658f8af9f9c86d9812ac69bc";
   };
   kmod-nft-socket = {
     version = "6.18.44-r1";
@@ -5114,7 +5125,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-socket-any" ];
-    sha256 = "79fb455ecc47cb903dcbf0fb75bacf2025128f26c64a426add300f2f5aca33a3";
+    sha256 = "60219d90bbec2badd3af06538c07ff6473447f4834f85d8ffa735e57fdbe2e6c";
   };
   kmod-nft-tproxy = {
     version = "6.18.44-r1";
@@ -5126,7 +5137,7 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-tproxy-any" ];
-    sha256 = "7433051e1ad0fb202e51b27ca05a9493d990aab427d6d31c9ce52f1a22372e09";
+    sha256 = "fb884cc03c8e193299c664ba147b4a7fc340dd346894e213711a914d78a46f55";
   };
   kmod-nft-xfrm = {
     version = "6.18.44-r1";
@@ -5136,21 +5147,21 @@
       "kmod-nft-core"
     ];
     provides = [ "kmod-nft-xfrm-any" ];
-    sha256 = "e510eb9c78c9bbd55d28f781c6bbc2d0ef51999a4507e39c1b251a2cd6c99132";
+    sha256 = "f1ee730b0acdfb60f8516ee1f43d17828bdb00fefa9542c0933caedba3985475";
   };
   kmod-nlmon = {
     version = "6.18.44-r1";
     filename = "kmod-nlmon-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nlmon-any" ];
-    sha256 = "fa4006d81b0c54a3ca486a54d32e2f5356f16ad1dc6d158792718f4637467177";
+    sha256 = "f60152309cbf594188697b4ad8c9bda1b6787dd44232bc6ef9dc80ce8ff5afac";
   };
   kmod-nls-base = {
     version = "6.18.44-r1";
     filename = "kmod-nls-base-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nls-base-any" ];
-    sha256 = "7c73168776ac5f95bc9efa837242cc3fc80bfd1298bcfd861764c25d146b6b3f";
+    sha256 = "9f2841fde74293026dce5c93bedd461c0e732d695f3e228b9f1a27ab4e1e0c33";
   };
   kmod-nls-cp1250 = {
     version = "6.18.44-r1";
@@ -5160,7 +5171,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp1250-any" ];
-    sha256 = "4f74c56fcdd82598f7fc70b80d0dffd3fc41119a56999f7a594d27ed02ca0b4c";
+    sha256 = "07e8687c8fba63c306a7a662b728efefbff82e6288e4bd5bbb1511772d52da34";
   };
   kmod-nls-cp1251 = {
     version = "6.18.44-r1";
@@ -5170,7 +5181,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp1251-any" ];
-    sha256 = "a913142ce5caf2437ccb810ff35e2be88e8c5f634dc8ff23cbad67eef2a8ecbc";
+    sha256 = "c8ed13a874aef298caeba04de4ed5eab5b163d3bcefbf5c6b48016a82d625025";
   };
   kmod-nls-cp437 = {
     version = "6.18.44-r1";
@@ -5180,7 +5191,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp437-any" ];
-    sha256 = "cfb6ebf087d1d762a4f8a42b264a36abe265222e1b69c2f10a3a684cd44764a0";
+    sha256 = "7356015f9d0f6ccbbaea5d42c2231c9936f00f000c442d4c20570060663d2682";
   };
   kmod-nls-cp775 = {
     version = "6.18.44-r1";
@@ -5190,7 +5201,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp775-any" ];
-    sha256 = "adf40fddc4087e9f7c60aa4066e3a9d997b36d615f206e34bdb23849c7f7c221";
+    sha256 = "dd0c6a6933366ae707d834fb1e51884754444915776aaaeeaae431e75d1955f9";
   };
   kmod-nls-cp850 = {
     version = "6.18.44-r1";
@@ -5200,7 +5211,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp850-any" ];
-    sha256 = "6e9afd4a0922a9b6684f6349cdb8ca79e7213cce2f636fc60b2a7a7642f03156";
+    sha256 = "6eeb9a5d52a99449c8b35606c576f7e20cef3861829d00e645a166f75a3ca51b";
   };
   kmod-nls-cp852 = {
     version = "6.18.44-r1";
@@ -5210,7 +5221,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp852-any" ];
-    sha256 = "d2d5cd98e14bf10ded94b3e97da3b14daa6f79180a28157a75662221d5b0a774";
+    sha256 = "c5f133157c8180b1440df042480e5bc99639a6e104f9f22c5f69b574436c482c";
   };
   kmod-nls-cp862 = {
     version = "6.18.44-r1";
@@ -5220,7 +5231,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp862-any" ];
-    sha256 = "49d51a3d593d2db12d4501f625fa828daed561bb86d1369d499f679fa04b53e5";
+    sha256 = "d6fedf75a7de5244b232c2fd948c91e2a1a2c56ea28c3cd081ba3280c8834310";
   };
   kmod-nls-cp864 = {
     version = "6.18.44-r1";
@@ -5230,7 +5241,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp864-any" ];
-    sha256 = "6f8a136f85959b9ef793adee18229c907c5b810831dda5ca69e95dd570738254";
+    sha256 = "f9280d8e8054126fa2a65d566939ba5184750fd6720fbef5d7d065ffda2501bc";
   };
   kmod-nls-cp866 = {
     version = "6.18.44-r1";
@@ -5240,7 +5251,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp866-any" ];
-    sha256 = "5692362ab237731efa27d7dcbdab1a52b269a920b955a9d9b949d129423b7684";
+    sha256 = "a5d5807a939c50ed7a61a8edbf44da472087147c8042cfecabdaa732afdc4d47";
   };
   kmod-nls-cp932 = {
     version = "6.18.44-r1";
@@ -5250,7 +5261,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp932-any" ];
-    sha256 = "866f6efef76aae2930a2d38c407455ad794e3840b9dc9ccbfb72293ad392bcd0";
+    sha256 = "48f463b69a62c16bde8410abcc6d90ec49b3b1123bb0bdfb075a0eda8186b895";
   };
   kmod-nls-cp936 = {
     version = "6.18.44-r1";
@@ -5260,7 +5271,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp936-any" ];
-    sha256 = "f446161f157fb08899b81410f72ae476fdecfb876553fe3c2ebe7cfe1f7df0e6";
+    sha256 = "a467a797177ff92390125a0cff0dd1da27d8ec4604527e74b9a02378a962334b";
   };
   kmod-nls-cp950 = {
     version = "6.18.44-r1";
@@ -5270,7 +5281,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-cp950-any" ];
-    sha256 = "7eefc4976eb189e64ac469373775dd3d7ace437a650a66b0b3f72768de62f015";
+    sha256 = "cc1e0cbfb01a779f0eb8aa32833789220bac0bf0d8d56f21befe2582252465a5";
   };
   kmod-nls-iso8859-1 = {
     version = "6.18.44-r1";
@@ -5280,7 +5291,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-iso8859-1-any" ];
-    sha256 = "d97d45727d0322fc9063c7e27b4bf5cdbb1eaac2743f4ee8d7fc012018ce8e53";
+    sha256 = "56ee23761ff12a44fc0be681e63f09fd7a58910c3ec6eda7c5045a4ca5373c5b";
   };
   kmod-nls-iso8859-13 = {
     version = "6.18.44-r1";
@@ -5290,7 +5301,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-iso8859-13-any" ];
-    sha256 = "febf64e4a74a7377ecaf785333a1d3de57a3d20c7f30faf114915fe292799c40";
+    sha256 = "3739f903f7f89dda26c6677ba27e266b0b5d0d36d97e80a5381d86f7ae0a2134";
   };
   kmod-nls-iso8859-15 = {
     version = "6.18.44-r1";
@@ -5300,7 +5311,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-iso8859-15-any" ];
-    sha256 = "844a3f989208dad873e162f4519f6fddcf37a093f136d2114fd6c4fd72761538";
+    sha256 = "6b948a729919b5bfff417ca52ad4d4585d5d217fd4298504036424ce6768d02e";
   };
   kmod-nls-iso8859-2 = {
     version = "6.18.44-r1";
@@ -5310,7 +5321,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-iso8859-2-any" ];
-    sha256 = "a711af1925d7171bb53a6dcebbb169d1a1facd8aaaef58b6b644e87435bb5b18";
+    sha256 = "2ebd8897e27df15fc5d4f35a1329e4b83eb10e0bc4c8dfdc4b58bdae78b3d02a";
   };
   kmod-nls-iso8859-6 = {
     version = "6.18.44-r1";
@@ -5320,7 +5331,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-iso8859-6-any" ];
-    sha256 = "3cd53fce67d814923acc1fa497acf9ae12a7a49bc69fe91fec3ccd779e2446f4";
+    sha256 = "818f52ab46fd6f17ccdfcaf943545450c5426c52e2cbf10b59e0093007b6af54";
   };
   kmod-nls-iso8859-8 = {
     version = "6.18.44-r1";
@@ -5330,7 +5341,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-iso8859-8-any" ];
-    sha256 = "2b90b083223f4f64d78d483253d320c2eca9e41bd0b5a60a00d0cf336b3fc7a1";
+    sha256 = "0067b2f41f45c8aaa6c479b1c4e8b284ddef5f4123929891982428dbe385bb83";
   };
   kmod-nls-koi8r = {
     version = "6.18.44-r1";
@@ -5340,7 +5351,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-koi8r-any" ];
-    sha256 = "af9641d9f0565a5e08bd1c0ce7462d35e59e157222d03ea50f37436bcf5b09b1";
+    sha256 = "4bc26a367513cea15afbe43c3c9f3d4aa4d0616f7bb20f36b8de69f551f4f871";
   };
   kmod-nls-ucs2-utils = {
     version = "6.18.44-r1";
@@ -5350,7 +5361,7 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-ucs2-utils-any" ];
-    sha256 = "014d79df59cdcf180f3491dc31c5ca0040638b594e13096bb0da75662573b968";
+    sha256 = "c78a3863c99f40342d47c860772f5046c399cb5ba067e9c51d30c14ab5e7dc08";
   };
   kmod-nls-utf8 = {
     version = "6.18.44-r1";
@@ -5360,14 +5371,14 @@
       "kmod-nls-base"
     ];
     provides = [ "kmod-nls-utf8-any" ];
-    sha256 = "4c9a8137aef5f0bc6fde5e5658bc3963f22306365ba880ea0146497c7da02473";
+    sha256 = "614291833621db1cb52eb7b1af66af884b930e8177d9550e668ddcdf19901d2e";
   };
   kmod-nsh = {
     version = "6.18.44-r1";
     filename = "kmod-nsh-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-nsh-any" ];
-    sha256 = "76ca1a526215a8d74d09c3a81312492c3404b0e8ab5ecf6e2795d9257f862228";
+    sha256 = "5baf8c35a11dce9679d08664afc8ec2dee8bd566bc13e1c52d6887fcf25f1152";
   };
   kmod-of-mdio = {
     version = "6.18.44-r1";
@@ -5378,14 +5389,14 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-of-mdio-any" ];
-    sha256 = "51cb3835e34830e3060c166f774e9565c959880be0a8e69f491937e6088ed660";
+    sha256 = "8108b47cf27bfa9f3e751205f419aa961657cd3aec68a31cea6ef03f7b3d7599";
   };
   kmod-oid-registry = {
     version = "6.18.44-r1";
     filename = "kmod-oid-registry-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-oid-registry-any" ];
-    sha256 = "fda8f72ac22639a090687658ece18d8276ca225b9a13067ffba51764eab30c01";
+    sha256 = "9a0e34e8d8495187b827d18fe25dd6c9333f24f94e70e98c00832f736ececd7a";
   };
   kmod-optee = {
     version = "6.18.44-r1";
@@ -5396,7 +5407,7 @@
       "kmod-tee"
     ];
     provides = [ "kmod-optee-any" ];
-    sha256 = "2c41e51c47348156ee9018b89b1434709832efcc7c16cf45ee8e190a123557f0";
+    sha256 = "ba2cab1c8e6fcdefda518a99c9191791db7eaf04154ccc68f003b6edf5cc6cbd";
   };
   kmod-optee-rng = {
     version = "6.18.44-r1";
@@ -5407,14 +5418,14 @@
       "kmod-random-core"
     ];
     provides = [ "kmod-optee-rng-any" ];
-    sha256 = "a0f3f41f0cfbb316b4aff6042bb4c19a23c820a14c31b95a4d2e220343905682";
+    sha256 = "fa3c0fdfdf80c416b750949f9fa527b9e815e387ae6104839ad656226289218e";
   };
   kmod-oslec = {
     version = "6.18.44.0.3.0-r1";
     filename = "kmod-oslec-6.18.44.0.3.0-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-oslec-any" ];
-    sha256 = "b29d75e51ea8db37554b002884ff50422147f9dfe650a2fc6fd87e88d2841cc2";
+    sha256 = "9afa8d205c35fa064516cb6b4cd73aff9cb4afe155277908c55dfb0e203a9287";
   };
   kmod-ovpn-backports = {
     version = "6.18.44.7.1.0.2026080300-r1";
@@ -5428,14 +5439,14 @@
       "kmod-udptunnel6"
     ];
     provides = [ "kmod-ovpn-backports-any" ];
-    sha256 = "06b088c88fda8e3d758b19b7000192abfa39c2c44598bc9f058251118dc02e3b";
+    sha256 = "acbcda446f53cbb233dd0dce1fd0be4b8e2948c26e97e1b819c272a0a5310919";
   };
   kmod-packet-diag = {
     version = "6.18.44-r1";
     filename = "kmod-packet-diag-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-packet-diag-any" ];
-    sha256 = "350433bb47635023c6087b92ac6b9557ac5c680fcd59fabfc5fc1ed85a9a74cc";
+    sha256 = "30d5efda3f6495dcb814375aaf577fc53be8c0059b3f2f8452ca98e30389c13a";
   };
   kmod-parport-pc = {
     version = "6.18.44-r1";
@@ -5445,14 +5456,14 @@
       "kmod-ppdev"
     ];
     provides = [ "kmod-parport-pc-any" ];
-    sha256 = "92f294279eeb1e9d5579749bf220af10d5d6c14887a3a7f5359b3f91592331cb";
+    sha256 = "1d8268d8320e076843e2a681290a27429cac773104f9e484cb9167ea6748e8f6";
   };
   kmod-pf-ring = {
     version = "6.18.44.9.2.0-r1";
     filename = "kmod-pf-ring-6.18.44.9.2.0-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-pf-ring-any" ];
-    sha256 = "ca886c4efc85958f3337406e5752c1862822a0d0a8e00fbb400ac7256fda4b60";
+    sha256 = "ee47363af031d913e5653169b082596a77b3db19b2df4404fd80be68ec501d68";
   };
   kmod-phy-aeonsemi-as21xxx = {
     version = "6.18.44-r1";
@@ -5463,7 +5474,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-aeonsemi-as21xxx-any" ];
-    sha256 = "6ecde7a6124b31c8ca4201d3370ff1155dd17550b9b9aa3b4ef0e36fb199e4de";
+    sha256 = "34787e19c073d56e0271dec2f8760d787d5fdb6579c6a2fd525b3b6e27973afb";
   };
   kmod-phy-airoha-en8811h = {
     version = "6.18.44-r1";
@@ -5474,7 +5485,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-airoha-en8811h-any" ];
-    sha256 = "28178cc8b671656dcdc82b24f065c67ba72f2b76670cd77db5cc8f4726dd651f";
+    sha256 = "c6e1d2a35c5d777c99ce04653d7dc87fccab1d2b68b0a38f5fdfde708ad2f87d";
   };
   kmod-phy-amd = {
     version = "6.18.44-r1";
@@ -5484,7 +5495,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-amd-any" ];
-    sha256 = "f8319a6e56c0aa52be7976878e3375bf5f0f3c77d23cab320c8665d20f03d376";
+    sha256 = "18814210134682a534cd7711891642d76d9fc80c5a5c249d9c3ebf96f78d5c65";
   };
   kmod-phy-aquantia = {
     version = "6.18.44-r1";
@@ -5496,7 +5507,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-aquantia-any" ];
-    sha256 = "081240b9cd8deb29ae6a5b4c50e6cf92028adcf5cdef6c3c6d1f60446595301e";
+    sha256 = "4dc60f7e4bbf59c0af00494c3fb9b4712dcf6c331e621f67ea6d64fea00f847a";
   };
   kmod-phy-at803x = {
     version = "6.18.44-r1";
@@ -5506,7 +5517,7 @@
       "kmod-phylib-qcom"
     ];
     provides = [ "kmod-phy-at803x-any" ];
-    sha256 = "7245d78a0f8da9e6d1f467325c784fcf6502070fd29ff84597597f96acac5f5f";
+    sha256 = "9d1335e9a653ff1048dd356da11abf7d5140c0ac2f16c22e6427802f832a2da5";
   };
   kmod-phy-ax88796b = {
     version = "6.18.44-r1";
@@ -5516,7 +5527,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-ax88796b-any" ];
-    sha256 = "9a57d5c4c0e9465e7faaa04a1c636f805aee9745ff62631dfd7dfcadb4a2e621";
+    sha256 = "6022adce3dd8d58076d1b3b4cc5350d2ecbbfa74e1dabfc761ae2dc7872c7f1e";
   };
   kmod-phy-bcm7xxx = {
     version = "6.18.44-r1";
@@ -5527,7 +5538,7 @@
       "kmod-phylib-broadcom"
     ];
     provides = [ "kmod-phy-bcm7xxx-any" ];
-    sha256 = "ec40bb6e406a03f30f81acdef6eb36de5bfeb5d73d7933ffc1d0dfe507925c5e";
+    sha256 = "a044ae59d90c340e808efc80524af3cb8eecb1d453c1b3325662354e9a0dbe1b";
   };
   kmod-phy-bcm84881 = {
     version = "6.18.44-r1";
@@ -5537,7 +5548,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-bcm84881-any" ];
-    sha256 = "518b50a2ac1bc7664e1757f53a0f4760676e13c95078ce1d897360033503cc91";
+    sha256 = "630d87cdd8c1e1bdae584032184331889d9e3f575cfa805d79de4d9a8ebfc8c1";
   };
   kmod-phy-broadcom = {
     version = "6.18.44-r1";
@@ -5548,7 +5559,7 @@
       "kmod-phylib-broadcom"
     ];
     provides = [ "kmod-phy-broadcom-any" ];
-    sha256 = "36754eaf76a1625fe8643e5e3424913bf1b086c91a4af4dee6fefb8b3ccc78cf";
+    sha256 = "d6f0aea00dd73947e313fd799e1178489b939d7b94e96ed198f0c423945128ee";
   };
   kmod-phy-intel-xway = {
     version = "6.18.44-r1";
@@ -5558,7 +5569,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-intel-xway-any" ];
-    sha256 = "1c25fa36249b68ff054d32d0372f8166dcabf59840dcb3b7c004c8f7a5b0085c";
+    sha256 = "9cb3959d49d0821a43427774e536fb782aade6a7632be0eabc90dd6cdee49eb7";
   };
   kmod-phy-marvell = {
     version = "6.18.44-r1";
@@ -5568,7 +5579,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-marvell-any" ];
-    sha256 = "ee13774467c7b83a02ce1f5e4cbadb55d8cd218064a32fa450c3cdc85f40440f";
+    sha256 = "3aaf5d229644dd01a19e94953ce237c0c28d8390d4eaaa210fbffcb56535727f";
   };
   kmod-phy-marvell-10g = {
     version = "6.18.44-r1";
@@ -5578,7 +5589,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-marvell-10g-any" ];
-    sha256 = "caa253d42e2be4fcca151287377160f1013b502d2699016d8a07963c139206be";
+    sha256 = "a3742c63d74b4faa44b615d0bcdbd11730d29314873bed8a5f92d07d1c9082ce";
   };
   kmod-phy-maxlinear = {
     version = "6.18.44-r1";
@@ -5590,7 +5601,7 @@
       "kmod-polynomial"
     ];
     provides = [ "kmod-phy-maxlinear-any" ];
-    sha256 = "5c64284c010112593d0bee4e643b8021e14a0b049559a06601be6471c7ab3362";
+    sha256 = "87e3a60fca2446447168e68b122b1b1def44551d86b319a56efa8419fa265962";
   };
   kmod-phy-micrel = {
     version = "6.18.44-r1";
@@ -5602,7 +5613,7 @@
       "kmod-ptp"
     ];
     provides = [ "kmod-phy-micrel-any" ];
-    sha256 = "57e6037df21da66c2c9926688994ff7d94cf42c162984e06ee50d455833f09c9";
+    sha256 = "f2039870605d693af053a52d116fc58c3883dc8fba9dcba2820e9d651b8ed009";
   };
   kmod-phy-microchip = {
     version = "6.18.44-r1";
@@ -5612,7 +5623,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-microchip-any" ];
-    sha256 = "b8ba16cc3ea21ea3eee06d8cd9cd42d259811c113f097796c9119c90944e30eb";
+    sha256 = "79eba950b53f0880fb2c7a043cac686444df28bbcbee67f5cbaa32bf3bd28eeb";
   };
   kmod-phy-motorcomm = {
     version = "6.18.44-r1";
@@ -5622,7 +5633,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-motorcomm-any" ];
-    sha256 = "63cf6e893359ae34697a4c8f0930902f75ad4a25682a7019adc4ef88182c4528";
+    sha256 = "41f1e724659a13bc444cc4420b98949f5a7c7d28af39b098230b0fd9d60226fc";
   };
   kmod-phy-package = {
     version = "6.18.44-r1";
@@ -5632,7 +5643,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-package-any" ];
-    sha256 = "c4f736451898a78043eddb61d6b2bf873fea14301623cab82113e740dcea8413";
+    sha256 = "3929702024373fe909e7b8001d5b0a2a722fb2c89c9565f616f0ed89d2a57961";
   };
   kmod-phy-qca83xx = {
     version = "6.18.44-r1";
@@ -5642,7 +5653,7 @@
       "kmod-phylib-qcom"
     ];
     provides = [ "kmod-phy-qca83xx-any" ];
-    sha256 = "1819a46fc0d2223ebd788399f37eeba344f31597f9256683d2b63b74ef00b681";
+    sha256 = "b97aa794c45cb45910188c088e29b988eed68c9f161335bbb4c145147a955b31";
   };
   kmod-phy-realtek = {
     version = "6.18.44-r1";
@@ -5653,7 +5664,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-realtek-any" ];
-    sha256 = "49027876b0755edf81168dd7abd9b1a9dc55479acbd7f583131b4fef48d24c1b";
+    sha256 = "13e67907215233f0eebe9d6a81596bd668d1bb5aff5361596b30fed27d258bd5";
   };
   kmod-phy-smsc = {
     version = "6.18.44-r1";
@@ -5664,7 +5675,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-smsc-any" ];
-    sha256 = "4c8639225fd98481eb12bb34665189874e985df84bdff5ab664b33fcaad82d6d";
+    sha256 = "1e31e9fc27c03b3a7ef25777ecbe694194a696fcb5c7e42269148e445449685c";
   };
   kmod-phy-vitesse = {
     version = "6.18.44-r1";
@@ -5674,7 +5685,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phy-vitesse-any" ];
-    sha256 = "b2a039c27a0fbf53d5430fa4c5afa148a6a4b4ea05757af2e654e90b5ca6f578";
+    sha256 = "c191f9566ec72796109ccba6995b5510c9c40a7ad34ab9bcb34a6a5770e9e0c7";
   };
   kmod-phylib-broadcom = {
     version = "6.18.44-r1";
@@ -5684,7 +5695,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phylib-broadcom-any" ];
-    sha256 = "1d8ed980c5133376f5933145b55bf563c69219ba5a2419af9884f2b1c4492bfe";
+    sha256 = "e86ab56d88a2889203fa3b1fe037400a2da0aff0ccf7cb1f828f1fc63a48e01c";
   };
   kmod-phylib-qcom = {
     version = "6.18.44-r1";
@@ -5694,7 +5705,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phylib-qcom-any" ];
-    sha256 = "9d2c74df445bf96c27965844b4f591c421b75ad49becd294eea95a974f7f4220";
+    sha256 = "4e3f5d82a0d759404caaba580576de064e5e2087f155ad68719a82b09bdd384e";
   };
   kmod-phylink = {
     version = "6.18.44-r1";
@@ -5704,7 +5715,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-phylink-any" ];
-    sha256 = "d42e716487081eff429b6a34ceb0385c907e0ae9e512067620cf801e4d250a8b";
+    sha256 = "67b22b8a24e65a5a364e85cb9e0f3241d506d44f7af15a83f6b25d0b86fc1371";
   };
   kmod-pinctrl-mcp23s08 = {
     version = "6.18.44-r1";
@@ -5714,7 +5725,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-pinctrl-mcp23s08-any" ];
-    sha256 = "a52459d770b315d2f8c771f4b118b672b18b1b7f44b0dadb0429c0b032005e89";
+    sha256 = "24377e9c29b77e7092836d5a09e5787655825aeea7f420ec6ad175237c814d3b";
   };
   kmod-pinctrl-mcp23s08-i2c = {
     version = "6.18.44-r1";
@@ -5726,7 +5737,7 @@
       "kmod-regmap-i2c"
     ];
     provides = [ "kmod-pinctrl-mcp23s08-i2c-any" ];
-    sha256 = "e69ca03a4f0920e17a2a456d93e366971968da28ca9ae30aeedea4a8faa36899";
+    sha256 = "2087b18d47476d002ceee23f2790f2207b79422bcfb0cd190dabe3df7fba6147";
   };
   kmod-pinctrl-mcp23s08-spi = {
     version = "6.18.44-r1";
@@ -5736,14 +5747,14 @@
       "kmod-pinctrl-mcp23s08"
     ];
     provides = [ "kmod-pinctrl-mcp23s08-spi-any" ];
-    sha256 = "d7d9c3c936edf7ce01c886e4b18740dc7cdf8adc78fa5fb2eb2a285ccb635824";
+    sha256 = "be7714da840c162ba8651521e0362c82d35bf7fabc6ffb0b0451dca15fd6ebe7";
   };
   kmod-pktgen = {
     version = "6.18.44-r1";
     filename = "kmod-pktgen-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-pktgen-any" ];
-    sha256 = "2783230f7c6a0ffcb75b4ce1292cb1eee4f40fca1ce33c09dfefc897f40860d7";
+    sha256 = "d74a894ee3d789b5858f3f08f7cb3860bc743aaf2a7b80772a12d6781a426f19";
   };
   kmod-pmbus-core = {
     version = "6.18.44-r1";
@@ -5754,7 +5765,7 @@
       "kmod-i2c-core"
     ];
     provides = [ "kmod-pmbus-core-any" ];
-    sha256 = "88644eff266cdf675ff3b647c53d8ba00003ee8550a57a9e8313a0fc5f16e4f4";
+    sha256 = "c6fda5cb475f88a9e38c539db2be06a6d0e94da48233568c6f7513454e4d42fe";
   };
   kmod-pmbus-sensors = {
     version = "6.18.44-r1";
@@ -5765,7 +5776,7 @@
       "kmod-pmbus-core"
     ];
     provides = [ "kmod-pmbus-sensors-any" ];
-    sha256 = "a59f2e5fac55b01998a105da504c264479d22490467a74ac295a19702a0621d1";
+    sha256 = "ce3f4cf907ebf800cd1df4a42b3ebad0bf4a28e4e874cdbe4ba8c097ea45b01d";
   };
   kmod-pmbus-zl6100 = {
     version = "6.18.44-r1";
@@ -5776,21 +5787,21 @@
       "kmod-pmbus-core"
     ];
     provides = [ "kmod-pmbus-zl6100-any" ];
-    sha256 = "f93eef60ff993d708a4bcb7e3104b8bb5faa84532850e8b166d564797a520943";
+    sha256 = "ab5a98764d7bf2b3ea32fd0630f30275338075e77fedc22c4f14a73799cde9f5";
   };
   kmod-polynomial = {
     version = "6.18.44-r1";
     filename = "kmod-polynomial-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-polynomial-any" ];
-    sha256 = "0189f968def8c8d032dd6bde0b6d467721d2e0ade602cad351659f8b014eb5e7";
+    sha256 = "37d185458a07f4ac1a9138c5fcc01a0c6bcfa55cb40257a9f7944274a4c975f6";
   };
   kmod-ppdev = {
     version = "6.18.44-r1";
     filename = "kmod-ppdev-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ppdev-any" ];
-    sha256 = "815e97053111814fd550d8f0eb673dcb630ed8bbdcf07b8ee39abe46dceb0cd2";
+    sha256 = "f1d3f0dd60cb72469cfe02a0e02c5cea1172287b75ed9570df628bf1e673a88c";
   };
   kmod-ppp = {
     version = "6.18.44-r1";
@@ -5801,7 +5812,7 @@
       "kmod-slhc"
     ];
     provides = [ "kmod-ppp-any" ];
-    sha256 = "344e9efae61c74094bd5e99b79d1e746114e7c77040649a7636637d5f69a9764";
+    sha256 = "12fb52f5ae250fb1ee5d35b3e4c58bfb0a528b7608fe66386424341b20c6bb2b";
   };
   kmod-ppp-synctty = {
     version = "6.18.44-r1";
@@ -5811,7 +5822,7 @@
       "kmod-ppp"
     ];
     provides = [ "kmod-ppp-synctty-any" ];
-    sha256 = "f42371d7366d693797ee1e10ad929abfebdf69d77d416d590d8b7e8c1dfd7460";
+    sha256 = "c70b8a7459b2735da85cf8d44a4f5a44cf9a9b68d741a6f03196e9399416aeb3";
   };
   kmod-pppoa = {
     version = "6.18.44-r1";
@@ -5822,7 +5833,7 @@
       "kmod-ppp"
     ];
     provides = [ "kmod-pppoa-any" ];
-    sha256 = "827e612583b483e7b6d0b6547d8c4f75b193fdb2813e923d6c0b4a21db4f0e5b";
+    sha256 = "b027d1257f1bae7d585c5c607f3720f8641cf05a49bc0ac141ddcf2b912bbe4b";
   };
   kmod-pppoe = {
     version = "6.18.44-r1";
@@ -5833,7 +5844,7 @@
       "kmod-pppox"
     ];
     provides = [ "kmod-pppoe-any" ];
-    sha256 = "7362875dc41f89d9775336b5198ef28dbec6260b813afdfded67fec24d9dd96f";
+    sha256 = "e7b940721c89db861b17b6dbd8aab19b9d0bd4f9d1ced69370ddfaf3ed78c73e";
   };
   kmod-pppol2tp = {
     version = "6.18.44-r1";
@@ -5845,7 +5856,7 @@
       "kmod-pppox"
     ];
     provides = [ "kmod-pppol2tp-any" ];
-    sha256 = "81e86e1d715bafd31ba0a14cbbb036530dde96c2062de81b5e7113b44c9b780f";
+    sha256 = "7b457c6dd5c233a650d89c7831a217c99dd6120d0967e77ea5177d5d7fee9164";
   };
   kmod-pppox = {
     version = "6.18.44-r1";
@@ -5855,14 +5866,14 @@
       "kmod-ppp"
     ];
     provides = [ "kmod-pppox-any" ];
-    sha256 = "d3a427e61a71aa9a0b442f902d29ff35652fc1bfa43eb92e5ef9cf42bb0e7012";
+    sha256 = "2e562c5c6de7f66da7528d635f1a0a9be014361ce030a6be74a8e4911130a2f3";
   };
   kmod-pps = {
     version = "6.18.44-r1";
     filename = "kmod-pps-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-pps-any" ];
-    sha256 = "4f2f32de55a92d3b44775a8ec5095da37b19bb67364c6bb34e21e22e69f7b493";
+    sha256 = "5e1e4ec15dba0742de5ac1ee9da94dde24716f90cdb4bd1ea84a48d2b102981f";
   };
   kmod-pps-gpio = {
     version = "6.18.44-r1";
@@ -5872,7 +5883,7 @@
       "kmod-pps"
     ];
     provides = [ "kmod-pps-gpio-any" ];
-    sha256 = "ba9bf13c6a8b273156139bb10f2d50a2532c87fed5b2975af0a22bf8d7d07349";
+    sha256 = "e3d7be2eae6d8665145652a296539ebd012e63f6baf0c0f2ea3cb8f7fa5251ee";
   };
   kmod-pps-ldisc = {
     version = "6.18.44-r1";
@@ -5882,7 +5893,7 @@
       "kmod-pps"
     ];
     provides = [ "kmod-pps-ldisc-any" ];
-    sha256 = "4e097064f2f88540c6eda72d1f315a1506241c091c367d6b8b80af54ce7b6d1c";
+    sha256 = "5737b70fe51087650b14bade267fda2e12cdc8c447b6a891d534eecd9f02b30c";
   };
   kmod-pptp = {
     version = "6.18.44-r1";
@@ -5894,7 +5905,7 @@
       "kmod-pppox"
     ];
     provides = [ "kmod-pptp-any" ];
-    sha256 = "2d47941b12b5feb37d075987b3dcd6921157a78f5b3c73076b92d33ebed5921b";
+    sha256 = "835eb54fa507e9427d9ac636ccb00a10b33bdac0c8237e99debc0c085a142ce8";
   };
   kmod-pse-hasivo-hs104 = {
     version = "6.18.44-r1";
@@ -5905,14 +5916,14 @@
       "kmod-pse-pd"
     ];
     provides = [ "kmod-pse-hasivo-hs104-any" ];
-    sha256 = "5e144aaad4a1e62ea66e9a019e1ffd426b5ce2bd5b7e83bdd9e423ce7a17eeaf";
+    sha256 = "022b73fc7a3c2ff8c0349a994e38ff0ad83122513729e232e00a4b306ab0450a";
   };
   kmod-pse-pd = {
     version = "6.18.44-r1";
     filename = "kmod-pse-pd-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-pse-pd-any" ];
-    sha256 = "160cd6ca9ad8fdd65c6d1dfb151b891431e76d74cd9a6af8038c53a12535fb17";
+    sha256 = "97760d417e37b4e04ef56d4aa419d431157a7f3824a4fe42e3279489b1abb121";
   };
   kmod-pse-pd692x0 = {
     version = "6.18.44-r1";
@@ -5923,7 +5934,7 @@
       "kmod-pse-pd"
     ];
     provides = [ "kmod-pse-pd692x0-any" ];
-    sha256 = "c5006581e0dfd5943099eacba0e071f31a780f8982cdc4c73817e2060d0e41a9";
+    sha256 = "b61fb0a8c042cf3006b507b648dcd940d4415726738be6481d0608c0deb0790f";
   };
   kmod-pse-realtek-mcu = {
     version = "6.18.44-r1";
@@ -5933,7 +5944,7 @@
       "kmod-pse-pd"
     ];
     provides = [ "kmod-pse-realtek-mcu-any" ];
-    sha256 = "7926d9a81cf3cec07c9a221ce4efa1ce47cce9e355b6c03ea76fae090f0be8de";
+    sha256 = "3df8025210912d3741deeef8ab6c55533ec15aa71258e16b53c6f5c226609ff0";
   };
   kmod-pse-realtek-mcu-i2c = {
     version = "6.18.44-r1";
@@ -5945,7 +5956,7 @@
       "kmod-pse-realtek-mcu"
     ];
     provides = [ "kmod-pse-realtek-mcu-i2c-any" ];
-    sha256 = "82950a73dfa7efc370e62fcc5e187d39f4b7bfc84d820aa0fdb03b2abb93bf38";
+    sha256 = "e53ba90b310ed536375d117b0a32c24e0c2d82c9f2e9d7a54768b64f56b020ea";
   };
   kmod-pse-realtek-mcu-uart = {
     version = "6.18.44-r1";
@@ -5956,7 +5967,7 @@
       "kmod-pse-realtek-mcu"
     ];
     provides = [ "kmod-pse-realtek-mcu-uart-any" ];
-    sha256 = "271be954add5cfd5bc12df56e5327eab328a55434b29614b05009da1276c6e17";
+    sha256 = "5f26190908cca22d968cfd5b8220227d366b57634042e4788099bc8054eb1698";
   };
   kmod-pse-regulator = {
     version = "6.18.44-r1";
@@ -5966,7 +5977,7 @@
       "kmod-pse-pd"
     ];
     provides = [ "kmod-pse-regulator-any" ];
-    sha256 = "501a43e3daf94b9acdbdf2ff033b7f77990b8eeebf2ca10afc362feb4e2bf831";
+    sha256 = "8b05eab7b89a12b3f95adbb94636aa64b030aff35ef2a8a8a9221188836e13d0";
   };
   kmod-pse-si3474 = {
     version = "6.18.44-r1";
@@ -5977,7 +5988,7 @@
       "kmod-pse-pd"
     ];
     provides = [ "kmod-pse-si3474-any" ];
-    sha256 = "29dae10b2243491ac7452cd3aee651c6ad4339cb61af34569716c550e9e0cdf6";
+    sha256 = "59d14ac26ce818605e5a6c7eb18f0f8b2e304706ebca1d0c6e1f7d1a95887736";
   };
   kmod-pse-tps23881 = {
     version = "6.18.44-r1";
@@ -5988,7 +5999,7 @@
       "kmod-pse-pd"
     ];
     provides = [ "kmod-pse-tps23881-any" ];
-    sha256 = "b795332d987aefd5e119b19d3e1ac594acd84bf230487b1063094d17dbc8880b";
+    sha256 = "39e6a2c659042b32dde5cecf1d1d41ccdfddb9f3f3146fdb2d3b0035d2ddfcd9";
   };
   kmod-pstore = {
     version = "6.18.44-r1";
@@ -5999,7 +6010,7 @@
       "kmod-lib-zlib-inflate"
     ];
     provides = [ "kmod-pstore-any" ];
-    sha256 = "ed9ec3969921d726fb9a209f883c529b7d526dee9b1647f1a63aab0672af4ece";
+    sha256 = "bf237866047b17ec88ea02b7d756e68537e5e81e2fb5c703a0fae1f305d02a03";
   };
   kmod-ptp = {
     version = "6.18.44-r1";
@@ -6009,14 +6020,14 @@
       "kmod-pps"
     ];
     provides = [ "kmod-ptp-any" ];
-    sha256 = "8758a3b739d4a53d3a7ea40470203f7099c3700222348e8365163c4b88b6d6b6";
+    sha256 = "e2a553d7845eed74d640aac8fa1c0fea0f73e7c17b61b842c9ee6c7a63bf1775";
   };
   kmod-qrtr = {
     version = "6.18.44-r1";
     filename = "kmod-qrtr-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-qrtr-any" ];
-    sha256 = "a3720952fe9192dfa4fae7966f5672f6cb2f4ab213ed237e9a913ac12d68588e";
+    sha256 = "0ddd7aebe6a88882dd3e93f8c5fa26a44d8fe9d2143ce1738a08174e530f6891";
   };
   kmod-qrtr-mhi = {
     version = "6.18.44-r1";
@@ -6027,7 +6038,7 @@
       "kmod-qrtr"
     ];
     provides = [ "kmod-qrtr-mhi-any" ];
-    sha256 = "72191651b51e0d20219de881b26e34a99c3c42571e8e1253af3c3e6cd16df2b1";
+    sha256 = "f1f565de80d28fcb04ede1fbabf0f8fe26cba0da1f2509543e0efd980669384d";
   };
   kmod-qrtr-tun = {
     version = "6.18.44-r1";
@@ -6037,7 +6048,7 @@
       "kmod-qrtr"
     ];
     provides = [ "kmod-qrtr-tun-any" ];
-    sha256 = "f05b00d37c098c29883c65dd2157b86ec2d4dffe26b1d7461e3bfc8326978dd9";
+    sha256 = "a242b6e0ee35b23fdfa44bded1dffe7a4e6aed642ce451000686f105a28efcb8";
   };
   kmod-ramoops = {
     version = "6.18.44-r1";
@@ -6048,28 +6059,28 @@
       "kmod-reed-solomon"
     ];
     provides = [ "kmod-ramoops-any" ];
-    sha256 = "48a0a17660bc1defe04479736b132d64e5a52419d3e304fbd276f444bd0eb9a7";
+    sha256 = "cca704f31b861be3b0abdc7000b2554f20f259ccfe226119e9d7785175ded2c9";
   };
   kmod-random-core = {
     version = "6.18.44-r1";
     filename = "kmod-random-core-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-random-core-any" ];
-    sha256 = "5423727c599f1e8bac9c5569d4d64633daa842ad80bd564dc73e7262dd3e4947";
+    sha256 = "41382c9b9bff98ba7fffab8e11303ab1f4e968c6df2c8b6a7db410397746813d";
   };
   kmod-reed-solomon = {
     version = "6.18.44-r1";
     filename = "kmod-reed-solomon-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-reed-solomon-any" ];
-    sha256 = "d8b512d689dd72d6529ec7f3003a8bd6f9db80431430c1ce0398d608b937350b";
+    sha256 = "9a133a5be73a06e55c32e98568d7a13f7311fed3b1d7ba75cae52edf70d806e7";
   };
   kmod-regmap-core = {
     version = "6.18.44-r1";
     filename = "kmod-regmap-core-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-regmap-core-any" ];
-    sha256 = "ac39480be156993c9271cca54e5360a6ac37b5bd4b7a22c27af086d91b9edf9d";
+    sha256 = "12e7a5c8d79f312839b76c439ba90c1d6625b06831eb7c2550abd3795df32051";
   };
   kmod-regmap-i2c = {
     version = "6.18.44-r1";
@@ -6080,7 +6091,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-regmap-i2c-any" ];
-    sha256 = "18fb552d53bbfe0f77c3d4d5a8b1c67372c2aa92aa2dbd7970de0ac3eca3cee3";
+    sha256 = "168b1bfa91cf95bb2bca1efe8cfd93beeb816f01b4df10c3586e269f6c9af4d8";
   };
   kmod-regmap-mmio = {
     version = "6.18.44-r1";
@@ -6090,7 +6101,7 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-regmap-mmio-any" ];
-    sha256 = "ed9d9d723576c12b4e9958dcc419be5b10789c37ddcb26c571dca880cf6cc15a";
+    sha256 = "8e8c4807d3a5556e3cced48a910d328666100e4f14877af6b0fc05ab9f4771fd";
   };
   kmod-regmap-spi = {
     version = "6.18.44-r1";
@@ -6100,28 +6111,28 @@
       "kmod-regmap-core"
     ];
     provides = [ "kmod-regmap-spi-any" ];
-    sha256 = "1bfb017c68ae63522ca4a660271ae52bc39a63066cec39c4c2cd950c362c7270";
+    sha256 = "13ea52a2939313176f1a5946952ffd06de55909eb61a25bfcca6c7d93ff46351";
   };
   kmod-regulator-userspace-consumer = {
     version = "6.18.44-r1";
     filename = "kmod-regulator-userspace-consumer-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-regulator-userspace-consumer-any" ];
-    sha256 = "310572decb4dd01f486055b08c4c9fd5789416458e80c74e4b3e55036e49bad7";
+    sha256 = "129d32e97e46506ef3fca41d7c26267a5587b400420294e38f44d38082d8c419";
   };
   kmod-renesas-rzn-pcs = {
     version = "6.18.44-r1";
     filename = "kmod-renesas-rzn-pcs-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-renesas-rzn-pcs-any" ];
-    sha256 = "8576b59a7f2306592de0616781d1726397d37e8d96e4b239b646ffa9d74b1828";
+    sha256 = "17f0e5f77f75481d1b793c0fd901cd53babfe14afdc4251cb36f2449696d2200";
   };
   kmod-rmnet = {
     version = "6.18.44-r1";
     filename = "kmod-rmnet-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-rmnet-any" ];
-    sha256 = "481149fd35b68fa6665e3f4312dc1d749a83a8e14cbf1e97181a7ceeaf25a5ac";
+    sha256 = "9d784c6fabd7dad5c4a6cf16d474b10460e143df80af1a66f543205ff2266768";
   };
   kmod-rsi91x = {
     version = "6.18.44.6.18.39-r3";
@@ -6132,7 +6143,7 @@
       "rs9113-firmware"
     ];
     provides = [ "kmod-rsi91x-any" ];
-    sha256 = "697285c0547b254363222f365f8ada9575ac24660fa8de798d0766dd6c79f1cc";
+    sha256 = "734060a14c893902e90c1753da930dd3394afc76ca9c5903b42b50815b091521";
   };
   kmod-rsi91x-sdio = {
     version = "6.18.44.6.18.39-r3";
@@ -6145,7 +6156,7 @@
       "rs9113-firmware"
     ];
     provides = [ "kmod-rsi91x-sdio-any" ];
-    sha256 = "e0c200114835c64f24ee0494184b091f819be842a174e85c363a92b03a145cc8";
+    sha256 = "f098dce2a02f2557906998eacca807f199ad56ad86340dbfcd053b4fd27ee668";
   };
   kmod-rtl8723bs = {
     version = "6.18.44.6.18.39-r3";
@@ -6156,7 +6167,7 @@
       "kmod-mmc"
     ];
     provides = [ "kmod-rtl8723bs-any" ];
-    sha256 = "15fe4bc0f92ec74e7125c080ece4695d8bc334c7b0981c7f2793ee8dd48e66de";
+    sha256 = "b7181419c15eee422828ce42625833301ad92f3dfa4f0ab1734501167a4a37b3";
   };
   kmod-rtw88 = {
     version = "6.18.44.6.18.39-r3";
@@ -6166,7 +6177,7 @@
       "kmod-mac80211"
     ];
     provides = [ "kmod-rtw88-any" ];
-    sha256 = "4d1c3633ce1c5ffeaddf3ddf910c488cbdb5daf69534a2f733614d033523e2d8";
+    sha256 = "34ed39e6a8b19f0e2d86e8a8268f2492659b30db2768cc999d3eae4d0b6b9fa5";
   };
   kmod-rtw88-8723d = {
     version = "6.18.44.6.18.39-r3";
@@ -6177,7 +6188,7 @@
       "rtl8723de-firmware"
     ];
     provides = [ "kmod-rtw88-8723d-any" ];
-    sha256 = "e9d8efea90d8561d78fe50f051054d9a0151f6fbe1fe96add3072605fa42627c";
+    sha256 = "133d5fadfd97e7b4ef1de1a8c762e09a294673e8a8dc0ec68ec7f670a34a864a";
   };
   kmod-rtw88-8723ds = {
     version = "6.18.44.6.18.39-r3";
@@ -6188,7 +6199,7 @@
       "kmod-rtw88-sdio"
     ];
     provides = [ "kmod-rtw88-8723ds-any" ];
-    sha256 = "affc3829b6e5fe7d0ac66b2ecc05dfe00eba95bab5f122c4d14d9798aab835ce";
+    sha256 = "db8c61f19e23fbafb031870921366a85b75003f7fc1d91700d29a5d15901eca8";
   };
   kmod-rtw88-8723x = {
     version = "6.18.44.6.18.39-r3";
@@ -6198,7 +6209,7 @@
       "kmod-rtw88"
     ];
     provides = [ "kmod-rtw88-8723x-any" ];
-    sha256 = "9cc907d7b4bef265270ab6766a3537e095a8cdb906ede5e3673f9ee11a526f8d";
+    sha256 = "6e98805dad6d2305509c3a6416205e5d9e2f5cd8519a2c0016cdfc4e79192b9e";
   };
   kmod-rtw88-8822c = {
     version = "6.18.44.6.18.39-r3";
@@ -6209,7 +6220,7 @@
       "rtl8822ce-firmware"
     ];
     provides = [ "kmod-rtw88-8822c-any" ];
-    sha256 = "51ae55b17fed52f49cb5754cdd53d0412ac55fa18e988803cf7cd15270d5b204";
+    sha256 = "12d89e08e48137bfa1bccb4b809dd95322c351d2da5a024c4add2bbb00ffeefe";
   };
   kmod-rtw88-8822cs = {
     version = "6.18.44.6.18.39-r3";
@@ -6220,7 +6231,7 @@
       "kmod-rtw88-sdio"
     ];
     provides = [ "kmod-rtw88-8822cs-any" ];
-    sha256 = "a290bb9d2b4fb2fe9b43d1a7a67e595380fb2e0137f3df2a05b85203c42536ef";
+    sha256 = "863699081b51dac30139f9f6c45cf37a5c9ac3eb2644dd269110c661ac3214b7";
   };
   kmod-rtw88-sdio = {
     version = "6.18.44.6.18.39-r3";
@@ -6231,7 +6242,7 @@
       "kmod-rtw88"
     ];
     provides = [ "kmod-rtw88-sdio-any" ];
-    sha256 = "b20d15c02218773b6621ce6be188d335359aef419d3740f3f7538f94ed8d5a12";
+    sha256 = "63e32183f96914da092bb0c9a860cb5b3da10441e6c21d7e54899b41945fbd2d";
   };
   kmod-sched = {
     version = "6.18.44-r1";
@@ -6242,7 +6253,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-any" ];
-    sha256 = "dd09f698b7e1492a97e1bcd2f27bba83c908d152ab932186e9472056896928b2";
+    sha256 = "d47ea99fa94c823ade8b46533845efac6965a9208a7e3e3d6d4757d1ea662442";
   };
   kmod-sched-act-police = {
     version = "6.18.44-r1";
@@ -6252,7 +6263,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-act-police-any" ];
-    sha256 = "79a93461feb270df55930da25adc9d81620b1575520d92a7334f249c6f33979c";
+    sha256 = "3268c8f4d518fa6a381a3da69c523cd564d83d691d494033f40ad9cb49d296c1";
   };
   kmod-sched-act-sample = {
     version = "6.18.44-r1";
@@ -6262,7 +6273,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-act-sample-any" ];
-    sha256 = "81aae7f0a8d2636d51cc17f8afbd71b67db12e63fc9a452bf53f71110c20c23f";
+    sha256 = "44c74ba677fb982b41c361e5d350256e8de8a93e2fb8403a658c2c3215136dbb";
   };
   kmod-sched-act-vlan = {
     version = "6.18.44-r1";
@@ -6272,14 +6283,14 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-act-vlan-any" ];
-    sha256 = "44ad7bae3ddf7dd89b55e60a497fb9589e3cbff355f1207a6543f5dde9123e39";
+    sha256 = "767ea13f9ea9d13741d1bea2d2c8f3cdf265d912ae50a24cc6cf1f4650bdba37";
   };
   kmod-sched-bpf = {
     version = "6.18.44-r1";
     filename = "kmod-sched-bpf-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-sched-bpf-any" ];
-    sha256 = "e6ab073bc46e210b1d8ad22901df40064324f6ac447971c6040d0ddc4aa7ff1c";
+    sha256 = "bf7bb87f38a85bda8ebf41c9a21b5c32e3822f92865f79bfdd3123986f55fb84";
   };
   kmod-sched-cake = {
     version = "6.18.44-r1";
@@ -6289,7 +6300,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-cake-any" ];
-    sha256 = "b4be59662c9b780828f802439a7975b041f33037f97f8a73702fadaba02b323e";
+    sha256 = "8791b1253d06ecd96d32a5e39807f538dd271954d8e4e09c0d2a43c91611a2ba";
   };
   kmod-sched-connmark = {
     version = "6.18.44-r1";
@@ -6300,14 +6311,14 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-connmark-any" ];
-    sha256 = "4923ad4f9c3fce7cb1d4d4eb2e06069b3648e8b1ff63903ac31a34cce07e3fc0";
+    sha256 = "4958202d9da79892d9c5d14473144d41740e59cc86d6af05e1388e075bdb45bf";
   };
   kmod-sched-core = {
     version = "6.18.44-r1";
     filename = "kmod-sched-core-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-sched-core-any" ];
-    sha256 = "925850ca0876afbb775507462f28675796a5756c89cac65dc398cacf02386f7e";
+    sha256 = "351ca8396b34dcdb45116ca9f05193244553019ab21dd235eade76b8f5507ab9";
   };
   kmod-sched-ctinfo = {
     version = "6.18.44-r1";
@@ -6318,7 +6329,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-ctinfo-any" ];
-    sha256 = "a01b7870b0fec617f6be695c641a8bb4e6da459df64f4ab8323643465a414057";
+    sha256 = "3562c1cc0041175fa9b8208c2d0228926f536a58f38f0732091911db215359c7";
   };
   kmod-sched-drr = {
     version = "6.18.44-r1";
@@ -6328,7 +6339,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-drr-any" ];
-    sha256 = "6688d2979579bf7accd4c65d2649cab09b0cb53f109fc391ec5119e794f67889";
+    sha256 = "563bf9731d91105ad76d97de61611f6a01d8bcd7739478025aa1893c41986622";
   };
   kmod-sched-flower = {
     version = "6.18.44-r1";
@@ -6338,7 +6349,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-flower-any" ];
-    sha256 = "aae3d6296470e51533f5f8a3e03ea55dcf025abc04dba80f280d1a54090aea8b";
+    sha256 = "f2be51b61e236878ffe82db5fd22041a163fd9149fa3000b69ebc75b9d7f4909";
   };
   kmod-sched-fq-pie = {
     version = "6.18.44-r1";
@@ -6349,7 +6360,7 @@
       "kmod-sched-pie"
     ];
     provides = [ "kmod-sched-fq-pie-any" ];
-    sha256 = "c0be10bca4ac0a134b1bee9bce50eb9163f1a4b6ae0752d6bac1cc7f4d594f3e";
+    sha256 = "42b2e1ab08cd76daab925512f63d0955472a8a89f42476218ae16ebdbc8b8c57";
   };
   kmod-sched-ipset = {
     version = "6.18.44-r1";
@@ -6360,7 +6371,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-ipset-any" ];
-    sha256 = "bdc8ad7e7aa726f25cf5ecf00f9f6eaea5c50fa933e7b496080c4842e91318bb";
+    sha256 = "4498c589503ab443b10cada7098efa946800b5ff9528d3cee5791c26b6954280";
   };
   kmod-sched-mqprio = {
     version = "6.18.44-r1";
@@ -6371,14 +6382,14 @@
       "kmod-sched-mqprio-common"
     ];
     provides = [ "kmod-sched-mqprio-any" ];
-    sha256 = "f92773f3976338d9a93451bde43b6573c5f196195a0752221038d80dbca4f4eb";
+    sha256 = "c06e11502fce9ea2e14987620887a455cc0b1263c557b1b97bd98d735c62cb63";
   };
   kmod-sched-mqprio-common = {
     version = "6.18.44-r1";
     filename = "kmod-sched-mqprio-common-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-sched-mqprio-common-any" ];
-    sha256 = "5f0651efadbf8778b0896e0afce00c3ace8f4d49829825a627caa7b86b1b83bd";
+    sha256 = "f0d850e432a2c0c11cb47f69a36c688e2362d92a972d605487ad173221ec6eff";
   };
   kmod-sched-pie = {
     version = "6.18.44-r1";
@@ -6388,7 +6399,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-pie-any" ];
-    sha256 = "cc02c753910d24f9c7d1f60f338f04c1b07915c7dced99dc611c7b1845220441";
+    sha256 = "60f299e34d66ac6c9b3e742d1648b1f5fcbdb301012eb07e8f7a04b3cd7a6d09";
   };
   kmod-sched-prio = {
     version = "6.18.44-r1";
@@ -6398,7 +6409,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-prio-any" ];
-    sha256 = "1245ead7302fde5b3e99364d9c773933671355dd4fd0edd64f3b002b98fd59fa";
+    sha256 = "3bbb6e7c1aafb2d43fabd396f6bd33cab5b29e6f599fe94bf7da1a53cb9bdd9c";
   };
   kmod-sched-red = {
     version = "6.18.44-r1";
@@ -6408,7 +6419,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-red-any" ];
-    sha256 = "6d5ef190454bad09ba4797810c210b72b2dd4371b1801ca14931e411cd0b1c22";
+    sha256 = "b10de939bb4e5ee3e4101ef5e6b34f41fe64ed4c9b102ed4451dd04b645119f6";
   };
   kmod-sched-skbprio = {
     version = "6.18.44-r1";
@@ -6418,7 +6429,7 @@
       "kmod-sched-core"
     ];
     provides = [ "kmod-sched-skbprio-any" ];
-    sha256 = "eab14b3a40b0b5928950166bdc7a5845fab34c33f8c44729fed7ed910d35a8ce";
+    sha256 = "024a8593e4cc3e7a89a3909770741a6e2628a45f185d303ed7bf993ed4176b27";
   };
   kmod-scsi-cdrom = {
     version = "6.18.44-r1";
@@ -6429,14 +6440,14 @@
       "kmod-scsi-core"
     ];
     provides = [ "kmod-scsi-cdrom-any" ];
-    sha256 = "d3d0f82977d419100c2d9853908203a12a121bc5fc5d7f61f412e06167a03644";
+    sha256 = "46825d5f04e538b7f5c3e36de218addd354cb7b600ecc9dd07c8b693a6008e47";
   };
   kmod-scsi-core = {
     version = "6.18.44-r1";
     filename = "kmod-scsi-core-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-scsi-core-any" ];
-    sha256 = "2322ab84102a70c90268cdc4d33e54bfe7ef06c6f5600bc6896cfe0e0ff312fc";
+    sha256 = "b87e81914f81c0c35c868b29a55dff4c7559050835df4dbdc2e0a488df29cd3a";
   };
   kmod-scsi-generic = {
     version = "6.18.44-r1";
@@ -6446,7 +6457,7 @@
       "kmod-scsi-core"
     ];
     provides = [ "kmod-scsi-generic-any" ];
-    sha256 = "8b886975cff2be7b232865a0eec85b26fa82b70af91ad88e9d5ca813b352ecff";
+    sha256 = "cd9d5274e9d3cc823b0a2532e0f854b215de6a5ddd6ca7121c14f7dbd00604f1";
   };
   kmod-scsi-tape = {
     version = "6.18.44-r1";
@@ -6456,7 +6467,7 @@
       "kmod-scsi-core"
     ];
     provides = [ "kmod-scsi-tape-any" ];
-    sha256 = "79817cab8c951bbf677c0fe5607cc11be7a8a2206e79c02f6a8b6a348b28f4df";
+    sha256 = "321f697d3ee33562dd82d898f53321e657143bb9d6b5b1d936a25f0b933a0a32";
   };
   kmod-sctp = {
     version = "6.18.44-r1";
@@ -6469,7 +6480,7 @@
       "kmod-udptunnel6"
     ];
     provides = [ "kmod-sctp-any" ];
-    sha256 = "0062e1e2ed9a7983ce2d1948118f36f3e062a0074f3136f45895057ea50e698b";
+    sha256 = "907a1b47eda255c3cee278b480750d75e3bf8355a4ffdfe853839a9f32b6477c";
   };
   kmod-sctp-diag = {
     version = "6.18.44-r1";
@@ -6480,7 +6491,7 @@
       "kmod-sctp"
     ];
     provides = [ "kmod-sctp-diag-any" ];
-    sha256 = "0a6d8c4377c3d537855fe10bf4078710cf932864a48b34521bff7b8c43b4b03d";
+    sha256 = "6cf8c7a0eb70821c6b221d6f8e9ea00d5e7a725928decc8d47f34a0fd6ba10f5";
   };
   kmod-sdhci = {
     version = "6.18.44-r1";
@@ -6490,14 +6501,14 @@
       "kmod-mmc"
     ];
     provides = [ "kmod-sdhci-any" ];
-    sha256 = "70cd3acd045cc43793686c6c57de543f74b4bd8e49bd37f86ce62d47a810473f";
+    sha256 = "8238090674064fa93fa3e9d33603b4b728f518bd486a1baf328117b0386d6f1b";
   };
   kmod-serial-8250 = {
     version = "6.18.44-r1";
     filename = "kmod-serial-8250-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-serial-8250-any" ];
-    sha256 = "3202650e0b7bb751b8b20fcf664768d28f0f97c18282445c68dc9354608a537b";
+    sha256 = "5469e95b57968e13ffc802f5a1a64ef021cdd0c350adf78800b4efe1a3a566b0";
   };
   kmod-sfp = {
     version = "6.18.44-r1";
@@ -6509,14 +6520,14 @@
       "kmod-phylink"
     ];
     provides = [ "kmod-sfp-any" ];
-    sha256 = "a41350e1c09cc43537be16542171e7f669e703a8a30b4d4734c35f8e21c4fe4a";
+    sha256 = "6627065aa77410a9692f8c84bc07f6ff704b341531b9a577865925eb751bf729";
   };
   kmod-siit = {
     version = "6.18.44.1.2-r4";
     filename = "kmod-siit-6.18.44.1.2-r4.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-siit-any" ];
-    sha256 = "3c4cd73d3092fb5ecb477a875c636b52998cf0eb3cd30d3dbe3526f7bd735902";
+    sha256 = "5edcbbbabb3db54d89a1c5bd5401d0d83f7d4d33bec9749a3aac63b0b79ca188";
   };
   kmod-sit = {
     version = "6.18.44-r1";
@@ -6527,14 +6538,14 @@
       "kmod-iptunnel4"
     ];
     provides = [ "kmod-sit-any" ];
-    sha256 = "eb8c6b7acd5ac4b69bc6e49bcd98eaac20d4cfd1fc4ee08aff84f2611878c12b";
+    sha256 = "28f2c79accc4b3cf5a3f8826409cf4113c2bd7604dd9d8b431350c50867b8c7a";
   };
   kmod-slhc = {
     version = "6.18.44-r1";
     filename = "kmod-slhc-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-slhc-any" ];
-    sha256 = "90e07e888ca3a9cae1c768f31700ad5b0374749d48b91e336d1951976d83b889";
+    sha256 = "a3557bbc31005f377dc3b5937434e5e95e1e01a9142b86dfd64c65c1b5ff17ff";
   };
   kmod-slip = {
     version = "6.18.44-r1";
@@ -6544,35 +6555,35 @@
       "kmod-slhc"
     ];
     provides = [ "kmod-slip-any" ];
-    sha256 = "fa18c7cc3ece4cf4aced5c209bf0c25e367ecc75b6b2e290588b191c175d3aa5";
+    sha256 = "0a307d43d334e1bc3e179536bb8ee1487e0fa34d3435fe7fe4466ea503092615";
   };
   kmod-softdog = {
     version = "6.18.44-r1";
     filename = "kmod-softdog-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-softdog-any" ];
-    sha256 = "f4a96c2faf8dd0f47aaa3cd82bb1fd8163f99a1d1e65dc5553fbf36b36596771";
+    sha256 = "24380cae8369083f0e06be08c55e45b1932cf00141210e19f0510f0cb927982d";
   };
   kmod-spi-bitbang = {
     version = "6.18.44-r1";
     filename = "kmod-spi-bitbang-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-spi-bitbang-any" ];
-    sha256 = "21f25789ad06442745fcce93c624cb70442a5eddfe479314f1a371724b05b175";
+    sha256 = "f46019e7b3701c240d6cb1a66b373a3326a2153931da24ddb1c632adc855b0fd";
   };
   kmod-spi-dev = {
     version = "6.18.44-r1";
     filename = "kmod-spi-dev-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-spi-dev-any" ];
-    sha256 = "e24b7ce47b9dba7bcff898b2ee3513557aca701b56076ef27c9bb7dbf26230d8";
+    sha256 = "0eb305bc1b24fdf62ac87799346e629458ad3c9cd80486967822cf0c55dcce01";
   };
   kmod-spi-dw = {
     version = "6.18.44-r1";
     filename = "kmod-spi-dw-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-spi-dw-any" ];
-    sha256 = "70872c046fcc49973dfddf8eb92901c7483b934a21fbd4418d83c63141285008";
+    sha256 = "e8d88b18435e14b57563a8c829483c8f38ef635769ee30b020de3de07be8f3b4";
   };
   kmod-spi-dw-mmio = {
     version = "6.18.44-r1";
@@ -6582,7 +6593,7 @@
       "kmod-spi-dw"
     ];
     provides = [ "kmod-spi-dw-mmio-any" ];
-    sha256 = "eda5cba9e84b41d4cdbb9576455627c689da9d2f3530f1763b8ac109f62b0fd5";
+    sha256 = "a83705956749d4eb59707bf983ea04483604f0c674b7b8f55c7370ba08e2e577";
   };
   kmod-spi-gpio = {
     version = "6.18.44-r1";
@@ -6592,7 +6603,7 @@
       "kmod-spi-bitbang"
     ];
     provides = [ "kmod-spi-gpio-any" ];
-    sha256 = "6b4995f70d12861d57f45f073f58068320f9d1ea45870b5c34cf2a17a668df9a";
+    sha256 = "b3b534235c8fabf8da586ae9e7aa9532d5e96d15a54c614cb298534939bd9d10";
   };
   kmod-swconfig = {
     version = "6.18.44-r1";
@@ -6602,7 +6613,7 @@
       "kmod-libphy"
     ];
     provides = [ "kmod-swconfig-any" ];
-    sha256 = "ccdcdbb236c59805907c5d0af30df0f7354447cb0f800c344d337abf10bd75d1";
+    sha256 = "2182b630bf007ca2b626fedaee3734b935ae844903ff6a167160fa1976ccb07a";
   };
   kmod-switch-ar8xxx = {
     version = "6.18.44-r1";
@@ -6613,7 +6624,7 @@
       "kmod-swconfig"
     ];
     provides = [ "kmod-switch-ar8xxx-any" ];
-    sha256 = "1a029d7b8c9b290a9b984fe8f4196a547953b3dd1c458ce5f51f28ac8a92e2c8";
+    sha256 = "7903d7926529f83f258ab17fe74aa8c91daa8d57151c750ecf8456d87909273d";
   };
   kmod-switch-ip17xx = {
     version = "6.18.44-r1";
@@ -6623,7 +6634,7 @@
       "kmod-swconfig"
     ];
     provides = [ "kmod-switch-ip17xx-any" ];
-    sha256 = "454d28d9f567a4efbf9f1a82b1b46e27bdbab2dfb00aefb204c27d61f8b12b5d";
+    sha256 = "f5515eaf22a83aa0dc4a06bf6cc070a0c1bda54403991d32176de6ac92dce922";
   };
   kmod-switch-rtl8306 = {
     version = "6.18.44-r1";
@@ -6633,7 +6644,7 @@
       "kmod-swconfig"
     ];
     provides = [ "kmod-switch-rtl8306-any" ];
-    sha256 = "73f2e7ecb278a4c2795fb0c048090fbccfa4cbb64ad3c74d81928176faa2528f";
+    sha256 = "bd4a5d9708da6266554f10dfec5ff58a1e7299a7d165ca5b8cf866aa1357b19d";
   };
   kmod-switch-rtl8366-smi = {
     version = "6.18.44-r1";
@@ -6643,7 +6654,7 @@
       "kmod-swconfig"
     ];
     provides = [ "kmod-switch-rtl8366-smi-any" ];
-    sha256 = "41e3a99c81d0432f68beba5c47da38eff3181165c29ac994928b0f335a981413";
+    sha256 = "de96e8b36afadf9c17c9d42b52ee59bcb15ea039af025be57e96c4399502a864";
   };
   kmod-switch-rtl8366rb = {
     version = "6.18.44-r1";
@@ -6653,7 +6664,7 @@
       "kmod-switch-rtl8366-smi"
     ];
     provides = [ "kmod-switch-rtl8366rb-any" ];
-    sha256 = "2cfb7f88438433ebb325e3ad0be5bdff99dfe2202e1afa03f9e9305c48ba68e2";
+    sha256 = "394846ac6c7532500d3c47bed57bee023569a22335e6fb8a34d7cfd586f188c6";
   };
   kmod-switch-rtl8366s = {
     version = "6.18.44-r1";
@@ -6663,7 +6674,7 @@
       "kmod-switch-rtl8366-smi"
     ];
     provides = [ "kmod-switch-rtl8366s-any" ];
-    sha256 = "5da07f695f2dcec57ccd03b750be6d84d7e27fa48bd74a8f2129b9dbdbfab165";
+    sha256 = "b839eaf4a81ade109c4d5d6d3ebe13496a4df5b2879ce7f833fea29bd5e224a2";
   };
   kmod-switch-rtl8367 = {
     version = "6.18.44-r1";
@@ -6673,7 +6684,7 @@
       "kmod-switch-rtl8366-smi"
     ];
     provides = [ "kmod-switch-rtl8367-any" ];
-    sha256 = "a8763d1c00692ff81c6d1e3403160cf7491add022f78cb23ef44c5b0ebbf0229";
+    sha256 = "b64d3729eb67a5dab8b46984aa16acc83ff9b8dacb4e43607d42ebed4abc48d6";
   };
   kmod-switch-rtl8367b = {
     version = "6.18.44-r1";
@@ -6683,35 +6694,35 @@
       "kmod-switch-rtl8366-smi"
     ];
     provides = [ "kmod-switch-rtl8367b-any" ];
-    sha256 = "7a2c1cb1a315f20e5fb0948f59bc764066a63dc5aebabbe5115c87206f941439";
+    sha256 = "8688dd6b06d5c2a488ae4ed368deeb6fa8b3081f6e3ff6167c1fe1de89280f07";
   };
   kmod-tcp-bbr = {
     version = "6.18.44-r1";
     filename = "kmod-tcp-bbr-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-tcp-bbr-any" ];
-    sha256 = "62af558834061d242d2a72e3614f75e8936324f111481fb2f3b906baf04ba050";
+    sha256 = "4dd279aa6b672d0c6a596bf2ed4208dd2f87f82f5e621bf3c95a0ac60af0c01f";
   };
   kmod-tcp-hybla = {
     version = "6.18.44-r1";
     filename = "kmod-tcp-hybla-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-tcp-hybla-any" ];
-    sha256 = "82c38c90d59a2f2c0ee4c593fa5326f45326f2b86db87ecee2f5e1ce69878bf6";
+    sha256 = "56ba2db296cb8991eac8622ed34591320c86f5e45a7fffabc9f4b4cba95ab5f7";
   };
   kmod-tcp-scalable = {
     version = "6.18.44-r1";
     filename = "kmod-tcp-scalable-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-tcp-scalable-any" ];
-    sha256 = "c7dfadaab3c878f9ec794559451c232feb96014ac486437129c0ec7c2e2edc45";
+    sha256 = "4543327cb13fcf71fc652aae64368ba5dfdb55a93894ad68f5be37a2712915c5";
   };
   kmod-team = {
     version = "6.18.44-r1";
     filename = "kmod-team-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-team-any" ];
-    sha256 = "c3c0adc9474010087f1c1e6d7d19fb76c91aae7cd98ed3823284b76ee7740add";
+    sha256 = "6b89257e0c1418f46767ac30eaedce9a559082f22e487ccc0cbbad3edd0cfaef";
   };
   kmod-team-mode-activebackup = {
     version = "6.18.44-r1";
@@ -6721,7 +6732,7 @@
       "kmod-team"
     ];
     provides = [ "kmod-team-mode-activebackup-any" ];
-    sha256 = "f79bd563a2b5cdf1e811dc688c9dd1fb84d8aa2d0118d88c66491d03587d65fa";
+    sha256 = "ed4ba4edda606d526f4ffde76df913af0fa10558e06d45183de9dfd3918317bd";
   };
   kmod-team-mode-broadcast = {
     version = "6.18.44-r1";
@@ -6731,7 +6742,7 @@
       "kmod-team"
     ];
     provides = [ "kmod-team-mode-broadcast-any" ];
-    sha256 = "09d2a1a816a9429e7418f684a0217f10e74c6390fb292154ce53795b0237a2f7";
+    sha256 = "b7853aa29fa7a13a5bbc8fc9d19270010413ebd6ec477879e93eb5db306a6259";
   };
   kmod-team-mode-loadbalance = {
     version = "6.18.44-r1";
@@ -6741,7 +6752,7 @@
       "kmod-team"
     ];
     provides = [ "kmod-team-mode-loadbalance-any" ];
-    sha256 = "a4f49800d1dc99fc7f43cb99f80f74436e2d44fc3e51c1633f831f301f661a34";
+    sha256 = "84080a5a09cae8d6377f7eff4385d992401a6638336ee06b44db4e641f5d44c2";
   };
   kmod-team-mode-random = {
     version = "6.18.44-r1";
@@ -6751,7 +6762,7 @@
       "kmod-team"
     ];
     provides = [ "kmod-team-mode-random-any" ];
-    sha256 = "212c9d4fecd756f1deb945582ff19e1180d6b8ca2b839c6f749c2c2609b1d22d";
+    sha256 = "26181ea4bca44ad53bf6f1d59128bfd9d0c5c23676ed987541393a0da6217f74";
   };
   kmod-team-mode-roundrobin = {
     version = "6.18.44-r1";
@@ -6761,7 +6772,7 @@
       "kmod-team"
     ];
     provides = [ "kmod-team-mode-roundrobin-any" ];
-    sha256 = "deb13bd6b246c11b08d07bf45093cad4273235ec1d64d9069ec48ce0e5cd3f8f";
+    sha256 = "b57fd94e72a414f1d00b8e6a8871f3f2c669c0e3fff748380e53777cbcffeffa";
   };
   kmod-tee = {
     version = "6.18.44-r1";
@@ -6771,7 +6782,7 @@
       "kmod-dma-buf"
     ];
     provides = [ "kmod-tee-any" ];
-    sha256 = "c22a74072e42fe350f457ad65ba015e53ac9024a18bc81bd784ace73d83c5800";
+    sha256 = "3d9c0bcdd6042bd9fc336497a4a48832a5b7050f14b1f69f45e6aa65ae06d67e";
   };
   kmod-thermal = {
     version = "6.18.44-r1";
@@ -6781,14 +6792,14 @@
       "kmod-hwmon-core"
     ];
     provides = [ "kmod-thermal-any" ];
-    sha256 = "7e37f8413921ce70bfa8f69c86df433878d866aaeff59f6bed06206dd46cfbd0";
+    sha256 = "46321bc1cecaaa0f221ee7baa9dc89cbc6468a172c974a56d5e7d67d2f068b5a";
   };
   kmod-tls = {
     version = "6.18.44-r1";
     filename = "kmod-tls-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-tls-any" ];
-    sha256 = "426f1991581a73995e391f4f84f45f76236c8d994233e81b4c4ff356d3c97a02";
+    sha256 = "58f8b912820df76045415597c55184c98211b6a866c5a462646c800640d7ccd7";
   };
   kmod-tpm = {
     version = "6.18.44-r1";
@@ -6798,7 +6809,7 @@
       "kmod-random-core"
     ];
     provides = [ "kmod-tpm-any" ];
-    sha256 = "2fece2514134d21af27f90b580f0a70333986e789dd44608abdc9a78d2dd4932";
+    sha256 = "a5de464692a23cd48c0c2c98885598a4648473c71c10d1d4a14cc0008207f22d";
   };
   kmod-tpm-ftpm-tee = {
     version = "6.18.44-r1";
@@ -6809,7 +6820,7 @@
       "kmod-tpm"
     ];
     provides = [ "kmod-tpm-ftpm-tee-any" ];
-    sha256 = "5ddfc4eb8f8eac2e24adb56170095d7143448916e325e93962abd3ad857c751d";
+    sha256 = "6e1d9e07629637c68bf3f70498bfd3d71aa99b9f0133b631079ee9e4eeb0b3e8";
   };
   kmod-tpm-i2c-atmel = {
     version = "6.18.44-r1";
@@ -6820,7 +6831,7 @@
       "kmod-tpm"
     ];
     provides = [ "kmod-tpm-i2c-atmel-any" ];
-    sha256 = "c0a7755503ed02f69d9997808fa1c8c77bf214dcf4df2cfe1fb0c3a687ac269c";
+    sha256 = "8a5d353e90caa2c27ee36cf585129cda55eac97b40da797adeb872d52e9af904";
   };
   kmod-tpm-i2c-infineon = {
     version = "6.18.44-r1";
@@ -6831,49 +6842,49 @@
       "kmod-tpm"
     ];
     provides = [ "kmod-tpm-i2c-infineon-any" ];
-    sha256 = "79ef8433a30deb3c02b9e0156bc32a6920a98f2a2b9d66417c4f23f6334c40e0";
+    sha256 = "8cfb18de8bbc9febaa87df5f8f2192dbaaca3debb742c107195345dfbfa3b68f";
   };
   kmod-trelay = {
     version = "6.18.44-r2";
     filename = "kmod-trelay-6.18.44-r2.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-trelay-any" ];
-    sha256 = "379151d27820c4ba23800297139f30d5b7177c1209c728241d48362ed9dd4cb2";
+    sha256 = "f50a00f0f26db0c6ea28443c591361cd7e8f0ba89634e0d20f31d730724592ca";
   };
   kmod-tun = {
     version = "6.18.44-r1";
     filename = "kmod-tun-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-tun-any" ];
-    sha256 = "1f14414beaae39b277eb6e4a0b413f7e81029cc722eb88b0ceb22d050641ee2a";
+    sha256 = "e0de62e4f59b6e59bfcbdead758f0fd559e9d24d223ddb59d261442a403481aa";
   };
   kmod-ubootenv-nvram = {
     version = "6.18.44-r1";
     filename = "kmod-ubootenv-nvram-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-ubootenv-nvram-any" ];
-    sha256 = "0d7cadbd801eeec8a13059fd7709ef5c81a437566c07231b5b57447bbc309d3a";
+    sha256 = "96680d4e409cba787b975bc646968228adc962814d1ecb3680dd5d8096c75f8c";
   };
   kmod-udptunnel4 = {
     version = "6.18.44-r1";
     filename = "kmod-udptunnel4-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-udptunnel4-any" ];
-    sha256 = "3663dd1eb5c0a502fed6a063d8519f1646e8343adc7ecf48f2921cc870c49e97";
+    sha256 = "95c2956cbe9f8ec1e325c49aeb28251957b2aa03753390a94ea4bffa8f907f93";
   };
   kmod-udptunnel6 = {
     version = "6.18.44-r1";
     filename = "kmod-udptunnel6-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-udptunnel6-any" ];
-    sha256 = "d7c813fa464ddcef96e1e16dab3997fe3444298957d8872ead54d1ef7b5e7feb";
+    sha256 = "630d86c6d673b2eba1c8b98b664e3fc42783737c4428807f9e0c8afe7884aa03";
   };
   kmod-unix-diag = {
     version = "6.18.44-r1";
     filename = "kmod-unix-diag-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-unix-diag-any" ];
-    sha256 = "836a1b10ef63d583e3e775fae1feaa7d1744e0eab6377f0bce7458737119b9d2";
+    sha256 = "14a01759786fcc6a8f2198eb57dff6c9d34e220fbbc1d62c78e126ec6aba7b0a";
   };
   kmod-v4l2loopback = {
     version = "6.18.44.0.15.3-r1";
@@ -6883,21 +6894,21 @@
       "kmod-video-core"
     ];
     provides = [ "kmod-v4l2loopback-any" ];
-    sha256 = "b5154263bb2c84be828307334406b566a64f4682f169573ff665307126966fbf";
+    sha256 = "e9116bf87196d05fafbd9f0c850e5af9db56ee0a32be90fa63911183cbd782c3";
   };
   kmod-veth = {
     version = "6.18.44-r1";
     filename = "kmod-veth-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-veth-any" ];
-    sha256 = "8a0d68b1ae1efe6df69c8a6622a14ec85984dd045c483e1ac9db4debfe8deaa3";
+    sha256 = "7c4570548f6aa1d8efff5888bcfd4290ba8b4a6f5f17a44e8061eaa491eb171c";
   };
   kmod-vhost = {
     version = "6.18.44-r1";
     filename = "kmod-vhost-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-vhost-any" ];
-    sha256 = "c8926988fdd266c2654de32b47fe5f63681be014b42653e71633f5ea6fd1d1ba";
+    sha256 = "e57a76c67f444d23e845b1d19fba535d3ab781b4b1dfa198546a7d3f6e89f429";
   };
   kmod-vhost-net = {
     version = "6.18.44-r1";
@@ -6908,7 +6919,7 @@
       "kmod-vhost"
     ];
     provides = [ "kmod-vhost-net-any" ];
-    sha256 = "e7d1c0a79b3309aaaa04bb72bd785ce2694a8e75d985a9aac487a16172546ca3";
+    sha256 = "5b72cbbbc5686bde4f76d0990a3a74b3e19f0e4aebd3297fedcf6bb20fb7eb03";
   };
   kmod-video-async = {
     version = "6.18.44-r1";
@@ -6918,7 +6929,7 @@
       "kmod-video-core"
     ];
     provides = [ "kmod-video-async-any" ];
-    sha256 = "0d873b16b2c93f635ee1233534f158e5a6f16352088ccc88464a1974b6734f0c";
+    sha256 = "1a0406b0d04fe318ccd3d8d119ed6138bc1d6175091d997dbb3d7db091782bb7";
   };
   kmod-video-core = {
     version = "6.18.44-r1";
@@ -6929,7 +6940,7 @@
       "kmod-media-controller"
     ];
     provides = [ "kmod-video-core-any" ];
-    sha256 = "95dd06b2d5405beb4e4bec79b56bee2975c25aaef6ff97100e95936454662a78";
+    sha256 = "617a1e9c1f9d8dded6c91379647c4a82d6dc2718d4edc36f61b132b93b7e7896";
   };
   kmod-video-fwnode = {
     version = "6.18.44-r1";
@@ -6940,7 +6951,7 @@
       "kmod-video-core"
     ];
     provides = [ "kmod-video-fwnode-any" ];
-    sha256 = "b95ea354157686ec4784ac1b68f9c9cf527cbe17fffa58d5d22e3cde0820ac69";
+    sha256 = "1fb6b63fb86e7f5e75900d9eb47605a0392ce5c33c0399bc9e30e0228aec2767";
   };
   kmod-video-ov5640 = {
     version = "6.18.44-r1";
@@ -6952,7 +6963,7 @@
       "kmod-video-fwnode"
     ];
     provides = [ "kmod-video-ov5640-any" ];
-    sha256 = "57489cf8db869c6dc4df11ed5b73a56a844336dda310a36fdc18a50be14219b4";
+    sha256 = "6fe4f9936d4893aa677f5044627fc057937c31d89c289eeae0589de93b109144";
   };
   kmod-video-videobuf2 = {
     version = "6.18.44-r1";
@@ -6963,21 +6974,21 @@
       "kmod-video-core"
     ];
     provides = [ "kmod-video-videobuf2-any" ];
-    sha256 = "bcce60ae40c4ec6b85bb78886e4ed313ee6b88f4a9ec94edc7bc8a36cbdfaf57";
+    sha256 = "81e46bb2429a3a298e5f25946193649673c69bb92a94398f6d8d09704e95d9d8";
   };
   kmod-vrf = {
     version = "6.18.44-r1";
     filename = "kmod-vrf-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-vrf-any" ];
-    sha256 = "71e2e34df4d53a72d041d4fb7929988f0414deec0852095e42b48233b6f70415";
+    sha256 = "d7bf692dfd6a9217a7e248b9599e6075e2c940fe92b8ea3e9680ee97539060d8";
   };
   kmod-vsock = {
     version = "6.18.44-r1";
     filename = "kmod-vsock-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-vsock-any" ];
-    sha256 = "cf933e3c893946afbb58f67fd1fc9af5a1a389d3b7d8deaca71af456ac15f539";
+    sha256 = "aeb6498022907ceda16efdb715d321597324c2790b627733c53789a06b4e7820";
   };
   kmod-vxlan = {
     version = "6.18.44-r1";
@@ -6989,7 +7000,7 @@
       "kmod-udptunnel6"
     ];
     provides = [ "kmod-vxlan-any" ];
-    sha256 = "dc5b3085e3686efe58e6ef7f11a27de3e0fa937455bb753b1789edc4325e1a1c";
+    sha256 = "b070a3acf23728ab2586b6810d6d314459b4446bad7a07054800c7803dbedd65";
   };
   kmod-w1 = {
     version = "6.18.44-r1";
@@ -6999,7 +7010,7 @@
       "kmod-hwmon-core"
     ];
     provides = [ "kmod-w1-any" ];
-    sha256 = "e649a48b19a7d47a0584c022cfd1d51528ff9ace1f52ff40ea848f362a0d3963";
+    sha256 = "73d57351f2d32d61b859a2218e5779a682be80c2455a0b379ebd19ce33dcab33";
   };
   kmod-w1-master-ds2482 = {
     version = "6.18.44-r1";
@@ -7010,7 +7021,7 @@
       "kmod-w1"
     ];
     provides = [ "kmod-w1-master-ds2482-any" ];
-    sha256 = "e35b9c15feea9bf22694531d8fb737b82efe1f03dff982cd7f3e0727ce6df485";
+    sha256 = "5689a643fcec0e1814abb29320cdd74f9b251dba7763d501b2f5b2bce5b284b8";
   };
   kmod-w1-master-gpio = {
     version = "6.18.44-r1";
@@ -7020,7 +7031,7 @@
       "kmod-w1"
     ];
     provides = [ "kmod-w1-master-gpio-any" ];
-    sha256 = "60258b816e6bd0cf2341d55944cbb32136b863735ac36f99a575ad7af7b1a25a";
+    sha256 = "02520c8d4fc18d49cd703231482ef9774254f37f1ffa822f7b8c8e70715e98fc";
   };
   kmod-w1-slave-ds2413 = {
     version = "6.18.44-r1";
@@ -7030,7 +7041,7 @@
       "kmod-w1"
     ];
     provides = [ "kmod-w1-slave-ds2413-any" ];
-    sha256 = "049e9f71d614703a0b66fb90179497c3df008629d9df25660b63ed0bf402744d";
+    sha256 = "0618a13ebd8a465919d60f12be34c1ef59bd3be0bc9949a59216efc4a3efe51b";
   };
   kmod-w1-slave-ds2431 = {
     version = "6.18.44-r1";
@@ -7040,7 +7051,7 @@
       "kmod-w1"
     ];
     provides = [ "kmod-w1-slave-ds2431-any" ];
-    sha256 = "7906d2dec1aa1e7d38db7355080623a14178639982c159767c1618795f575168";
+    sha256 = "516b32acbf2e7d39a62ef5692553ddb68e6b4e6632b2f329de559bf2634608bf";
   };
   kmod-w1-slave-ds2433 = {
     version = "6.18.44-r1";
@@ -7050,7 +7061,7 @@
       "kmod-w1"
     ];
     provides = [ "kmod-w1-slave-ds2433-any" ];
-    sha256 = "fac13a5650fa128619e78e683c58e3c3765a505e9d743d6d307461a4c9f1eed5";
+    sha256 = "d550ba6f95f7e080154c62ca88048c8516639c213020cdcab77602956091c872";
   };
   kmod-w1-slave-ds2438 = {
     version = "6.18.44-r1";
@@ -7060,7 +7071,7 @@
       "kmod-w1"
     ];
     provides = [ "kmod-w1-slave-ds2438-any" ];
-    sha256 = "57b8a38f0b756528e3c04dab6e491d092e06eef9849fec8b138485b1ed20854e";
+    sha256 = "b6ced9ccffd4b944296986d05443a87f5b3b1aac35df0861e5dce5642c453a84";
   };
   kmod-w1-slave-smem = {
     version = "6.18.44-r1";
@@ -7070,7 +7081,7 @@
       "kmod-w1"
     ];
     provides = [ "kmod-w1-slave-smem-any" ];
-    sha256 = "53ff6a057a470228bd831d4fc044e954fd239adfd4931639b97f35ccb9f03a68";
+    sha256 = "c0e01e7a374cecea809cc6b9e9075a03ac2fa796af7868b5c5c5540b47b660b1";
   };
   kmod-w1-slave-therm = {
     version = "6.18.44-r1";
@@ -7080,7 +7091,7 @@
       "kmod-w1"
     ];
     provides = [ "kmod-w1-slave-therm-any" ];
-    sha256 = "6d44033bf7a3ceb6e4bcd0661c828fec00c3610c836a9c5816b38cbf1df708c7";
+    sha256 = "f70f6e21b00829fbe22265f4f24e870077fa6ef348b25591a8524d962550da9c";
   };
   kmod-wireguard = {
     version = "6.18.44-r1";
@@ -7093,7 +7104,7 @@
       "kmod-udptunnel6"
     ];
     provides = [ "kmod-wireguard-any" ];
-    sha256 = "479f1db7db554c703ccc7e0279120d7c3fdb5f2ec66c2d5354f200fd3eba67b6";
+    sha256 = "04b1de381413602cc4be8030aa995c1a59baeb60c5792e6b1a8143094f32b879";
   };
   kmod-wl12xx = {
     version = "6.18.44.6.18.39-r3";
@@ -7104,7 +7115,7 @@
       "wl12xx-firmware"
     ];
     provides = [ "kmod-wl12xx-any" ];
-    sha256 = "a85158db2b97cd824b176e3c5c90f2e101178c9d4396c95ea04f32f3bf80e749";
+    sha256 = "9d3a54cc0a9fcee22966bd40dcfaf0741f10ee03d72627fcbbce131006ab175c";
   };
   kmod-wl18xx = {
     version = "6.18.44.6.18.39-r3";
@@ -7115,7 +7126,7 @@
       "wl18xx-firmware"
     ];
     provides = [ "kmod-wl18xx-any" ];
-    sha256 = "028f44e2b67dbf9b45c43bd76de5384d1ee3ebe40f3e907dbd5dbb2f4cf64672";
+    sha256 = "93fd938480cc359b1556564382c691eac6585ac77c36fbf8794fbd6dbd091a6f";
   };
   kmod-wlcore = {
     version = "6.18.44.6.18.39-r3";
@@ -7126,14 +7137,14 @@
       "kmod-mmc"
     ];
     provides = [ "kmod-wlcore-any" ];
-    sha256 = "e88451cef020e90992489ba988b95247ad594922a0c179503508d0c8435710e5";
+    sha256 = "f3367e47fc67ed001ecd004323cda165d6fc25b07dedd2b32890cc4668aded07";
   };
   kmod-wwan = {
     version = "6.18.44-r1";
     filename = "kmod-wwan-6.18.44-r1.apk";
     depends = [ "kernel" ];
     provides = [ "kmod-wwan-any" ];
-    sha256 = "28a9bc12f15e6471a148151733df1f9260df732e9fb00a420751db06b644ddda";
+    sha256 = "4589706131256f70cb63297f5cc1648511db52e39627ab9b8a0bfedaf007247e";
   };
   kmod-xfrm-interface = {
     version = "6.18.44-r1";
@@ -7144,7 +7155,7 @@
       "kmod-ipsec6"
     ];
     provides = [ "kmod-xfrm-interface-any" ];
-    sha256 = "f4b2fd0cc038b112b4c401a37fac5dfe96cf0b56e04ea3aa2cb216ef129c8a90";
+    sha256 = "36048367aa56f215a0b3ab1359f8e4e916a11cecf0993797341a0f90e6900073";
   };
   kmod-zram = {
     version = "6.18.44-r1";
@@ -7154,6 +7165,6 @@
       "kmod-lib-lzo"
     ];
     provides = [ "kmod-zram-any" ];
-    sha256 = "758cb86098f8119b4c0f81d3931d22e1a1fa9cb0047f99ff4fd230ff4c74fcae";
+    sha256 = "d913c7677cfe3dd104408233cddda5dac208832c13ab3f007d322f83b00ee1e7";
   };
 }

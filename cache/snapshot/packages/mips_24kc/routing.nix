@@ -47,7 +47,7 @@
       "librt"
     ];
     provides = [ "cjdns-tests-any" ];
-    sha256 = "f8415dfaaa45f0e834d61e163483c3c16245ec72d361c5315642b5a0249702d0";
+    sha256 = "722c0cd022f6dc57e5ce3cd3faa2a0aa1c13a0c79512c71845d1c792c5442ab0";
   };
   luci-app-cjdns = {
     version = "1.3-r9";

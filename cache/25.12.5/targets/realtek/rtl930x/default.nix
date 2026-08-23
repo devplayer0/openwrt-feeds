@@ -99,7 +99,7 @@
     sourceInfo = {
       hash = "sha256-KTbnkG+cnDCg0N1g6n98cpVo2X1kAe5eYuFjftE4N5M=";
       name = "kmods-realtek_rtl930x-packages.adb";
-      url = "https://downloads.openwrt.org/releases/25.12.5/targets/realtek/rtl930x/kmods/6.12.94-1-958e53724f35ee7f1537611d1d00ee1b/packages.adb";
+      url = "file://${../../../indexes/kmods-realtek_rtl930x-packages.adb}";
     };
     packages =
       let
@@ -112,7 +112,7 @@
     sourceInfo = {
       hash = "sha256-mi+1fbQTSsCwjgotbj32EJnEfUkok/5/CWiOBHmM4FM=";
       name = "realtek_rtl930x-packages.adb";
-      url = "https://downloads.openwrt.org/releases/25.12.5/targets/realtek/rtl930x/packages/packages.adb";
+      url = "file://${../../../indexes/realtek_rtl930x-packages.adb}";
     };
     packages =
       let

@@ -265,8 +265,8 @@
     sha256 = "951ce6fb0c3f51480e481fefb73855daa98f65b2fe62fdfb11af6261456d9b49";
   };
   base-files = {
-    version = "1706~f1bf2d1839";
-    filename = "base-files-1706~f1bf2d1839.apk";
+    version = "1706~3d902d07a9";
+    filename = "base-files-1706~3d902d07a9.apk";
     depends = [
       "busybox"
       "fstools"
@@ -283,7 +283,7 @@
       "usign"
     ];
     provides = [ "base-files-any" ];
-    sha256 = "c6a399a4462b9cbc39331427706b46f68a550403416ef06e648d1b62d86aa865";
+    sha256 = "5387167190ab1de6ab1c1b19d2f77802c16ddf8821c86bc7eb93ab57c345b3c0";
   };
   block-mount = {
     version = "2026.07.25~2aa16407-r1";
@@ -695,11 +695,11 @@
     sha256 = "20434eec20fc5536ac3a3b7bd5ca50dc9a0d7e7463a24554d341ee6e7c070113";
   };
   kernel = {
-    version = "6.18.44~a6fabedc29ec12cf8587db5777892f2e-r1";
-    filename = "kernel-6.18.44~a6fabedc29ec12cf8587db5777892f2e-r1.apk";
+    version = "6.18.44~212c46a4916d07d3327429c92631ba1e-r1";
+    filename = "kernel-6.18.44~212c46a4916d07d3327429c92631ba1e-r1.apk";
     depends = [ "libc" ];
     provides = [ "kernel-any" ];
-    sha256 = "a71f63e5c8fc348034710d31e89392dddcb8c9a28c0ed8ebd78357be7a1bb656";
+    sha256 = "570f5fe91c0dc512e99b8db6ff62462f1a071041a34d4a33f44bc7c48f4cc028";
   };
   libatomic1 = {
     version = "14.4.0-r5";

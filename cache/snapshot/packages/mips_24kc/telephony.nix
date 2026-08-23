@@ -3775,6 +3775,1730 @@
     provides = [ "dahdi-tools-libtonezone-any" ];
     sha256 = "2576e88b850e1e69f60077303646d9d1c32d4ff37bb458608f9a414121700cbb";
   };
+  freeswitch = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-1.10.12-r3.apk";
+    depends = [
+      "libc"
+      "libcurl4"
+      "libedit"
+      "libopenssl3"
+      "libpcre2"
+      "libpthread"
+      "librt"
+      "libspandsp3-3"
+      "libspeex"
+      "libspeexdsp"
+      "libsqlite3-0"
+      "libstdcpp6"
+      "libuuid1"
+      "shadow-su"
+      "shadow-utils"
+      "sofia-sip0"
+      "zlib"
+    ];
+    provides = [ "freeswitch-any" ];
+    sha256 = "35af77daff5b4ca519b7c2208776ce9d8d3602498dea8241ef626445d746fa7a";
+  };
+  freeswitch-example-curl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-example-curl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-example-curl-any" ];
+    sha256 = "ad519fe1fbe595271257ae6f0feef3a4fb1f5b6e336f6ecb55feb5c9b9101428";
+  };
+  freeswitch-example-insideout = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-example-insideout-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-example-insideout-any" ];
+    sha256 = "8c350b74318eb043829e6a5c4b8bbbbbd6e724c20ea35f5142dc9cc760ede6eb";
+  };
+  freeswitch-example-minimal = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-example-minimal-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-example-minimal-any" ];
+    sha256 = "630dfcb85105d9cb9fbd433f46f2f0312646a768986d897d1bbc1f0b57bb40ce";
+  };
+  freeswitch-example-rayo = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-example-rayo-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-example-rayo-any" ];
+    sha256 = "5ff10bf8fb872f272f41a3f800f929edc009970618c52f05f0e0a00a185cab51";
+  };
+  freeswitch-example-sbc = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-example-sbc-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-example-sbc-any" ];
+    sha256 = "ef48e44e14d832d8aa495d328f7faf0c34d7fa6aeb4987b0586997f8d9553807";
+  };
+  freeswitch-example-softphone = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-example-softphone-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-example-softphone-any" ];
+    sha256 = "97ec80d378f01452d49201e770421752ab2087e727fa3173f64880146d7b8d83";
+  };
+  freeswitch-example-testing = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-example-testing-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-example-testing-any" ];
+    sha256 = "cedad79a8c18fdf6ed49fcdf167b33381341e385ca219464b74a0934bb78f3b7";
+  };
+  freeswitch-example-vanilla = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-example-vanilla-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-example-vanilla-any" ];
+    sha256 = "a25df4cf33b9b9c8e758f454e5f22d719a52ea215679cd5b32221498a5f476e3";
+  };
+  freeswitch-lang-de = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-lang-de-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-lang-de-any" ];
+    sha256 = "4314c7cec82903e52aa3d493efd5f8aa82071bf49af3285c863d8e29dd4122dd";
+  };
+  freeswitch-lang-en = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-lang-en-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-lang-en-any" ];
+    sha256 = "049acc7e3cd6adc7b1d171b74cbd2c79b32d4871eb1ca9c4835b6e88ea738f48";
+  };
+  freeswitch-lang-es = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-lang-es-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-lang-es-any" ];
+    sha256 = "8b197e399b8e915c16b370d06f82a4235f0770df30f74f091fe7568fbf6419eb";
+  };
+  freeswitch-lang-fr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-lang-fr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-lang-fr-any" ];
+    sha256 = "611ab584357c53b517760cd731e039e2ca114fef69fc69061c0cdb45eb794156";
+  };
+  freeswitch-lang-he = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-lang-he-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-lang-he-any" ];
+    sha256 = "cefb7d904091f387d54ea136fa417dd8695c8c73524c8b31a98a19e78de1f6a2";
+  };
+  freeswitch-lang-pt = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-lang-pt-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-lang-pt-any" ];
+    sha256 = "4552b3262616eac9e6e39d9d0e396c0495ee5b7a2daea88f3945a3794ccbf056";
+  };
+  freeswitch-lang-ru = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-lang-ru-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-lang-ru-any" ];
+    sha256 = "bd43e7bf8f9eeb22d77898b37e84a538e80a7ca8a684370af6e7c953f70a0277";
+  };
+  freeswitch-lang-sv = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-lang-sv-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-lang-sv-any" ];
+    sha256 = "53a7ae96d07e9fa297dc66b4acf935ecfec8c7222347703b43a9981583464292";
+  };
+  freeswitch-misc-fonts = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-misc-fonts-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-misc-fonts-any" ];
+    sha256 = "436f5d0085eadbdb3d2c0e088216d418c34785417ef82922d3e1dcce6ae4038d";
+  };
+  freeswitch-misc-grammar = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-misc-grammar-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-misc-grammar-any" ];
+    sha256 = "0a9eb776fae735c0fc22169c29eae12eca37eb4fd1a7a9d50cfc2531531ce7e7";
+  };
+  freeswitch-misc-images = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-misc-images-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-misc-images-any" ];
+    sha256 = "1cb6d80d19b564f206093ebdb7cb8cae9a9c10936f0f1194980acd2b91e4d728";
+  };
+  freeswitch-misc-perl-esl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-misc-perl-esl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "perlbase-autoloader"
+      "perlbase-data"
+      "perlbase-dynaloader"
+    ];
+    provides = [ "freeswitch-misc-perl-esl-any" ];
+    sha256 = "449226c81338cad80478f7e9b715068c87bbff1204c3ac90c6e537fab140e52c";
+  };
+  freeswitch-misc-python3-esl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-misc-python3-esl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "python3-light"
+    ];
+    provides = [ "freeswitch-misc-python3-esl-any" ];
+    sha256 = "a51ef29e050ad35acabb8948fed6c75781eddc6c38eb97fb27105ea5ebf13b6d";
+  };
+  freeswitch-misc-timezones = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-misc-timezones-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-misc-timezones-any" ];
+    sha256 = "ce137711571b5ab9ef712d11bc6c4f404658f1e7fe1c8940f5dc087c44f45d8f";
+  };
+  freeswitch-mod-abstraction = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-abstraction-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-abstraction-any" ];
+    sha256 = "7875dd045fa50e4d117ff86ed9e464e28ddedcfb439a5e3f2ad54ee4e6cfa561";
+  };
+  freeswitch-mod-alsa = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-alsa-1.10.12-r3.apk";
+    depends = [
+      "alsa-lib"
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-alsa-any" ];
+    sha256 = "93026f2141c0baf7ea7c0e408c44d626ace91426d9e984764c8cb3ef940e280d";
+  };
+  freeswitch-mod-amr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-amr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-amr-any" ];
+    sha256 = "505e84a9d375dbecb6c731464e457cca81059f10cd077cd8bbda5ff7b9042121";
+  };
+  freeswitch-mod-amrwb = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-amrwb-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-amrwb-any" ];
+    sha256 = "7594c070b82f31b210340e9b85717191f4db0c133b9413fb86ae90a48ca46917";
+  };
+  freeswitch-mod-avmd = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-avmd-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-avmd-any" ];
+    sha256 = "0031f7cbd8bd9f957645342cec6d171c8553aa6141392c91cb873b5fe77ced31";
+  };
+  freeswitch-mod-b64 = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-b64-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-b64-any" ];
+    sha256 = "9c3ff1d840497ead557c19ec94b49f7bb6880399ebc64c1d6b57d7d5c0e7914f";
+  };
+  freeswitch-mod-basic = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-basic-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-basic-any" ];
+    sha256 = "45c8049e5d60330a8fcf1ef03c80d331996a9cfad52a69ae0f0d08e9bba88cba";
+  };
+  freeswitch-mod-bcg729 = {
+    version = "2017.06.29~686eb06d-r1";
+    filename = "freeswitch-mod-bcg729-2017.06.29~686eb06d-r1.apk";
+    depends = [
+      "bcg729"
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-bcg729-any" ];
+    sha256 = "92bc7cc9509b9c6c05d5c0fdc3f1f9a776276dd771468a752942bd518d849510";
+  };
+  freeswitch-mod-bert = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-bert-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-bert-any" ];
+    sha256 = "c4676701b50b4073293ce59efeb1327333f37556932ffef1ed1a67b87b20f4b4";
+  };
+  freeswitch-mod-blacklist = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-blacklist-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-blacklist-any" ];
+    sha256 = "09dcb6f5359181e77abe5c366b7c90944d05bd1b8a38bb3a78c07ae404040e31";
+  };
+  freeswitch-mod-callcenter = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-callcenter-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-callcenter-any" ];
+    sha256 = "f690ffd932914b22b89e45da6c27f0f28178d572daa616d3f45572a7677d0b1b";
+  };
+  freeswitch-mod-cdr-csv = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-cdr-csv-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-cdr-csv-any" ];
+    sha256 = "49762d93c1b3c94313dc821e410ee5bb39e268cf33c6331d7adc3df458616fca";
+  };
+  freeswitch-mod-cdr-mongodb = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-cdr-mongodb-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-cdr-mongodb-any" ];
+    sha256 = "13e09da37aa861c9a07bd760a2a3008fbb1f45d8e28d9356ddda69bdc18a28a0";
+  };
+  freeswitch-mod-cdr-pg-csv = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-cdr-pg-csv-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libpq"
+    ];
+    provides = [ "freeswitch-mod-cdr-pg-csv-any" ];
+    sha256 = "4b09e9b65c65247db749e48a576ba3de7c2b2f96a1dd89b417c5393d064c330b";
+  };
+  freeswitch-mod-cdr-sqlite = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-cdr-sqlite-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-cdr-sqlite-any" ];
+    sha256 = "0bb95a34b32a6230fa0ad958f66b333e0302b91d7395d874679e2f77e57e3de2";
+  };
+  freeswitch-mod-cidlookup = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-cidlookup-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-cidlookup-any" ];
+    sha256 = "733cac1fa7507feca10beb940ced2668051cfe34668435c2c18d7e73f6e70843";
+  };
+  freeswitch-mod-clearmode = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-clearmode-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-clearmode-any" ];
+    sha256 = "b745f2ef1c55030d0e2d4fa1767300ceb875728cb64addc878ec0d8f0c8bbb38";
+  };
+  freeswitch-mod-cluechoo = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-cluechoo-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libncurses6"
+    ];
+    provides = [ "freeswitch-mod-cluechoo-any" ];
+    sha256 = "6bb55e89abe03cd400c35a7c654d8a829de4b9c01ecf4500713dd834e03cdede";
+  };
+  freeswitch-mod-commands = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-commands-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-commands-any" ];
+    sha256 = "8fb3a6194234a48b1245b0e3f95902336cdc4c3a3f0204cdf00fbe762b0b6732";
+  };
+  freeswitch-mod-conference = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-conference-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "openal-soft"
+    ];
+    provides = [ "freeswitch-mod-conference-any" ];
+    sha256 = "aa6503e7d477ba219d1139f2253d076e5ff27d8f26f108d18b135b349e54dab6";
+  };
+  freeswitch-mod-console = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-console-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-console-any" ];
+    sha256 = "5b38ed21ff722fa70f80d6d994ccf9bbee935096dddf2db0ef0a4fc58d76fdb3";
+  };
+  freeswitch-mod-curl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-curl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-curl-any" ];
+    sha256 = "e9656a7d13444fc2f6c38c6e7e1c9e242c43b01931b41e49516c55cb9c0c1712";
+  };
+  freeswitch-mod-dahdi-codec = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-dahdi-codec-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-dahdi-codec-any" ];
+    sha256 = "83032214ed957700fa41b29a2fe0ede1ca2103f09dc8633e4a2f426b84937630";
+  };
+  freeswitch-mod-db = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-db-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-db-any" ];
+    sha256 = "8a840b464f1417cd1626b71efcc362bbac5541b5e2b530d6ad1080cd15c4d6cd";
+  };
+  freeswitch-mod-dialplan-asterisk = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-dialplan-asterisk-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-dialplan-asterisk-any" ];
+    sha256 = "37672602b7387b5d41a450953953861dfce7d4c7957714b06676ee3dbd609d10";
+  };
+  freeswitch-mod-dialplan-directory = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-dialplan-directory-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-dialplan-directory-any" ];
+    sha256 = "c82481a5ebf34dc0a88ba6867de5322f322dcdbb6ce55eb82f40b0be13251b43";
+  };
+  freeswitch-mod-dialplan-xml = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-dialplan-xml-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-dialplan-xml-any" ];
+    sha256 = "146f5b7a3505c5f67c23400912fd870b534c06931b2593e3703cb84dcba9ec8d";
+  };
+  freeswitch-mod-directory = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-directory-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-directory-any" ];
+    sha256 = "24d3edea417fd9ad1557f222bc6135b55d9444b3d10bd1a3be931c993aaca517";
+  };
+  freeswitch-mod-distributor = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-distributor-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-distributor-any" ];
+    sha256 = "9b067a75454d8402a278a7bb286bdf49fa1e137eaf5dd6f1d0e763a25c325cb6";
+  };
+  freeswitch-mod-dptools = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-dptools-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-dptools-any" ];
+    sha256 = "8d7c23e74bf4deb4d0f8b5c1ee674f4e9de3d669737dbb0b2ead8f0d0a6031d0";
+  };
+  freeswitch-mod-easyroute = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-easyroute-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-easyroute-any" ];
+    sha256 = "2e5957eef27ee32e4948d2fb960528db15166d150dacd95985393a970b031b4c";
+  };
+  freeswitch-mod-enum = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-enum-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libldns"
+    ];
+    provides = [ "freeswitch-mod-enum-any" ];
+    sha256 = "8074c190b56b4bbb3a2aa753a2e86bdedf33bd409a6f1630f550b31e4a5ac241";
+  };
+  freeswitch-mod-erlang-event = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-erlang-event-1.10.12-r3.apk";
+    depends = [
+      "erlang"
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-erlang-event-any" ];
+    sha256 = "6542cf7f9e49a576fde4796b88784ea88bb7fcfbc86ed165eafb96b06568bbfd";
+  };
+  freeswitch-mod-esf = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-esf-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-esf-any" ];
+    sha256 = "b5f3b64fb3a41ed5ea59356002947adea0580f4ab516fc6950f0da3078355390";
+  };
+  freeswitch-mod-esl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-esl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-esl-any" ];
+    sha256 = "47f32de3466a47df13f1ea9ee9d2ddab2452a3056ee909eee6518ed931aa4066";
+  };
+  freeswitch-mod-event-multicast = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-event-multicast-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-event-multicast-any" ];
+    sha256 = "360f9c8a49e1b8ef5f993152cc7a5223a5ed208b8a0479dc25d88cba2a25aba2";
+  };
+  freeswitch-mod-event-socket = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-event-socket-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-event-socket-any" ];
+    sha256 = "9d2c834d50877f537581bd431b61b1720fb086d29928a6104d9fd1a1ccc9eeb6";
+  };
+  freeswitch-mod-event-test = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-event-test-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-event-test-any" ];
+    sha256 = "2be015edda65f187f0ed624a5ff853347342bee6a87946538a7d30828b015960";
+  };
+  freeswitch-mod-event-zmq = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-event-zmq-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-event-zmq-any" ];
+    sha256 = "9fbb1f1f96b8728aa75bd97a5a5040246ae3aeaa3da778f1ed4ab5f457979fc4";
+  };
+  freeswitch-mod-expr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-expr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-expr-any" ];
+    sha256 = "a5cfb8e9fbbe66e761eb364bd57199596107ae6a14f40d0ea794dcd1d3446cec";
+  };
+  freeswitch-mod-fail2ban = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-fail2ban-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-fail2ban-any" ];
+    sha256 = "dd0079ecdde961c8256fa652350e4b8f0452eb7d60fa22d6eb9cf861a73b9338";
+  };
+  freeswitch-mod-fifo = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-fifo-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-fifo-any" ];
+    sha256 = "2e3fbd096ecc123057ed1af9e9dfe37e8684202e13a5fd89005a888511911cfc";
+  };
+  freeswitch-mod-format-cdr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-format-cdr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-format-cdr-any" ];
+    sha256 = "fa19a6a28eb62ba05f0cc766f52a15efa8cdd5a5b90393545125294a71202013";
+  };
+  freeswitch-mod-freetdm = {
+    version = "2021.08.30~8918ee1c-r3";
+    filename = "freeswitch-mod-freetdm-2021.08.30~8918ee1c-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libfreetdm"
+    ];
+    provides = [ "freeswitch-mod-freetdm-any" ];
+    sha256 = "5e9990b126b489aabc3713e6573266aba9e7b4c0ca7184b0f0437f399232d200";
+  };
+  freeswitch-mod-fsk = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-fsk-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-fsk-any" ];
+    sha256 = "cdcde8d7a4749ddace80e6f31cab45a18f8557ee7cf36509acd76c81a0b52c32";
+  };
+  freeswitch-mod-fsv = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-fsv-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-fsv-any" ];
+    sha256 = "2d84fdffbdec102f1c0ed934ac32eeff9e34aac9e0ed0b91e77b8e5951687316";
+  };
+  freeswitch-mod-g723-1 = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-g723-1-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-g723-1-any" ];
+    sha256 = "e8f2ceb2cfe790eb7354f251ae3f1a059048e644ce293f145672c32a5df872fb";
+  };
+  freeswitch-mod-g729 = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-g729-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-g729-any" ];
+    sha256 = "dda3b97130275550e56e089b12daf3c42307056edbf01eaa33e48ef76a3aec2a";
+  };
+  freeswitch-mod-graylog2 = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-graylog2-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-graylog2-any" ];
+    sha256 = "a87ae809c40f331b33c7bf4107d92dabc736dec00a37c46a86fd0156c8c74a0c";
+  };
+  freeswitch-mod-gsmopen = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-gsmopen-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "gsmlib"
+      "libc"
+      "libctb"
+      "libjpeg-turbo"
+      "libtiff6"
+    ];
+    provides = [ "freeswitch-mod-gsmopen-any" ];
+    sha256 = "ba2a604998b6ea1f4e92ad49683a31276ac6afe77b73131128057a71fbf863ab";
+  };
+  freeswitch-mod-h26x = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-h26x-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-h26x-any" ];
+    sha256 = "26b1a712744f72f2b3567faffc4bd6ff31020033d8ae71d561a5cade38858e42";
+  };
+  freeswitch-mod-hash = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-hash-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-hash-any" ];
+    sha256 = "ba26b86e908e84d8a637b6daa2c712bbaeceee63207ee00298156b26c3681767";
+  };
+  freeswitch-mod-hiredis = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-hiredis-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libhiredis"
+    ];
+    provides = [ "freeswitch-mod-hiredis-any" ];
+    sha256 = "fcccd839d99bda258ae63df2f7a852d7b0570663ab3c38d44b7ac5447c76d2fa";
+  };
+  freeswitch-mod-httapi = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-httapi-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-httapi-any" ];
+    sha256 = "225a483326b5cd181822ab70867050166857f88526c2960a8ab70b315e7705b7";
+  };
+  freeswitch-mod-http-cache = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-http-cache-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-http-cache-any" ];
+    sha256 = "7a9f0e9e1d2c8e716ca5c4f708e655da58e6f2cddc7fb958fd43c3d3a1cc7864";
+  };
+  freeswitch-mod-isac = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-isac-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-isac-any" ];
+    sha256 = "0a15532879bc42bd14a87733dbf824f4a1c32eb6cdcf2052752b0ba667fa4add";
+  };
+  freeswitch-mod-json-cdr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-json-cdr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-json-cdr-any" ];
+    sha256 = "94d91e410f4a1fe0e5cba58567031a14203bbad4768b03017ee4c685067b6cdd";
+  };
+  freeswitch-mod-lcr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-lcr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-lcr-any" ];
+    sha256 = "993651d3a16abfee617f6df07b34bb3ca0193c118ac98df6da3c73e320f896f1";
+  };
+  freeswitch-mod-ldap = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-ldap-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libopenldap"
+    ];
+    provides = [ "freeswitch-mod-ldap-any" ];
+    sha256 = "d3ae3a8bcd22a864a587cf32f8a63f5cef5feeef661b142f883f8f85065cb77e";
+  };
+  freeswitch-mod-local-stream = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-local-stream-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-local-stream-any" ];
+    sha256 = "2efa73b50142fb4f754c96723ba2ced2306422c88addc4cc8a5e57118659d3b4";
+  };
+  freeswitch-mod-logfile = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-logfile-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-logfile-any" ];
+    sha256 = "239692b3965aa999994be940a23a22cdc1c2f49cfd7c82f9b7477be2dfad0a19";
+  };
+  freeswitch-mod-loopback = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-loopback-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-loopback-any" ];
+    sha256 = "5a68df72cf0d9581957b8df7ba450d3b7507761d8424e65a55c2cc48f963c716";
+  };
+  freeswitch-mod-lua = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-lua-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "liblua5.1.5"
+    ];
+    provides = [ "freeswitch-mod-lua-any" ];
+    sha256 = "d9dbae73c753d7da9793e9eba26dee7aa1aff30a0de9cbf2ae91e9b36e0f918a";
+  };
+  freeswitch-mod-mariadb = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-mariadb-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libmariadb3"
+    ];
+    provides = [ "freeswitch-mod-mariadb-any" ];
+    sha256 = "961a96f0ac694318371c7b7b6b35d323cb63e82d716b145ad880b879db3b71e5";
+  };
+  freeswitch-mod-mp4v = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-mp4v-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-mp4v-any" ];
+    sha256 = "538cbb5c8e8edfee53f395ddf3d8dc46166b5ef9f77a9bf584aef6343bec3639";
+  };
+  freeswitch-mod-native-file = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-native-file-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-native-file-any" ];
+    sha256 = "94a90c113e45cf4b75d9f90d7a476e1a59c9d4d6840f032a2a7faa0f07f90980";
+  };
+  freeswitch-mod-nibblebill = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-nibblebill-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-nibblebill-any" ];
+    sha256 = "23d53995627c3fc2ba58571d5ac58a5f8063b2d63bd0e337d11ae777526d47b3";
+  };
+  freeswitch-mod-odbc-cdr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-odbc-cdr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-odbc-cdr-any" ];
+    sha256 = "b60c5fd6e422ceaebf07d4bb3197247bfe7b24551ce281ff8fe2b20d3b69cbc5";
+  };
+  freeswitch-mod-opus = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-opus-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libopus"
+    ];
+    provides = [ "freeswitch-mod-opus-any" ];
+    sha256 = "a82b45f7152427742d8bb6d00ae7c8fed5b44ca647445921d273b36ecc1b6163";
+  };
+  freeswitch-mod-opusfile = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-opusfile-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libopusenc"
+      "libopusfile"
+    ];
+    provides = [ "freeswitch-mod-opusfile-any" ];
+    sha256 = "bc3d6d1a194725e7822f8308f132e260aad6c729c6376c56088917a3c28b5fd7";
+  };
+  freeswitch-mod-oreka = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-oreka-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-oreka-any" ];
+    sha256 = "717bc097d6071780b7d30d3cb57915140ef0345ed5ad1680f13c473ac1cc2b05";
+  };
+  freeswitch-mod-perl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-perl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libdb47-5"
+      "libgdbm"
+      "perlbase-essential"
+    ];
+    provides = [ "freeswitch-mod-perl-any" ];
+    sha256 = "a076d75d6d4483d2b88f48b5846ec780f91cd324127f7ebd78d7397a3e22eff7";
+  };
+  freeswitch-mod-pgsql = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-pgsql-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libpq"
+    ];
+    provides = [ "freeswitch-mod-pgsql-any" ];
+    sha256 = "8655a754482df1653cadf58fc4eb836fe9ddd51e48cbfb21c0b5cc97876d02bb";
+  };
+  freeswitch-mod-pocketsphinx = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-pocketsphinx-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libsamplerate"
+    ];
+    provides = [ "freeswitch-mod-pocketsphinx-any" ];
+    sha256 = "2e57cf110a7283743b9cfdc3e61bf3aa1c837ea8209ee20d09b00e192f60c7fc";
+  };
+  freeswitch-mod-portaudio = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-portaudio-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "portaudio"
+    ];
+    provides = [ "freeswitch-mod-portaudio-any" ];
+    sha256 = "7163dca7357797a98c6de30ac5b4d55e0e22142c153cc298660bc352de357d0a";
+  };
+  freeswitch-mod-portaudio-stream = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-portaudio-stream-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "portaudio"
+    ];
+    provides = [ "freeswitch-mod-portaudio-stream-any" ];
+    sha256 = "0c2553b83758a0f8a15c03251aa38a0bfc1fe03669674c9a324017eacdc43758";
+  };
+  freeswitch-mod-posix-timer = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-posix-timer-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-posix-timer-any" ];
+    sha256 = "97467758f85cbf497a299bc9edc93d705df88e49143d2ae805bb900ce6575bef";
+  };
+  freeswitch-mod-prefix = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-prefix-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-prefix-any" ];
+    sha256 = "b2f5468849e5d5004e3d721e5ad1c21dd523eb626bdf7592aefe46a8fc6a1a45";
+  };
+  freeswitch-mod-python3 = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-python3-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "python3-light"
+    ];
+    provides = [ "freeswitch-mod-python3-any" ];
+    sha256 = "60fc892e05e41b2dc74c3f2053f26348b322414d357619c821d9e585d7878963";
+  };
+  freeswitch-mod-radius-cdr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-radius-cdr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-radius-cdr-any" ];
+    sha256 = "1f0680279294f9115d72f4ce86392808193a53a1a09ad4475455c820e1746ba8";
+  };
+  freeswitch-mod-random = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-random-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-random-any" ];
+    sha256 = "ab0da520dc0685b54c7560e510fa3ef1ba2e35f782984ddd70dba3a02987502d";
+  };
+  freeswitch-mod-raven = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-raven-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-raven-any" ];
+    sha256 = "bde6315ee189aa8b7da7364d6d47c3554a8bb377d88d934a78a6bcc3ee11d13b";
+  };
+  freeswitch-mod-rayo = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-rayo-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "freeswitch-mod-ssml"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-rayo-any" ];
+    sha256 = "fc83560789ddaff926d71ceb94d8debee65ee80fb89127a556ba21df660b6731";
+  };
+  freeswitch-mod-redis = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-redis-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-redis-any" ];
+    sha256 = "3a38d27df126417707b4cc7137dd6d4c6001971820d59b3b5319a8e03a24ae5c";
+  };
+  freeswitch-mod-rss = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-rss-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-rss-any" ];
+    sha256 = "352d1e34541a5f406657cd4a80e4ffbdc436c22ae941662929a2015e0d5a744b";
+  };
+  freeswitch-mod-rtc = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-rtc-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-rtc-any" ];
+    sha256 = "2572e0bb022cc1754f41e1736eee52fc4980af8df85b8ffcb290c62ba6afbd20";
+  };
+  freeswitch-mod-rtmp = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-rtmp-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-rtmp-any" ];
+    sha256 = "b6a86a07210216538a0f47134351c6374c86b68885cbfeda16b74e1bc1313058";
+  };
+  freeswitch-mod-say-de = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-de-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-de-any" ];
+    sha256 = "418fbbdc55a6e5f255d25e8b2baddb4e45634f6cc8036f293cbad792e7a12573";
+  };
+  freeswitch-mod-say-en = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-en-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-en-any" ];
+    sha256 = "ae21355f7ed8ce25c37189eb38bf79d95b3a1a1f178f185d31d29488ffda14b7";
+  };
+  freeswitch-mod-say-es = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-es-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-es-any" ];
+    sha256 = "160c97d2676c14045f01723d3609d0da5d1737bbf2dcc3190d306733ce4e24c2";
+  };
+  freeswitch-mod-say-es-ar = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-es-ar-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-es-ar-any" ];
+    sha256 = "49d2110a9c3ade1cf64c8fd34d391f70a74f3e8e57cb1b00dd68cdc1a55a120e";
+  };
+  freeswitch-mod-say-fa = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-fa-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-fa-any" ];
+    sha256 = "23c9a3d427f986f1fd29bdc4425cd07f88fce400d5f3699d38f1e8fbc6da7a57";
+  };
+  freeswitch-mod-say-fr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-fr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-fr-any" ];
+    sha256 = "3fb006be366f3d022be9c9904873a93f3ab6ef49a25f00b763f29f7a24b93574";
+  };
+  freeswitch-mod-say-he = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-he-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-he-any" ];
+    sha256 = "f19d80b1de1fcaf3233651eda75b59f131c79c457269e320069accf630cf5f0d";
+  };
+  freeswitch-mod-say-hr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-hr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-hr-any" ];
+    sha256 = "6758edd2aad17b5d9cc371134d8ae2be165e1e84c77d60faf33dade39ade9a18";
+  };
+  freeswitch-mod-say-hu = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-hu-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-hu-any" ];
+    sha256 = "df695818cacb43c74af2196a959758ba6eee29049ef4381367d2c316d0f53875";
+  };
+  freeswitch-mod-say-it = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-it-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-it-any" ];
+    sha256 = "205c1812c7738bfdc4b68d7e5f62d80c591dd1388b84a20608a96978aa5d5308";
+  };
+  freeswitch-mod-say-ja = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-ja-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-ja-any" ];
+    sha256 = "a0ca4f73defbe87419ed007ab6d6bb9fb90d9b2c36e28a79e949b2ab6609cf76";
+  };
+  freeswitch-mod-say-nl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-nl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-nl-any" ];
+    sha256 = "65827ac3abf34412d1ba1560eb000672a6b07417255d3c1f2f4fb6f8d5da5b69";
+  };
+  freeswitch-mod-say-pl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-pl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-pl-any" ];
+    sha256 = "2fc6f8dd55b26f8a00d428c2605ec73f09c10d56ca150596c1fa0b17848a2b08";
+  };
+  freeswitch-mod-say-pt = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-pt-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-pt-any" ];
+    sha256 = "9b44e71e4f6ba52eb8ee6abf3b96d2391b80476d65126d2e695926f4d7f7bb65";
+  };
+  freeswitch-mod-say-ru = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-ru-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-ru-any" ];
+    sha256 = "ab8ae00d843045e44a1fa25664c991f4ebfaece6b2879f0f4120aa44a6198691";
+  };
+  freeswitch-mod-say-sv = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-sv-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-sv-any" ];
+    sha256 = "698110ba7fc587d45f2f40f9e47e210962ffa3346be29c8ba3cfb66d7b2ed4b4";
+  };
+  freeswitch-mod-say-th = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-th-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-th-any" ];
+    sha256 = "bf0894a329fb90088375743345b1ec6b93e62196e57c510d7a95f7bddb90e36f";
+  };
+  freeswitch-mod-say-zh = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-say-zh-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-say-zh-any" ];
+    sha256 = "e44985425f3db4e09805c256bd6ed97d93879cc007e276f0891df4cf14d24c5a";
+  };
+  freeswitch-mod-shell-stream = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-shell-stream-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-shell-stream-any" ];
+    sha256 = "81afcf06afcffdf2fe254420626fcc53fdc583cba95b56732154bd8a5ffd0119";
+  };
+  freeswitch-mod-shout = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-shout-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "lame-lib"
+      "libc"
+      "libmpg123"
+      "libshout"
+    ];
+    provides = [ "freeswitch-mod-shout-any" ];
+    sha256 = "d3dd8ac8b6c4f5421ff0cc86f76f9289231dfd16c37a255cd462256fafcb85cd";
+  };
+  freeswitch-mod-signalwire = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-signalwire-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "signalwire-client-c2"
+    ];
+    provides = [ "freeswitch-mod-signalwire-any" ];
+    sha256 = "b58a27b9cc463c2bc4599cf111cdb5ed1c448980660093323c0af03c6eee5d28";
+  };
+  freeswitch-mod-skinny = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-skinny-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-skinny-any" ];
+    sha256 = "6fc159e9f18dc9a4cbc20c6d5647924a310b2b7b64a9961a996ebf6c064e0714";
+  };
+  freeswitch-mod-sms = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-sms-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-sms-any" ];
+    sha256 = "85d84a2a28b6e8f7b52ba3359ae446a2363000e2acdf2ddf6dd616c6d3f89f1d";
+  };
+  freeswitch-mod-snapshot = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-snapshot-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-snapshot-any" ];
+    sha256 = "6502dce3a1a5d3b72f65905f02bf383bfa8d80a420f7a0c2de7920133a539056";
+  };
+  freeswitch-mod-sndfile = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-sndfile-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libsndfile"
+    ];
+    provides = [ "freeswitch-mod-sndfile-any" ];
+    sha256 = "32c1a87b2d6af75984ce26b5cf17b6a61a750e82204ebcf851f8222468969571";
+  };
+  freeswitch-mod-snmp = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-snmp-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libnetsnmp"
+    ];
+    provides = [ "freeswitch-mod-snmp-any" ];
+    sha256 = "5404f1ee70677b6353e99a090acacd830f4678143462870aae92c16a0633e12b";
+  };
+  freeswitch-mod-snom = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-snom-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-snom-any" ];
+    sha256 = "7c72b7215df18fe175968501dcbcc81790a51c4b643f028acaf07c3da5c11c93";
+  };
+  freeswitch-mod-sofia = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-sofia-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-sofia-any" ];
+    sha256 = "09e682047360260d46713f245131e37db733a0745bee92309971d183ae2e5cc0";
+  };
+  freeswitch-mod-sonar = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-sonar-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-sonar-any" ];
+    sha256 = "ccb057a6e16e56ed562a3547bcf9244b183e4b8cf70c45f2dc7b4ce7ddcfb665";
+  };
+  freeswitch-mod-spandsp = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-spandsp-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libjpeg-turbo"
+      "liblzma"
+      "libtiff6"
+    ];
+    provides = [ "freeswitch-mod-spandsp-any" ];
+    sha256 = "f0cb9c63b95db188f58ba07a97ac06e74e3e3a22469f3c9b9f347bd20ce76043";
+  };
+  freeswitch-mod-spy = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-spy-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-spy-any" ];
+    sha256 = "5555c026cfbb6eedf4e8b9dc9bbc9445f8226a3aaf09496339e48279ec4a216e";
+  };
+  freeswitch-mod-ssml = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-ssml-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-ssml-any" ];
+    sha256 = "0d856e581ca1421c7a4b86fddb54f868422840ad8e4dad382b07bb73c82c46bf";
+  };
+  freeswitch-mod-stress = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-stress-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-stress-any" ];
+    sha256 = "87d932cd794028a3a170f2756467648607fc6318aafc05d47512a73d1b224031";
+  };
+  freeswitch-mod-syslog = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-syslog-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-syslog-any" ];
+    sha256 = "06c16b5ad075d1f5bd6e1e8aed7f7b53c06b68ec7f2f1e85ae0c82510da2fa6a";
+  };
+  freeswitch-mod-theora = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-theora-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-theora-any" ];
+    sha256 = "7b67310d80ef7be2d056284617275d76a28ebfe3c057a080539dea062e6b9d66";
+  };
+  freeswitch-mod-tone-stream = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-tone-stream-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-tone-stream-any" ];
+    sha256 = "d64dbe1ac74ed5ca020a6e1f60142f982603b2df1a912b58254ee8485c2ae645";
+  };
+  freeswitch-mod-translate = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-translate-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-translate-any" ];
+    sha256 = "7c5146b333dd8e7d07ff95f9be82167a2c02df17d8561a81fe5d2220837f20b7";
+  };
+  freeswitch-mod-tts-commandline = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-tts-commandline-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-tts-commandline-any" ];
+    sha256 = "0ddcafe95c36fb71e32efbfd0168b38fcb42c030271cafffa426c70fbddbe197";
+  };
+  freeswitch-mod-valet-parking = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-valet-parking-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-valet-parking-any" ];
+    sha256 = "5ef2229f9dc3d36e6983521ddcaa6e0e14c810ec1b3153a051ea8eaea9a64147";
+  };
+  freeswitch-mod-verto = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-verto-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libks2"
+    ];
+    provides = [ "freeswitch-mod-verto-any" ];
+    sha256 = "f9c8177f5054ea4e60d2d01d6d9cf759ec81c4f5caa9af1d16407c73c37d07fa";
+  };
+  freeswitch-mod-video-filter = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-video-filter-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-video-filter-any" ];
+    sha256 = "6acb4c9b86c0333fa3ceacf911419a3d374f3d1bf4ba2e902b31ae3903c759a5";
+  };
+  freeswitch-mod-vmd = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-vmd-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-vmd-any" ];
+    sha256 = "bdefeff12d2cdd1285450624f44f2f892fb154c7a531d126b509b33775753cb6";
+  };
+  freeswitch-mod-voicemail = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-voicemail-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-voicemail-any" ];
+    sha256 = "0d24eb58fec4407200bc0e8889e740e15d86314db8daa6207eb007f779d88747";
+  };
+  freeswitch-mod-voicemail-ivr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-voicemail-ivr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-voicemail-ivr-any" ];
+    sha256 = "5ad47fe5212019e36d0167985e4c42d2b697c622a48d98257b8aa464fb2af9e0";
+  };
+  freeswitch-mod-xml-cdr = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-xml-cdr-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-xml-cdr-any" ];
+    sha256 = "650afbeb4f3b3822922e48b2d8babc744a1ed0f0e3b5af77f02c15a99ca4771c";
+  };
+  freeswitch-mod-xml-curl = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-xml-curl-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-xml-curl-any" ];
+    sha256 = "939f17a39b8b88cfb09cd90594cfdaf6e3e2ab282516ac5b9b5347e27407dd19";
+  };
+  freeswitch-mod-xml-ldap = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-xml-ldap-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libopenldap"
+    ];
+    provides = [ "freeswitch-mod-xml-ldap-any" ];
+    sha256 = "7c216b1b4b38f11fd96c8881a61905204f785903dce22d4b40e094939b1f2b48";
+  };
+  freeswitch-mod-xml-rpc = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-xml-rpc-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-xml-rpc-any" ];
+    sha256 = "043c75034ae9e99ab6614fa30ea477ac460602cf23805eed76644a9faa03bb7f";
+  };
+  freeswitch-mod-xml-scgi = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-xml-scgi-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-mod-xml-scgi-any" ];
+    sha256 = "317fc1ada3185f6b9af5d44be44577f4c3e4fd117275791ba16a5089e7767bb4";
+  };
+  freeswitch-mod-yaml = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-mod-yaml-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "libyaml"
+    ];
+    provides = [ "freeswitch-mod-yaml-any" ];
+    sha256 = "053dbc6dcc93e7f3c179db3e6c2d8911f1f8797b52421f3291f7153d3436f1f6";
+  };
+  freeswitch-util-fs-cli = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-util-fs-cli-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-util-fs-cli-any" ];
+    sha256 = "e128d60cfa255168e673431efa538f3cb800fd6e04f9976c80d70ee4d0db3f5b";
+  };
+  freeswitch-util-fs-encode = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-util-fs-encode-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "freeswitch-mod-native-file"
+      "freeswitch-mod-sndfile"
+      "freeswitch-mod-spandsp"
+      "libc"
+    ];
+    provides = [ "freeswitch-util-fs-encode-any" ];
+    sha256 = "c3a7828724a69f19053df6ceda13a84881e60fa2102ea2ebcdd262898e85009a";
+  };
+  freeswitch-util-fs-ivrd = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-util-fs-ivrd-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-util-fs-ivrd-any" ];
+    sha256 = "e4ad051ad2f1a47fdfe4f70f40a5602213a9ef102a4483052ee2b9f051d35e29";
+  };
+  freeswitch-util-fs-tts = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-util-fs-tts-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+    ];
+    provides = [ "freeswitch-util-fs-tts-any" ];
+    sha256 = "95bf0edad32177414c6160832abe15c5f054a4da23252a822c540fa37c93ffee";
+  };
+  freeswitch-util-gentls-cert = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-util-gentls-cert-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "libc"
+      "openssl-util"
+    ];
+    provides = [ "freeswitch-util-gentls-cert-any" ];
+    sha256 = "ed5f8491007bd88b5663283efd1d1a75c61b6f3c3dc46f72d8973e442f14874c";
+  };
+  freeswitch-util-tone2wav = {
+    version = "1.10.12-r3";
+    filename = "freeswitch-util-tone2wav-1.10.12-r3.apk";
+    depends = [
+      "freeswitch"
+      "freeswitch-mod-sndfile"
+      "libc"
+    ];
+    provides = [ "freeswitch-util-tone2wav-any" ];
+    sha256 = "f57c22f1272142aef5cdb347ffdd17315e936ea075d1c963fb3d8d1521113113";
+  };
   gsm-utils = {
     version = "1.10.20140304-r6";
     filename = "gsm-utils-1.10.20140304-r6.apk";
@@ -3795,6 +5519,2294 @@
     provides = [ "gsmlib-any" ];
     sha256 = "39d5f282d9ebe03c419c08aa5f40bd0e02f5726a17c8dedfb5f8a0463642722b";
   };
+  kamailio = {
+    version = "6.0.1-r2";
+    filename = "kamailio-6.0.1-r2.apk";
+    depends = [
+      "libc"
+      "libncurses6"
+      "libpthread"
+      "libreadline8"
+      "libxml2-16"
+    ];
+    provides = [ "kamailio-any" ];
+    sha256 = "6658e0c5da79510436419f2c6eb6eccaa6857c3766fc2760e9dec6b8ab066a81";
+  };
+  kamailio-mod-acc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-acc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-acc-any" ];
+    sha256 = "d77c5fb32ed9bc2d3a8777a04b2c917efc9e4604365d684540e7ba3618f47d85";
+  };
+  kamailio-mod-acc-diameter = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-acc-diameter-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-acc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-acc-diameter-any" ];
+    sha256 = "a06e8098cfbcd6a10f26a3d75be067c07d5ceec5e0c360ad2137f6f96e56cafc";
+  };
+  kamailio-mod-acc-json = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-acc-json-6.0.1-r2.apk";
+    depends = [
+      "jansson4"
+      "kamailio"
+      "kamailio-mod-acc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-acc-json-any" ];
+    sha256 = "8cbf3196ff7f7ff3e06dffd6b415cc9f0dfa647bdf38b4bf1920face0433b478";
+  };
+  kamailio-mod-alias-db = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-alias-db-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-alias-db-any" ];
+    sha256 = "11c38c6c85ddb22fbe20851cd80c68a037b5cd6f6b143827fa971240181c09e0";
+  };
+  kamailio-mod-app-jsdt = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-app-jsdt-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-app-jsdt-any" ];
+    sha256 = "1e36c5877852247d18f442ccee3c48298f9a20372f4d63687494691e6187fabf";
+  };
+  kamailio-mod-app-lua = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-app-lua-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "liblua5.1.5"
+    ];
+    provides = [ "kamailio-mod-app-lua-any" ];
+    sha256 = "2136532fedaef115fc53a535337a3cba24d86f32e6323abcd217acda432020a2";
+  };
+  kamailio-mod-app-python3 = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-app-python3-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "python3-light"
+    ];
+    provides = [ "kamailio-mod-app-python3-any" ];
+    sha256 = "1a9023d72992a003aeb2c1a8d83556b1c11186858e5915bd194601b4580e6f39";
+  };
+  kamailio-mod-app-ruby = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-app-ruby-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libruby4.0"
+    ];
+    provides = [ "kamailio-mod-app-ruby-any" ];
+    sha256 = "38d305d3bf20bb229d542ed25afcf8e7f6d9ee0d477e9441b7ee959f4d0debbd";
+  };
+  kamailio-mod-async = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-async-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "kamailio-mod-tmx"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-async-any" ];
+    sha256 = "e28b3fa03ed8a267852bc59de75e1deee1e97875fbcae059fa16a2115734ce4b";
+  };
+  kamailio-mod-auth = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-auth-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-auth-any" ];
+    sha256 = "247f9f6224d4a44bd18d71924b9b3c1d67db9cf81a9588fad8f41908643d3eea";
+  };
+  kamailio-mod-auth-db = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-auth-db-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-auth"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-auth-db-any" ];
+    sha256 = "c5ceca082521fa43dbf6bba8b9546492821a7dcb9cd193da91fe22557d0516ad";
+  };
+  kamailio-mod-auth-diameter = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-auth-diameter-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-auth-diameter-any" ];
+    sha256 = "dcb94601ef3378c99050977c037b16bc9367f00911cd2352692f3b93ae2fd531";
+  };
+  kamailio-mod-auth-ephemeral = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-auth-ephemeral-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libopenssl3"
+    ];
+    provides = [ "kamailio-mod-auth-ephemeral-any" ];
+    sha256 = "4830d8c6801ab39fcac305d43234bba233dc0279c0f7b81ccc6496ea828efeaf";
+  };
+  kamailio-mod-auth-xkeys = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-auth-xkeys-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-auth"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-auth-xkeys-any" ];
+    sha256 = "d823bccf18c4ea664e902e98bf77b7c57910eb8dffe1ff53ad9325b68c9d90d6";
+  };
+  kamailio-mod-avp = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-avp-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-avp-any" ];
+    sha256 = "20c3047a1d0e1c7cc19d55c7ab2be51656a0e52730e8753f7bc0480b93b1ce95";
+  };
+  kamailio-mod-avpops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-avpops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-avpops-any" ];
+    sha256 = "4feea990c5721c80ca828e20162f5a81ee81cd0b6fc14e27a06d648e4bfc01c6";
+  };
+  kamailio-mod-benchmark = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-benchmark-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-benchmark-any" ];
+    sha256 = "e5bcdb9e476675139f0afd6654e713bb594fcabb642022a0657db48e1daae78b";
+  };
+  kamailio-mod-blst = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-blst-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-blst-any" ];
+    sha256 = "b3c0a68bf3ac248d6ee076d052a839775461c5fecc63b2483566ee5348de92c1";
+  };
+  kamailio-mod-call-control = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-call-control-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-dialog"
+      "kamailio-mod-pv"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-call-control-any" ];
+    sha256 = "9ad6df3eb7c3dc723fda81a833c5d2cef2a9bbc90f2674131d7a85dd460474c1";
+  };
+  kamailio-mod-call-obj = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-call-obj-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-call-obj-any" ];
+    sha256 = "81830cde77f04e9f7f3dd00b741135878f7b4e07d160a768313f19cd65b30427";
+  };
+  kamailio-mod-carrierroute = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-carrierroute-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-carrierroute-any" ];
+    sha256 = "bbab9c8d9dfd439dfae7c9fdfdd183da3d7528e9b6ee69bbe09c9fccc6381fcd";
+  };
+  kamailio-mod-cdp = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-cdp-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libopenssl3"
+    ];
+    provides = [ "kamailio-mod-cdp-any" ];
+    sha256 = "53e53296de09caaaf5f08d68ec7c4644980e7d9d285c0db46439c0e4cfef0523";
+  };
+  kamailio-mod-cdp-avp = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-cdp-avp-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-cdp-avp-any" ];
+    sha256 = "3c3c93c63f72609b9b457c2bd7e74a4f63e2cd381e3648ed52a7d800e029db6f";
+  };
+  kamailio-mod-cfg-db = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-cfg-db-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-cfg-db-any" ];
+    sha256 = "53665141dfd7326f2d74c5acf10654a3001fe4bb9253912f495b5130e3ddd559";
+  };
+  kamailio-mod-cfg-rpc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-cfg-rpc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-cfg-rpc-any" ];
+    sha256 = "42d04e31ba1418b689a577cd715984d9af3822daf75f29de3fdded2815985e0e";
+  };
+  kamailio-mod-cfgt = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-cfgt-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-cfgt-any" ];
+    sha256 = "d99f2e08433db3593d047c123fe7920eb4b52f99f37cb9c21fc2fcf9c7fa99f3";
+  };
+  kamailio-mod-cfgutils = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-cfgutils-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-cfgutils-any" ];
+    sha256 = "d44b856e4b708e6f7f1af56db456977b9b7e47fe4f863416ecab3bac58d6b583";
+  };
+  kamailio-mod-cnxcc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-cnxcc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-dialog"
+      "libc"
+      "libevent2-7"
+      "libhiredis"
+    ];
+    provides = [ "kamailio-mod-cnxcc-any" ];
+    sha256 = "54177e06dd6808263ce1d48bcdcc1800f35963e0226c546a63ce1a6c5d17388d";
+  };
+  kamailio-mod-corex = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-corex-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-corex-any" ];
+    sha256 = "9f5f4a4df2ba0437f39d5d6161c027fc470cf2562e005d875d30cf9caef54d7c";
+  };
+  kamailio-mod-counters = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-counters-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-counters-any" ];
+    sha256 = "795c7fce00d7161ab32abd1ca95b185820c3014b15c5bea3f1a1656d01a00d3c";
+  };
+  kamailio-mod-cplc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-cplc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "kamailio-mod-usrloc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-cplc-any" ];
+    sha256 = "57d0c8c6fbf9df06e5e37c248ca639cceaac14049a8c0deef2f33693625c0b05";
+  };
+  kamailio-mod-crypto = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-crypto-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libopenssl3"
+    ];
+    provides = [ "kamailio-mod-crypto-any" ];
+    sha256 = "1e7dc0322f462e73c6ad99567fd79dd34d25bfaa25c1bb1b218737c06a7e4487";
+  };
+  kamailio-mod-ctl = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ctl-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ctl-any" ];
+    sha256 = "4af2c8009c00d961047090db387a7521604015d5d414fc5c62054507c080d3c2";
+  };
+  kamailio-mod-db-berkeley = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-berkeley-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libdb47-5"
+    ];
+    provides = [ "kamailio-mod-db-berkeley-any" ];
+    sha256 = "d49230741e466caa1563b5e2f01277abe687c48b9b20b7ea47babc322dd761f4";
+  };
+  kamailio-mod-db-cluster = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-cluster-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-db-cluster-any" ];
+    sha256 = "817f9998288c12479a80cb7d6fc99b844475a62bccb17fc136412b4146433936";
+  };
+  kamailio-mod-db-flatstore = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-flatstore-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-db-flatstore-any" ];
+    sha256 = "aed36624a5c732df626159f5e43e48e0eb89d69ab2d6514acd57aa6bc5704f46";
+  };
+  kamailio-mod-db-mysql = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-mysql-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libmysqlclient3"
+    ];
+    provides = [ "kamailio-mod-db-mysql-any" ];
+    sha256 = "208fde13c904b9c8b30811b62a65f2eaba586789be22fce2a1dd39b782d73355";
+  };
+  kamailio-mod-db-postgres = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-postgres-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libpq"
+    ];
+    provides = [ "kamailio-mod-db-postgres-any" ];
+    sha256 = "8aceb46c5235c33e8bb5b6a4bf6f4a1fe631797e1f2275c117cd39cdd296308b";
+  };
+  kamailio-mod-db-redis = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-redis-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libhiredis"
+    ];
+    provides = [ "kamailio-mod-db-redis-any" ];
+    sha256 = "e975b693cf26f68f0495bf49a6a68c5d0df490d1af200b34072e0cc9ca7249ea";
+  };
+  kamailio-mod-db-sqlite = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-sqlite-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libsqlite3-0"
+    ];
+    provides = [ "kamailio-mod-db-sqlite-any" ];
+    sha256 = "2def84e96d62a331aaa2a0f63dd6238989df0bb62786146fbdff3f66ce565575";
+  };
+  kamailio-mod-db-text = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-text-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-db-text-any" ];
+    sha256 = "3738b5d858d7f12574d9051357db3c51ea36321625f2ad292a4f55939dbd8fef";
+  };
+  kamailio-mod-db-unixodbc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db-unixodbc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "unixodbc"
+    ];
+    provides = [ "kamailio-mod-db-unixodbc-any" ];
+    sha256 = "89d91d2517e2e4aa921fb7a89b1d5f313cd8f6607dbcb0882ffa717cfca8c328";
+  };
+  kamailio-mod-db2-ldap = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db2-ldap-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libopenldap"
+    ];
+    provides = [ "kamailio-mod-db2-ldap-any" ];
+    sha256 = "26b0bef0b58d6d366f96802fd1684e115b660478b70f306c289639b19ef3e61d";
+  };
+  kamailio-mod-db2-ops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-db2-ops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-db2-ops-any" ];
+    sha256 = "fcf4f069f197c2f2f20dcb6de7b409aff0eb12521622d2b351502397af657d17";
+  };
+  kamailio-mod-debugger = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-debugger-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-debugger-any" ];
+    sha256 = "fa3235302f51062dd55972a3909a1783d47df2a9a45a06ac8222c349b1776eab";
+  };
+  kamailio-mod-dialog = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-dialog-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-rr"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-dialog-any" ];
+    sha256 = "363bc56c7de616bc0d9951c1c7576339f334696ab74f3ff1a4e1c37c9aea982b";
+  };
+  kamailio-mod-dialplan = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-dialplan-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libpcre2"
+    ];
+    provides = [ "kamailio-mod-dialplan-any" ];
+    sha256 = "626c789b2305738305f74e6049010defeac80b6ac9c8d650e5ad8a2b6baf0f58";
+  };
+  kamailio-mod-dispatcher = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-dispatcher-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-dispatcher-any" ];
+    sha256 = "51c6a3b60ecf2e9afc762f2bbc0b7aaa5f0e3b364cfc7faaf9cfec5bd06c1f33";
+  };
+  kamailio-mod-diversion = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-diversion-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-diversion-any" ];
+    sha256 = "99cb4db28b767b115981620bffc0b247b0375bf3fd0eb7b9e6a7e8c4fc3b55bc";
+  };
+  kamailio-mod-dlgs = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-dlgs-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-dlgs-any" ];
+    sha256 = "10ba50b1865a2f7c1e58df6f3bcbc850ca9ee1b31c5efaeb00f55c879637d146";
+  };
+  kamailio-mod-dmq = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-dmq-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-dmq-any" ];
+    sha256 = "af68305e416bacd86b9660b9b3f6cae505fc4b78de433a7f8aa4da104a8464a4";
+  };
+  kamailio-mod-dmq-usrloc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-dmq-usrloc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-dmq"
+      "kamailio-mod-usrloc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-dmq-usrloc-any" ];
+    sha256 = "12d97842ed075065f06e3b6f0ee654a7f0ddd2ded163e2668aecff0c2b1859dc";
+  };
+  kamailio-mod-domain = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-domain-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-domain-any" ];
+    sha256 = "d80db690194a5386ea204a1ad4ac00a26964fe31b542a1b497ccda83325ccaa7";
+  };
+  kamailio-mod-domainpolicy = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-domainpolicy-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-domainpolicy-any" ];
+    sha256 = "865fd51b1997dc4b7f4d943c97aeb3c54ce0b5f89e451816312129f7483dd800";
+  };
+  kamailio-mod-drouting = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-drouting-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-drouting-any" ];
+    sha256 = "c6deafb15fa86e5bd3d3aca51c5b290fb1526ca70df6c2cae275b46824388ae3";
+  };
+  kamailio-mod-enum = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-enum-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-enum-any" ];
+    sha256 = "861d789af1ab63edc2881b5339cb1677ad8a4294d633d2abd56b6daee401a96a";
+  };
+  kamailio-mod-evapi = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-evapi-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libev"
+    ];
+    provides = [ "kamailio-mod-evapi-any" ];
+    sha256 = "6316e2b965f6ba1d3c5207cf0d227155a1c2aef4595cc55ebc7d5926c760514f";
+  };
+  kamailio-mod-evrexec = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-evrexec-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-evrexec-any" ];
+    sha256 = "d82ae206421ef54376a8efb48fb7a83d129fb37acfa55ba45ec9eac667541eb4";
+  };
+  kamailio-mod-exec = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-exec-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-exec-any" ];
+    sha256 = "64ff8997942cc5dd11fa871a9406250bd45eae8b303aef0b9d426a068f8970ae";
+  };
+  kamailio-mod-group = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-group-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-group-any" ];
+    sha256 = "53a840b8946b60484405cf4576bdd627a18118ec1700556d76f60e5c89cd793b";
+  };
+  kamailio-mod-gzcompress = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-gzcompress-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "zlib"
+    ];
+    provides = [ "kamailio-mod-gzcompress-any" ];
+    sha256 = "806ff148af80594d059ae8a88e4e2aac0ef76c5abeff918d57598a985066fd85";
+  };
+  kamailio-mod-h350 = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-h350-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-ldap"
+      "libc"
+      "libopenldap"
+    ];
+    provides = [ "kamailio-mod-h350-any" ];
+    sha256 = "3e114648755b9a6219d9f7470e6620ef8d0010759b46ed7312a21ef60408768e";
+  };
+  kamailio-mod-htable = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-htable-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-htable-any" ];
+    sha256 = "2c13acc9774677032050885aac4af5971fb87359a8c23354e9bd83286ddaa3c9";
+  };
+  kamailio-mod-http-client = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-http-client-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libcurl4"
+    ];
+    provides = [ "kamailio-mod-http-client-any" ];
+    sha256 = "664cf29ef2fba06dee30e2f45f6d2d618c947d7546f8e69ed77d2ebe4a1230bc";
+  };
+  kamailio-mod-imc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-imc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-db-mysql"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-imc-any" ];
+    sha256 = "ab2335035c3d85dced14427a497f92320c3e504ebf9b8f106df842cc91cd26fa";
+  };
+  kamailio-mod-ims-auth = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-auth-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "kamailio-mod-cdp-avp"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-auth-any" ];
+    sha256 = "17cb6fc5afd46ac92b8eb2a4a5d4a00cbc49c97fd934fceb05468ded8348cc62";
+  };
+  kamailio-mod-ims-charging = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-charging-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "kamailio-mod-cdp-avp"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-charging-any" ];
+    sha256 = "d409cc32eebf02fddb9593900a7d5a35b098cd5f60bcf4f6223824409b58fd6e";
+  };
+  kamailio-mod-ims-dialog = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-dialog-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-rr"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-dialog-any" ];
+    sha256 = "c541499f57c31b8f94aff25cf44abba58513e2ef0e1b89545de05aa3ef9b82e1";
+  };
+  kamailio-mod-ims-diameter-server = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-diameter-server-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "kamailio-mod-cdp-avp"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-diameter-server-any" ];
+    sha256 = "ec0143c3694ee56533f4bac6ea4288aeab93764b6f36655586793f1692200d16";
+  };
+  kamailio-mod-ims-icscf = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-icscf-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "kamailio-mod-cdp-avp"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-icscf-any" ];
+    sha256 = "ce558ff4f9422b9e33ad034fba70892ac76098bd1bb494512c0d5e4b358dfd99";
+  };
+  kamailio-mod-ims-ipsec-pcscf = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-ipsec-pcscf-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-ims-usrloc-pcscf"
+      "kamailio-mod-tm"
+      "libc"
+      "libmnl0"
+    ];
+    provides = [ "kamailio-mod-ims-ipsec-pcscf-any" ];
+    sha256 = "cf6130d4fa330ceb48f57a4e1a72cdd9419b68729294c6d5610c88c88ab4b221";
+  };
+  kamailio-mod-ims-isc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-isc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-ims-usrloc-scscf"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-isc-any" ];
+    sha256 = "db0adba13ab64019114c411593645709882c7c6ecf8f4fcb2c37227bfcd253d0";
+  };
+  kamailio-mod-ims-ocs = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-ocs-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "kamailio-mod-cdp-avp"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-ocs-any" ];
+    sha256 = "3e9d8b384b2d3abc86d673d852df097bea3f85822f9b2973f68409b0f1a20b35";
+  };
+  kamailio-mod-ims-qos = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-qos-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "kamailio-mod-cdp-avp"
+      "kamailio-mod-ims-dialog"
+      "kamailio-mod-ims-usrloc-pcscf"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-qos-any" ];
+    sha256 = "ca5f408b5ff2c34ed9eae48a67e58dc4fb74ab4af297679b5fa0a47997cb707d";
+  };
+  kamailio-mod-ims-qos-npn = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-qos-npn-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "kamailio-mod-cdp-avp"
+      "kamailio-mod-ims-usrloc-pcscf"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-qos-npn-any" ];
+    sha256 = "10cb0bb112a594fd994c864b8268b61d26f68bb23a785b9cacaa602d4bcae185";
+  };
+  kamailio-mod-ims-registrar-pcscf = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-registrar-pcscf-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-ims-usrloc-pcscf"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-registrar-pcscf-any" ];
+    sha256 = "a763fdc345409fbb3abc8e3363b7f0bcde5fe9fc11bb4097d966445d8cd28b9a";
+  };
+  kamailio-mod-ims-registrar-scscf = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-registrar-scscf-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-cdp"
+      "kamailio-mod-cdp-avp"
+      "kamailio-mod-ims-usrloc-scscf"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-registrar-scscf-any" ];
+    sha256 = "8e08b8f99666598170c0cef7ba3d14bd3ee45a4a4e173c97434f807c31ffc886";
+  };
+  kamailio-mod-ims-usrloc-pcscf = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-usrloc-pcscf-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-usrloc-pcscf-any" ];
+    sha256 = "efa89d68ddac2f3df855ff4cbe82979b051017998efe2f0a0dadcf9810ba1684";
+  };
+  kamailio-mod-ims-usrloc-scscf = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ims-usrloc-scscf-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ims-usrloc-scscf-any" ];
+    sha256 = "de4537dae6082c9ccfcf672b49c5bffca62ad6f41199fc3fedeba64d233d8c7a";
+  };
+  kamailio-mod-ipops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ipops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ipops-any" ];
+    sha256 = "b21ba70d43aa054700cc044ea3c89622b9b7db4cba8cc13b1e318c084bf3f4d8";
+  };
+  kamailio-mod-jansson = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-jansson-6.0.1-r2.apk";
+    depends = [
+      "jansson4"
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-jansson-any" ];
+    sha256 = "884e4c84db4616d7c8a7b362b4d9042ff0e1d9d72b81e7057ebcb1ee1079420a";
+  };
+  kamailio-mod-janssonrpcc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-janssonrpcc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-jansson"
+      "libc"
+      "libevent2-7"
+    ];
+    provides = [ "kamailio-mod-janssonrpcc-any" ];
+    sha256 = "ef5d90a65d43ffcea847946b9cc838e6187157f68b8fa743fed1e76f8cd44115";
+  };
+  kamailio-mod-json = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-json-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libjson-c5"
+    ];
+    provides = [ "kamailio-mod-json-any" ];
+    sha256 = "c5e600e778b38ea87b41d697a2250986e6a27a184d122911acf9aa98c21e9bd1";
+  };
+  kamailio-mod-jsonrpcs = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-jsonrpcs-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libevent2-7"
+    ];
+    provides = [ "kamailio-mod-jsonrpcs-any" ];
+    sha256 = "95c052149e45225c18e6b3b0af1f2631a1ea06377c705e55e418c97d9bdbff70";
+  };
+  kamailio-mod-keepalive = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-keepalive-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-keepalive-any" ];
+    sha256 = "6ad504b21675ae3f7c122d7c9e7b5f34f5de1b02c14ce2c5c2757c4e4418df7e";
+  };
+  kamailio-mod-kemix = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-kemix-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-kemix-any" ];
+    sha256 = "ae872f4e26faf4678c0ebff4baef18c9f8be197264a7233ddebc202dab88430e";
+  };
+  kamailio-mod-kex = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-kex-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-kex-any" ];
+    sha256 = "e0b71210d0551e328c202930003cdef17bc20d7c5245621aca9551d657da771a";
+  };
+  kamailio-mod-lcr = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-lcr-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+      "libpcre2"
+    ];
+    provides = [ "kamailio-mod-lcr-any" ];
+    sha256 = "757dbe7e0c5f9b271f0b2235c97a4298c3e58089ed1851249bb522a43236f1b6";
+  };
+  kamailio-mod-ldap = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ldap-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libopenldap"
+    ];
+    provides = [ "kamailio-mod-ldap-any" ];
+    sha256 = "dbf21ffa3679f6ebdeaee470f30c8a313ce0dc95cef17ff1c330a88cf010d042";
+  };
+  kamailio-mod-log-custom = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-log-custom-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-log-custom-any" ];
+    sha256 = "3d54f6383d701e29a5989d1448854fbdefdd2a7dce8b6294661053007077bb35";
+  };
+  kamailio-mod-lost = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-lost-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-http-client"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-lost-any" ];
+    sha256 = "89c5245509033a7dc9cc5aaeab6d0a5b6028b59b3a833f02234cef67c4097ec2";
+  };
+  kamailio-mod-lrkproxy = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-lrkproxy-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-lrkproxy-any" ];
+    sha256 = "d3fef6b31f6bf72656ae2d9a38bfd18129bb94c67368a7805d71085426bf983c";
+  };
+  kamailio-mod-mangler = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-mangler-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-mangler-any" ];
+    sha256 = "8191f6e239e08d4628d321c275e492a7e804356bef9d436489701f53061e908e";
+  };
+  kamailio-mod-matrix = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-matrix-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-matrix-any" ];
+    sha256 = "72d3dbb43037a956edf001cc8298e62464d7a9ae516f26933dce970d50415258";
+  };
+  kamailio-mod-maxfwd = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-maxfwd-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-maxfwd-any" ];
+    sha256 = "9db56a54a307af4df5dfeb1e8cd29b79b8f486bd95a9427c4d96998665d90f4a";
+  };
+  kamailio-mod-mediaproxy = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-mediaproxy-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-dialog"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-mediaproxy-any" ];
+    sha256 = "71b837debfee5dabecdc2cdf0423349d20069f6e603f5c8266905426f6ea94f0";
+  };
+  kamailio-mod-misctest = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-misctest-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-misctest-any" ];
+    sha256 = "488a24d08a62ec9487a9d7634ed3492eb204f6bf78bc0ce81d986807a02f9100";
+  };
+  kamailio-mod-mohqueue = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-mohqueue-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-rtpproxy"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-mohqueue-any" ];
+    sha256 = "0a4e5a1cb73b64ee2c87a8120d4ae898a6e4e1cf085168e5f32f334d4d15f05c";
+  };
+  kamailio-mod-mqueue = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-mqueue-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-mqueue-any" ];
+    sha256 = "72b0b89145d44a9e681da223d35adf104ffe167e3003116c29be43b66d7d965a";
+  };
+  kamailio-mod-msilo = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-msilo-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-msilo-any" ];
+    sha256 = "8319c4f61ffb384b64b0702a989326e40f323bdebb3bcd42f6fdc711b433f4ab";
+  };
+  kamailio-mod-msrp = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-msrp-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tls"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-msrp-any" ];
+    sha256 = "b2530f5928f46ff47417229a2be700419da798bc428260969de3ee12085cad4b";
+  };
+  kamailio-mod-mtree = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-mtree-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-mtree-any" ];
+    sha256 = "3fcde8e7b1fd51c1a30890b8903684c386fbcd1d912637d799171ce8fe41cb7a";
+  };
+  kamailio-mod-nat-traversal = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-nat-traversal-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-dialog"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-nat-traversal-any" ];
+    sha256 = "25c0810d8e7c528138a1e51d3eb1a8ab635ecc9e3a88897d14b83769f240b6e7";
+  };
+  kamailio-mod-nathelper = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-nathelper-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-usrloc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-nathelper-any" ];
+    sha256 = "ea3e5ff22077c3fac32151da2fac73df0c1b631937411889503c69249337a121";
+  };
+  kamailio-mod-ndb-redis = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ndb-redis-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libhiredis"
+    ];
+    provides = [ "kamailio-mod-ndb-redis-any" ];
+    sha256 = "509b057dd4527a167139ff6d9abdaff873dfdfa68a273524cc895a5a115423d3";
+  };
+  kamailio-mod-nghttp2 = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-nghttp2-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libevent2-7"
+      "libevent2-openssl7"
+      "libnghttp2-14"
+      "libopenssl3"
+    ];
+    provides = [ "kamailio-mod-nghttp2-any" ];
+    sha256 = "7bfbae7706fd3bb09ab68bc63bcfdbabdc4fc1bf2bde6ca55cfc1e14aa6d2661";
+  };
+  kamailio-mod-nosip = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-nosip-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-rr"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-nosip-any" ];
+    sha256 = "417c40d0336310c17a9f25727ee17228b4e962e26c28fe4f62e9a05a971490e0";
+  };
+  kamailio-mod-outbound = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-outbound-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-stun"
+      "libc"
+      "libopenssl3"
+    ];
+    provides = [ "kamailio-mod-outbound-any" ];
+    sha256 = "ed2e3de584554f1b36e784a64f11519ee904486dfc7925dc45b66fa853109b50";
+  };
+  kamailio-mod-p-usrloc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-p-usrloc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-p-usrloc-any" ];
+    sha256 = "01d613e5f1304c0480c0111a9003bb193d2f334c68ace89b2b6294b9417e9d3e";
+  };
+  kamailio-mod-path = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-path-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-rr"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-path-any" ];
+    sha256 = "666f3861750b94559b9bacb71dd17106b36831379fd697d8663350181d0fa716";
+  };
+  kamailio-mod-pdb = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pdb-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pdb-any" ];
+    sha256 = "115c859d1f9a3f01ef9010912345fb2673b6fb8dcbca825df50ed6fa42d52b2f";
+  };
+  kamailio-mod-pdt = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pdt-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pdt-any" ];
+    sha256 = "8fd3a823afa45863c9c980bf5179432dc06ec39d4a1e67af1c6c5bf900b133ef";
+  };
+  kamailio-mod-permissions = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-permissions-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-permissions-any" ];
+    sha256 = "a7ba2ff37501ddce19254ff41897acf64d6c0b9a7a521cff34b37a8d8c002e4a";
+  };
+  kamailio-mod-pike = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pike-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pike-any" ];
+    sha256 = "79857ad62650dfca33641b9b0841b4021f62757ae63804654e9c86bfa237ee43";
+  };
+  kamailio-mod-pipelimit = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pipelimit-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pipelimit-any" ];
+    sha256 = "e80b965de5f8b9820a92426c98d82437a87fb89c8f72bcd2f459463669bf98c2";
+  };
+  kamailio-mod-posops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-posops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-posops-any" ];
+    sha256 = "a3c71c642af689f0779de00fe11a4b4a9c97804fdaca669d16915fd738244b11";
+  };
+  kamailio-mod-prefix-route = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-prefix-route-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-prefix-route-any" ];
+    sha256 = "40f8b8d9ed5d22aae2252f8df5c11dd153b40fea7f86433f9511010f8f05806b";
+  };
+  kamailio-mod-presence = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-presence-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-presence-any" ];
+    sha256 = "f1761e67c56b12e703b280212ff2247d5aca9f7749bb9cc8eb916de14c75f99e";
+  };
+  kamailio-mod-presence-conference = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-presence-conference-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-presence-conference-any" ];
+    sha256 = "1727068847b5a87ab34b117003b5f6783235960842ec6cf036f62a309dc7cfdd";
+  };
+  kamailio-mod-presence-dfks = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-presence-dfks-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "kamailio-mod-pua"
+      "kamailio-mod-sl"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-presence-dfks-any" ];
+    sha256 = "57b92208736e35d508771af1a32a1dff471c1bafd0a21cc2148252d1f5b611f0";
+  };
+  kamailio-mod-presence-dialoginfo = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-presence-dialoginfo-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-presence-dialoginfo-any" ];
+    sha256 = "2ffb472ab8adaebb303df0311b2df6412bb055f4bd07629a8cdeec9fe52bfdb9";
+  };
+  kamailio-mod-presence-mwi = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-presence-mwi-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-presence-mwi-any" ];
+    sha256 = "131cc58f8fc3b72a4bb38c1e82b74df161bd70c797e0f0b284f3771c78d74f78";
+  };
+  kamailio-mod-presence-profile = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-presence-profile-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-presence-profile-any" ];
+    sha256 = "1dd31823285bb5624d8ee362e700f08b0ed1aa938ecdf751229a30daeb474cef";
+  };
+  kamailio-mod-presence-reginfo = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-presence-reginfo-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-presence-reginfo-any" ];
+    sha256 = "2c5152aa21e634e124675b563dc8278b230663094fd6230b17394352b8cd24c5";
+  };
+  kamailio-mod-presence-xml = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-presence-xml-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "kamailio-mod-xcap-client"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-presence-xml-any" ];
+    sha256 = "c9b0697ebbcbae89d07b5a6f904165c16e3082f6d5566ae36c74b3cb0700f355";
+  };
+  kamailio-mod-pua = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pua-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pua-any" ];
+    sha256 = "c8fa5fe890788a4090b7cfacffb56f0489b744e7130a2a24be6d3157a53466dd";
+  };
+  kamailio-mod-pua-bla = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pua-bla-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "kamailio-mod-pua"
+      "kamailio-mod-usrloc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pua-bla-any" ];
+    sha256 = "18cf82d374ba558093db0b577c02352c34b34e53073d559e16bed2cd35fa4afe";
+  };
+  kamailio-mod-pua-dialoginfo = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pua-dialoginfo-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-dialog"
+      "kamailio-mod-pua"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pua-dialoginfo-any" ];
+    sha256 = "4168581a62789ad3343609a27ea5708e748f4e9bdf77f4aa5110938fb4f9f2fe";
+  };
+  kamailio-mod-pua-json = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pua-json-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libjson-c5"
+    ];
+    provides = [ "kamailio-mod-pua-json-any" ];
+    sha256 = "bedb20ecb9f2301114f5a30e9a9fac3ab9e6e17757031267c401300010712663";
+  };
+  kamailio-mod-pua-reginfo = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pua-reginfo-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-pua"
+      "kamailio-mod-usrloc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pua-reginfo-any" ];
+    sha256 = "bc705f16c1fefb701b203ad2e88b811fb49ad63c9589b9502ba70af29a2226cf";
+  };
+  kamailio-mod-pua-rpc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pua-rpc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-pua"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pua-rpc-any" ];
+    sha256 = "62c723a99d61e02cb14d7d1d6dcb33dab1a954649cf242da1d60da693d7b44e9";
+  };
+  kamailio-mod-pua-usrloc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pua-usrloc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-pua"
+      "kamailio-mod-usrloc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pua-usrloc-any" ];
+    sha256 = "91a3398db5d318145a1aa88690edbc043ad569dbc59c8373c5d44ade01b1465e";
+  };
+  kamailio-mod-pua-xmpp = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pua-xmpp-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "kamailio-mod-pua"
+      "kamailio-mod-xmpp"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pua-xmpp-any" ];
+    sha256 = "d28c50a2e194027dde8cb76be62e6b01d0fcd47b296a69b1a46185971ea25c4f";
+  };
+  kamailio-mod-pv = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pv-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pv-any" ];
+    sha256 = "89a056fc77c75da32ff110b75b02058a7ea5a8a9e98e8819b72c46f9b1f98816";
+  };
+  kamailio-mod-pv-headers = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pv-headers-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pv-headers-any" ];
+    sha256 = "a9618eb440fceaf0d54b77ddadbc4448ade79850ee09f5adea4503fc9fce24d7";
+  };
+  kamailio-mod-pvtpl = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-pvtpl-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-pvtpl-any" ];
+    sha256 = "8b63b3b80cf4b52a2a3d1f4275f1de7a0cb062fa705dbcd25db1f7c51301b86c";
+  };
+  kamailio-mod-qos = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-qos-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-dialog"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-qos-any" ];
+    sha256 = "84402fae233633ee9b753bbf1b7590d3e6bf87c3584ecaf3400ed233ac6c8d94";
+  };
+  kamailio-mod-ratelimit = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ratelimit-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ratelimit-any" ];
+    sha256 = "6004c4ff142615bc54e6285f12d244ad80503d28aefe286e0f8e30f1e2e201fc";
+  };
+  kamailio-mod-regex = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-regex-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libpcre2"
+    ];
+    provides = [ "kamailio-mod-regex-any" ];
+    sha256 = "0928f3426b67fa8dfd4c9d314865ee7286de81732a816589cd01784ff53ccbd3";
+  };
+  kamailio-mod-registrar = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-registrar-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-usrloc"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-registrar-any" ];
+    sha256 = "49726d46e577545dc28a39881d098b491e742f820c0d66b6e553a0ebb1d971c2";
+  };
+  kamailio-mod-rls = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-rls-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-presence"
+      "kamailio-mod-pua"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-rls-any" ];
+    sha256 = "075eb4d2415e5f5f829bf11e0fee0f349ed7d45b2a3f14eb6b225e017827da18";
+  };
+  kamailio-mod-rr = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-rr-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-rr-any" ];
+    sha256 = "47cb72bd2f4ae4d1ef01eccf7fce3fba9ddbd9bba31f09c4348f347568278a6d";
+  };
+  kamailio-mod-rtimer = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-rtimer-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-rtimer-any" ];
+    sha256 = "c11d72bc1dfebd019c1c2a92c38be4c6afc4f5bd273c39345c585880e02639ee";
+  };
+  kamailio-mod-rtjson = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-rtjson-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-rtjson-any" ];
+    sha256 = "7492522d19dcc91d3fe4b7046f8d3b249cc925863c142fc4ab974bc497b840fc";
+  };
+  kamailio-mod-rtpengine = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-rtpengine-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-rtpengine-any" ];
+    sha256 = "514b7a96246ae69a9a04edd891a6e767b19a815903cd86f814e8cc35254d0732";
+  };
+  kamailio-mod-rtpproxy = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-rtpproxy-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-rtpproxy-any" ];
+    sha256 = "5130053201b3398dff0e1ff6f52c3eba0140fdbedea5b4f7fb62b985f2881f29";
+  };
+  kamailio-mod-sanity = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sanity-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sanity-any" ];
+    sha256 = "73d0e966417a4db07eaf152996dd0d79cd2b841b0205de7cfa248f7c2f367adf";
+  };
+  kamailio-mod-sca = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sca-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sca-any" ];
+    sha256 = "9d07433a5fc138b087830c6eb5e6b99fd454f66430293e4edb88d2a1aae03934";
+  };
+  kamailio-mod-sctp = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sctp-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libsctp"
+    ];
+    provides = [ "kamailio-mod-sctp-any" ];
+    sha256 = "ccf87ce608d26b53e4e5b2f7c550b398e60e443bed3cbe0b0b7ed09cc0675374";
+  };
+  kamailio-mod-sdpops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sdpops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sdpops-any" ];
+    sha256 = "235e9e479edfdbe5c43cd01a003dd58d7a22aea2eec2fb894d6756a2f52fe79c";
+  };
+  kamailio-mod-seas = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-seas-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-seas-any" ];
+    sha256 = "83d89cb928c220a47a2a53e99a5eb967b6fcff8ca37c50af3e2781d651b70a71";
+  };
+  kamailio-mod-secfilter = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-secfilter-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-secfilter-any" ];
+    sha256 = "ef7c5727f70715410d218734e2b60671d8fd43169aed0140b5771e0b45fef52f";
+  };
+  kamailio-mod-sipcapture = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sipcapture-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sipcapture-any" ];
+    sha256 = "22a70d71d2f4d11e3e6824c4cb4b289a1de9d7a1ed18ec2dca4567766cfc4fde";
+  };
+  kamailio-mod-sipdump = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sipdump-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sipdump-any" ];
+    sha256 = "d91c1a3da8d375244222e84262e9d3d885b09ef0513a408cf58983b35055afb1";
+  };
+  kamailio-mod-siprepo = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-siprepo-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-siprepo-any" ];
+    sha256 = "2191929166b724fbb36c3178beae993da16e4716e841ade89ea02a9b224ab625";
+  };
+  kamailio-mod-sipt = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sipt-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sipt-any" ];
+    sha256 = "6500501de2582c3fda0cac048934e898b9aa2261b990195f51832c36f52794f3";
+  };
+  kamailio-mod-siptrace = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-siptrace-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-siptrace-any" ];
+    sha256 = "72247a5dba13d3653d14a6378392eff1c4d8c9703e4f12df0a7165b010b5332d";
+  };
+  kamailio-mod-siputils = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-siputils-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-siputils-any" ];
+    sha256 = "9f69d0f864ffe268b64f404a5c76ae90418912d8b72609f9bf8ed14f564fbdea";
+  };
+  kamailio-mod-sl = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sl-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sl-any" ];
+    sha256 = "9967f8357409910f4edd82157c3dd2fdcf48d327c658eb11dd651c6d21a7d040";
+  };
+  kamailio-mod-slack = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-slack-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libcurl4"
+    ];
+    provides = [ "kamailio-mod-slack-any" ];
+    sha256 = "9f7e7ad933a0a6a922ff7afcac82f60c036163ad61ff2128967c1864bb6b24fa";
+  };
+  kamailio-mod-sms = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sms-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sms-any" ];
+    sha256 = "43514942d91858dcd93e36878e30553c98f467fa8d8c6c0c959677beb15b622a";
+  };
+  kamailio-mod-smsops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-smsops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-smsops-any" ];
+    sha256 = "2f9b25d4d67956334c211d5a7c44f583ef5e76ebec20147e6ad696ba6d2fd8d9";
+  };
+  kamailio-mod-snmpstats = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-snmpstats-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libnetsnmp"
+    ];
+    provides = [ "kamailio-mod-snmpstats-any" ];
+    sha256 = "32b95946d601dedd7ddf0dba258b1bb36515a7e013ff1eb7b735424b4a5fa7ad";
+  };
+  kamailio-mod-speeddial = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-speeddial-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-speeddial-any" ];
+    sha256 = "6498a529c358e4a740bb3a0918e773dc8563cdf5322bec877836afa6cb1a379c";
+  };
+  kamailio-mod-sqlops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sqlops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sqlops-any" ];
+    sha256 = "b1be6721fa5be0815e4cec3b79d10131990f2540bcf6dcd66b4d801c9e8581f4";
+  };
+  kamailio-mod-ss7ops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-ss7ops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-ss7ops-any" ];
+    sha256 = "8a94610d5f070678e3f6b8fc22838b6c2db0b431824f89bcbf30a119fcb1a11e";
+  };
+  kamailio-mod-sst = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-sst-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-dialog"
+      "kamailio-mod-sl"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-sst-any" ];
+    sha256 = "6e1073b79c2aacb452d1701ea7c146a278f35790485964874bedcb1f9a161803";
+  };
+  kamailio-mod-statistics = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-statistics-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-statistics-any" ];
+    sha256 = "045c27365aa25e9cf2e8d9103159fa2039bf562c427a6336a7a8e78c4421546b";
+  };
+  kamailio-mod-statsc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-statsc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-statsc-any" ];
+    sha256 = "41e674b0fe6270093adccf659ff100702f25e3c35ed080adfa9a8b76b7fb53ab";
+  };
+  kamailio-mod-statsd = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-statsd-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-statsd-any" ];
+    sha256 = "0a3f7c6a7aed74d13fab25be5893bb5a79e17df0b7550feb26f3ace38e789650";
+  };
+  kamailio-mod-stun = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-stun-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-stun-any" ];
+    sha256 = "fd439b11c5d86de2283d55ebcd6068c5e14afbdb63365986f4ec86166279a6a6";
+  };
+  kamailio-mod-tcpops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-tcpops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-tcpops-any" ];
+    sha256 = "4c104408da17293700675cf277e7dfa6a26ca44a91a8a0a9492970d58de0e7cc";
+  };
+  kamailio-mod-textops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-textops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-textops-any" ];
+    sha256 = "bd31dfd2d56e2a33cb4c2390b91285a0f4bb85d2211c9ac0ef643d17c0ff7e08";
+  };
+  kamailio-mod-textopsx = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-textopsx-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-textopsx-any" ];
+    sha256 = "5b59981a088372ca4618846190c874c945d3557858cd000d155ea6a251c07009";
+  };
+  kamailio-mod-timer = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-timer-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-timer-any" ];
+    sha256 = "dec2300064b021a332f3c536171e7fb05858b9c331a66b43affd1fb1d286aa43";
+  };
+  kamailio-mod-tls = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-tls-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libopenssl3"
+    ];
+    provides = [ "kamailio-mod-tls-any" ];
+    sha256 = "0abe4a7214d3b01e4dcc30f683c9bdd95d23567c2905232ef68166526d91f1c8";
+  };
+  kamailio-mod-tm = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-tm-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-tm-any" ];
+    sha256 = "3236d620150126e634f904f9779c45166c3d1e71246f55cfa77ac598c1ffaf2f";
+  };
+  kamailio-mod-tmrec = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-tmrec-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-tmrec-any" ];
+    sha256 = "07ddae10044a8200757d546c74aa4e22a01b39fcda4c01cfbf6986415afb8d54";
+  };
+  kamailio-mod-tmx = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-tmx-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-tmx-any" ];
+    sha256 = "0f968d54b1f3b8dd080f009b05935042660def9f278940ffab0e6d40a3c5db69";
+  };
+  kamailio-mod-topoh = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-topoh-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-rr"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-topoh-any" ];
+    sha256 = "d192e685cfff9ac647ef47e4bbddb933268a865d38ddd8a5216f2aa0ca031dbc";
+  };
+  kamailio-mod-topos = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-topos-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-rr"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-topos-any" ];
+    sha256 = "e433331969b9a130a95bb7cb827faeda778f9bf2d46685a6c5969d76ddd31f06";
+  };
+  kamailio-mod-topos-htable = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-topos-htable-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-htable"
+      "kamailio-mod-topos"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-topos-htable-any" ];
+    sha256 = "c700d4bb2f098ccfec59aa6ffdcc87fc22e06d7f1a949b0ef363285922659bea";
+  };
+  kamailio-mod-topos-redis = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-topos-redis-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-ndb-redis"
+      "kamailio-mod-topos"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-topos-redis-any" ];
+    sha256 = "76e5ae97c48224f84471f0965a4bc478e74a1bc27fbe16565be53b4db8e005ad";
+  };
+  kamailio-mod-tsilo = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-tsilo-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-registrar"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-tsilo-any" ];
+    sha256 = "b5446797ef44a780da0dd4815deafe5b17e962d16364ca7753e6c5d33fb56fec";
+  };
+  kamailio-mod-uac = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uac-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-uac-any" ];
+    sha256 = "4f993c0fd4e194b0308c2e97d446f468c6b1c489e55e3c14b3ffc5707a85c01a";
+  };
+  kamailio-mod-uac-redirect = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uac-redirect-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-uac-redirect-any" ];
+    sha256 = "65da535232742232453f3319a5e517f10776f224fdbc6e5137f51b40803dc08c";
+  };
+  kamailio-mod-uid-auth-db = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uid-auth-db-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-auth"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-uid-auth-db-any" ];
+    sha256 = "16301116e79f778472e48236840a53bd70fbc363ec2092116f00673ebbd008a1";
+  };
+  kamailio-mod-uid-avp-db = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uid-avp-db-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-uid-avp-db-any" ];
+    sha256 = "286910715c94a84fb65932d9486a76c78fff1014d903e118238c8876f4f91f2c";
+  };
+  kamailio-mod-uid-domain = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uid-domain-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-uid-domain-any" ];
+    sha256 = "166f22d6c46b48b934de85705d409a3a075b4fcf09b4e02fefcf07d67b34f049";
+  };
+  kamailio-mod-uid-gflags = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uid-gflags-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-uid-gflags-any" ];
+    sha256 = "80210960af89ece5647b8d99757fda68e8599baa883552f9477b7dd4e2ab20f8";
+  };
+  kamailio-mod-uid-uri-db = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uid-uri-db-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-uid-uri-db-any" ];
+    sha256 = "46ded7361ff775e481b0c3a6efdcabbc0ebd49b576fa614d04bf70dfcedaa026";
+  };
+  kamailio-mod-uri-db = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uri-db-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-uri-db-any" ];
+    sha256 = "08e61a95035f2c05adaa679755ca93725e15e37ffeee2d4d96f7dfce1b642c92";
+  };
+  kamailio-mod-userblocklist = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-userblocklist-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-userblocklist-any" ];
+    sha256 = "bd2084c8b5b6ae635e871772e163b1e82c8e275e0d503c5a70d7246f88e29fbe";
+  };
+  kamailio-mod-usrloc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-usrloc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-usrloc-any" ];
+    sha256 = "2d7187ad9a26a5d5b530ebd029dc1c01432b9ffea75d92865b3adff0d9f2335f";
+  };
+  kamailio-mod-utils = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-utils-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libcurl4"
+    ];
+    provides = [ "kamailio-mod-utils-any" ];
+    sha256 = "b1a73e6fecada66319431aa7fd2184125926d04b408295c16d37a17cbf2e08d9";
+  };
+  kamailio-mod-uuid = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-uuid-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libuuid1"
+    ];
+    provides = [ "kamailio-mod-uuid-any" ];
+    sha256 = "cd385ab06d4fd848fc455006c03960b7b65b256e712695483cdf7758060e9310";
+  };
+  kamailio-mod-websocket = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-websocket-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "kamailio-mod-tm"
+      "libc"
+      "libopenssl3"
+      "libunistring"
+    ];
+    provides = [ "kamailio-mod-websocket-any" ];
+    sha256 = "ba14f9bc0ad517fa711866d0cdc6d523bb011dfcabb48611c29b9593b5537055";
+  };
+  kamailio-mod-xcap-client = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xcap-client-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+      "libcurl4"
+    ];
+    provides = [ "kamailio-mod-xcap-client-any" ];
+    sha256 = "21f172d02465cb299e62a4cd581da141d9ca42433286879cb3cd9a62ebcc4c17";
+  };
+  kamailio-mod-xcap-server = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xcap-server-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "kamailio-mod-xhttp"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xcap-server-any" ];
+    sha256 = "424bd1f3c38ca360aece2845b970b85aa573eb3a4b457f03f6f90e6b7f93ff62";
+  };
+  kamailio-mod-xhttp = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xhttp-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-sl"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xhttp-any" ];
+    sha256 = "504b999c431b7fc4432beb3fb78430209211bb0ea629082c6b2731cece9d10e4";
+  };
+  kamailio-mod-xhttp-pi = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xhttp-pi-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-xhttp"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xhttp-pi-any" ];
+    sha256 = "ca03f71d359f3fa6c8e01bdf1359e9a9b815e6882aca7043d9265980bf210f3f";
+  };
+  kamailio-mod-xhttp-prom = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xhttp-prom-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-xhttp"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xhttp-prom-any" ];
+    sha256 = "51c4b6b7cd1589eab01f9c0a41b368300c4dfa4dfaa300f5615481f0921d4f87";
+  };
+  kamailio-mod-xhttp-rpc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xhttp-rpc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-xhttp"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xhttp-rpc-any" ];
+    sha256 = "05f7bb8bd48769ed97e5ed2ae2038d4dd368a55078debc73f1ef881726c9c18e";
+  };
+  kamailio-mod-xlog = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xlog-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xlog-any" ];
+    sha256 = "b36d2b170f442f1acf388de4304b205ac0b6b1afe09d7a524e768779908e78ff";
+  };
+  kamailio-mod-xmlops = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xmlops-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xmlops-any" ];
+    sha256 = "ca7679e9581e2a5f9ad198c582e21373bf55cb2b7390a0ac6683ae59273087ec";
+  };
+  kamailio-mod-xmlrpc = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xmlrpc-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xmlrpc-any" ];
+    sha256 = "e39ee489ea950fa6e9bf2b30fdd84ebb27039df77103c011b93c0f7615474fc6";
+  };
+  kamailio-mod-xmpp = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xmpp-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-tm"
+      "libc"
+      "libexpat"
+    ];
+    provides = [ "kamailio-mod-xmpp-any" ];
+    sha256 = "1f862d7906cdc5c3ba93355f1734cd6c6152022bf7f7d10c494a0f82864adfc8";
+  };
+  kamailio-mod-xprint = {
+    version = "6.0.1-r2";
+    filename = "kamailio-mod-xprint-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "libc"
+    ];
+    provides = [ "kamailio-mod-xprint-any" ];
+    sha256 = "a4ddce2ca5ff3dfdb376e522f12069e16766cc89d432e59947e237aac40770d4";
+  };
+  kamailio-util-kambdb-recover = {
+    version = "6.0.1-r2";
+    filename = "kamailio-util-kambdb-recover-6.0.1-r2.apk";
+    depends = [
+      "kamailio"
+      "kamailio-mod-db-berkeley"
+      "libc"
+    ];
+    provides = [ "kamailio-util-kambdb-recover-any" ];
+    sha256 = "f3f71d8e1ac6c9dd7297478eb3e2e3d438ec090d329ba4326e7a886c8e510151";
+  };
   libctb = {
     version = "0.16-r3";
     filename = "libctb-0.16-r3.apk";
@@ -3804,6 +7816,64 @@
     ];
     provides = [ "libctb-any" ];
     sha256 = "4785597b06ace73dd7fa30d5439e24eb31ed96fce7b978613bcdff841769083c";
+  };
+  libfreetdm = {
+    version = "2021.08.30~8918ee1c-r3";
+    filename = "libfreetdm-2021.08.30~8918ee1c-r3.apk";
+    depends = [ "libc" ];
+    provides = [ "libfreetdm-any" ];
+    sha256 = "3521ab326314fc8180ec5a96978bd875c0422a32a08c941198d208225c4f45e1";
+  };
+  libfreetdm-ftmod-analog = {
+    version = "2021.08.30~8918ee1c-r3";
+    filename = "libfreetdm-ftmod-analog-2021.08.30~8918ee1c-r3.apk";
+    depends = [
+      "libc"
+      "libfreetdm"
+    ];
+    provides = [ "libfreetdm-ftmod-analog-any" ];
+    sha256 = "f833821908bfd714b32759feaaf9323d66e24820f95430ff00439347359d0f51";
+  };
+  libfreetdm-ftmod-analog-em = {
+    version = "2021.08.30~8918ee1c-r3";
+    filename = "libfreetdm-ftmod-analog-em-2021.08.30~8918ee1c-r3.apk";
+    depends = [
+      "libc"
+      "libfreetdm"
+    ];
+    provides = [ "libfreetdm-ftmod-analog-em-any" ];
+    sha256 = "39cb4d23402a52467615957159e2a54dbc29d7d9199bf768a3e4830f143cbc95";
+  };
+  libfreetdm-ftmod-libpri = {
+    version = "2021.08.30~8918ee1c-r3";
+    filename = "libfreetdm-ftmod-libpri-2021.08.30~8918ee1c-r3.apk";
+    depends = [
+      "libc"
+      "libfreetdm"
+      "libpri"
+    ];
+    provides = [ "libfreetdm-ftmod-libpri-any" ];
+    sha256 = "6829abbef088a7da2f834d7f205db2827445b77050045bbde2f1879bebc0f91b";
+  };
+  libfreetdm-ftmod-skel = {
+    version = "2021.08.30~8918ee1c-r3";
+    filename = "libfreetdm-ftmod-skel-2021.08.30~8918ee1c-r3.apk";
+    depends = [
+      "libc"
+      "libfreetdm"
+    ];
+    provides = [ "libfreetdm-ftmod-skel-any" ];
+    sha256 = "1631c718787c8634d0c3e7f9ecc7e7134c8ad10dcab71dbfe4ec387d941b88d7";
+  };
+  libfreetdm-ftmod-zt = {
+    version = "2021.08.30~8918ee1c-r3";
+    filename = "libfreetdm-ftmod-zt-2021.08.30~8918ee1c-r3.apk";
+    depends = [
+      "libc"
+      "libfreetdm"
+    ];
+    provides = [ "libfreetdm-ftmod-zt-any" ];
+    sha256 = "c1467e82cb1d3cd53aed571bca740531f5c1bad7e8324750ae025cfb6a191ce3";
   };
   libiksemel = {
     version = "1.4-r2";
@@ -4093,7 +8163,7 @@
       "libsrtp2-1"
     ];
     provides = [ "rtpproxy-any" ];
-    sha256 = "3700ac9633530681ee188464f567db829e1031fd1fc57f07e4b1cb44519030a8";
+    sha256 = "4cc48b24b2ba95bb86a3c247f2545ca5ae864c60c614b30f87959411f176fbff";
   };
   rtpproxy-mod-acct-csv = {
     version = "2025.11.04~4909e7b7-r1";
@@ -4103,7 +8173,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-csv-any" ];
-    sha256 = "63374e465a038ad0eeda9f4b82fa4c67da99b9658a74fd73ec1c7673cb9cd66a";
+    sha256 = "229a6c64d53c5a82be0bfaf2541e294c862076501619b796fc393ff1fe577dca";
   };
   rtpproxy-mod-acct-rtcp-hep = {
     version = "2025.11.04~4909e7b7-r1";
@@ -4113,7 +8183,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-rtcp-hep-any" ];
-    sha256 = "9d0eed047c81ef2481329ac79f4ec1bf5bda11b815f7068449950761ed13882a";
+    sha256 = "df512872d9666eb105356d50cae61b9be1f21e4d555d511a0f6dbc54cd5532bb";
   };
   rtpproxy-util-extractaudio = {
     version = "2025.11.04~4909e7b7-r1";

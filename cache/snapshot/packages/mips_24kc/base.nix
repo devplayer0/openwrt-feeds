@@ -1483,7 +1483,7 @@
       "eapol-test"
       "eapol-test-mbedtls-any"
     ];
-    sha256 = "6e9deea5a565d3be3c2e3292e5f1e5f3c8cc459dfc9b1071afa7383b7919db66";
+    sha256 = "ff400855305d36ab14ca69b2c149f00c59c76778481d170a7b06a1973b2e0ecc";
   };
   eapol-test-openssl = {
     version = "2026.08.07~831364bf-r2";
@@ -1508,7 +1508,7 @@
       "eapol-test"
       "eapol-test-openssl-any"
     ];
-    sha256 = "ac48f9baaadda25dbf0ea2036c21dc03d039ed4371142876156e4bec319fa297";
+    sha256 = "6acd3cf8b107402ea74a6d9b8d7f5de15ae057f0f4141e9c31592cb93a77c18f";
   };
   eapol-test-wolfssl = {
     version = "2026.08.07~831364bf-r2";
@@ -1532,7 +1532,7 @@
       "eapol-test"
       "eapol-test-wolfssl-any"
     ];
-    sha256 = "d7af568397c98ea736e6aecab3483eb511a88f4e450841dee994225e924d127b";
+    sha256 = "cafbe059bda87e4472bfe250baa0639acbee98a273b1cf0d255272723a3e1649";
   };
   ebtables-legacy = {
     version = "2018.06.27~48cff25d-r2";
@@ -1901,7 +1901,7 @@
       "ucode-mod-uloop"
     ];
     provides = [ "hostapd-any" ];
-    sha256 = "a3f168819314db3f2d8a7919c4521676268f0978e53ca13055a165f98932ed81";
+    sha256 = "bb1418089b7b5716af1df5d0528861e75ecb603d40c2954a6a7dc304660d54f5";
   };
   hostapd-basic = {
     version = "2026.08.07~831364bf-r2";
@@ -1925,7 +1925,7 @@
       "hostapd"
       "hostapd-basic-any"
     ];
-    sha256 = "e01d6a221d44f5eca0b413a06a6728ab31af4b074fb0759e0eceaa92eb782cd1";
+    sha256 = "d0756be004a5c58635940c814b6bdfa4236e19ab29a6213ab8703d71a198b1bc";
   };
   hostapd-basic-mbedtls = {
     version = "2026.08.07~831364bf-r2";
@@ -1950,7 +1950,7 @@
       "hostapd"
       "hostapd-basic-mbedtls-any"
     ];
-    sha256 = "8edcc90dd22b97bb9dd2dc7d75e694ce2922070576077e93779b87f37f06a51d";
+    sha256 = "0fd61e30b2e7ea2aba3c768ecf7d0ec975290193fef17c62b80ed5a4e1abfbb3";
   };
   hostapd-basic-openssl = {
     version = "2026.08.07~831364bf-r2";
@@ -1975,7 +1975,7 @@
       "hostapd"
       "hostapd-basic-openssl-any"
     ];
-    sha256 = "4cfa540f75ce6e901f4a3225bba0fb8cbf85655e2e068c5d81ee13746fe672f7";
+    sha256 = "792e00be4593c6344bc6d6a4306ec6de9bba08494b158bc903a3f38b120195e9";
   };
   hostapd-basic-wolfssl = {
     version = "2026.08.07~831364bf-r2";
@@ -2000,7 +2000,7 @@
       "hostapd"
       "hostapd-basic-wolfssl-any"
     ];
-    sha256 = "c285d348e6390e71c0093b8c64b02fd7ee2273d41b74a5783c299be075e40948";
+    sha256 = "e93d66457ac22be76a4f2429897debd434c505490d15bb9a374237d939faf91f";
   };
   hostapd-common = {
     version = "2026.08.07~831364bf-r2";
@@ -2032,7 +2032,7 @@
       "hostapd"
       "hostapd-mbedtls-any"
     ];
-    sha256 = "0184c1f8525c53daf4e437e778e8da3129855954d5ab449919285e5d31ef09ec";
+    sha256 = "90893cbab5713bfd03b52bac9cc7c61f89dacd5d52519d08d4099284c8d1ce3c";
   };
   hostapd-mini = {
     version = "2026.08.07~831364bf-r2";
@@ -2056,7 +2056,7 @@
       "hostapd"
       "hostapd-mini-any"
     ];
-    sha256 = "30992c216c1b668574ecd6aadf4ddb90e903a2f1d8a2c85bee706f3c69d8a5d0";
+    sha256 = "231f9e3baaf7de5dcc3a3fbc4df12d9211744a0558313c24c18fe007933a6635";
   };
   hostapd-openssl = {
     version = "2026.08.07~831364bf-r2";
@@ -2082,7 +2082,7 @@
       "hostapd"
       "hostapd-openssl-any"
     ];
-    sha256 = "2a8cfcb2ec7873a525effcfda127c8228a883b5cf1b703694fe2407131be226f";
+    sha256 = "038a68504078355bb92b9abeeea4f573ad554828e0b2e7ffd1801f35de66e3ae";
   };
   hostapd-utils = {
     version = "2026.08.07~831364bf-r2";
@@ -2114,7 +2114,7 @@
       "hostapd"
       "hostapd-wolfssl-any"
     ];
-    sha256 = "4ee9d0334d5f04b7c8ed7f1b4421aa694550ffd8fa0f73c9ba333ac37c9c8c1b";
+    sha256 = "e5973416e7c5678bc1b86d619e3235d302dc5e0a62f3642406a2d6d754ec191a";
   };
   hwclock = {
     version = "2.42.2-r1";
@@ -2597,7 +2597,7 @@
       "libasm"
       "libasm-any"
     ];
-    sha256 = "a37acac1c13e46357bdf58ec10c8a581666910da17bb694502294ad409ce2a23";
+    sha256 = "cc2ec83930d014f5c456a4a9f9d0419f38e7124b09152652ee17bf98c6c2be1c";
   };
   libaudit = {
     version = "3.1.5-r1";
@@ -2749,7 +2749,7 @@
       "libdw"
       "libdw-any"
     ];
-    sha256 = "1465c8b7d82438322f7bb627359f9f74a55f98a790a26ddb79221e32c576450a";
+    sha256 = "d46c0dde12af71252e7ecd85ffb9e7d2aaf6f34d2e9aa7bb450cd6f7de929cb2";
   };
   libe2p2 = {
     version = "1.47.4-r1";
@@ -2775,7 +2775,7 @@
       "libelf"
       "libelf-any"
     ];
-    sha256 = "ec9ea84cfabcd1903ea481b67b7cd92bf74e47a3c0436cab27b183791cd126ea";
+    sha256 = "ee1211922af3c66a653437098cf1ede58a82b30a8bb130241fed89418c5ac050";
   };
   libertas-sdio-firmware = {
     version = "20260810-r1";
@@ -3122,7 +3122,7 @@
       "zlib"
     ];
     provides = [ "libncurses-dev-any" ];
-    sha256 = "1c5aa1d09e1e84bc5261c9d6ebfbb9e1693f50ee8683ea7646047b8da48b7183";
+    sha256 = "a51cddb116b1a5c3a13392da98fe2740296451401c4d1b9fae10972f37f1bc46";
   };
   libncurses6 = {
     version = "6.6.20260801-r1";
@@ -3365,7 +3365,7 @@
       "libopenssl"
       "libopenssl-any"
     ];
-    sha256 = "a04681a89191918de1cea04deaa5890ba4a3851989e7f775ef97eaef197f5533";
+    sha256 = "2e5d8d3fdee2fcf0b47b3c66c6de88917b936882bebce420c7b7cde4ee5925b5";
   };
   libpcap1 = {
     version = "1.10.6-r1";
@@ -7036,7 +7036,7 @@
       "librt"
     ];
     provides = [ "valgrind-any" ];
-    sha256 = "86fb2b0bb74f5f29692de5606dd2d6c8d6f7e9333b04d98b9124a532a2691f18";
+    sha256 = "6009c7241c08b43dd7a7d50b7741d0024dd2fd9250a263ed3fc176b32586acc5";
   };
   valgrind-cachegrind = {
     version = "3.26.0-r1";
@@ -7046,7 +7046,7 @@
       "valgrind"
     ];
     provides = [ "valgrind-cachegrind-any" ];
-    sha256 = "3936fc9b63398712f89d58468ffbd584f05e21eab4ab829fe3d286b8e9da4680";
+    sha256 = "3360570040a9263821556fd8670562cf76393209f71780a45c8df91c3c7266a4";
   };
   valgrind-callgrind = {
     version = "3.26.0-r1";
@@ -7056,7 +7056,7 @@
       "valgrind"
     ];
     provides = [ "valgrind-callgrind-any" ];
-    sha256 = "fd79d8b78fcfd975e98667798cec0d0a1a4359eac1a9c8ec53121c844b4560b4";
+    sha256 = "b44ea787e81b371ca343bec3ac87717ee3a466671d524bde3f69d6f664b44dc7";
   };
   valgrind-drd = {
     version = "3.26.0-r1";
@@ -7066,7 +7066,7 @@
       "valgrind"
     ];
     provides = [ "valgrind-drd-any" ];
-    sha256 = "b489452d9180240736501ea01fdbc852729f1830bca86793f6b61d65003e7b1a";
+    sha256 = "5628857d10b2f1fdd368ebc0cba962b46a7956ca704867205d8e0d3855b3b8d8";
   };
   valgrind-helgrind = {
     version = "3.26.0-r1";
@@ -7076,7 +7076,7 @@
       "valgrind"
     ];
     provides = [ "valgrind-helgrind-any" ];
-    sha256 = "8cbeef4402f4cf3df894c65255679e5ec3505d74ab4f542f19ca64c3e85cc0af";
+    sha256 = "febf8eee19665a197b62ad45b64fa1700ea51695c33b20e9048d1470cdf69fe6";
   };
   valgrind-massif = {
     version = "3.26.0-r1";
@@ -7086,7 +7086,7 @@
       "valgrind"
     ];
     provides = [ "valgrind-massif-any" ];
-    sha256 = "b383b590051a70777bbf3927ecfb5308214fe62da31e920dc052014478bfe57c";
+    sha256 = "b688f51775e25c9fb016d1cc3197bdeccac63b4ce6175ad38bacaaa70e7bef4f";
   };
   valgrind-vgdb = {
     version = "3.26.0-r1";
@@ -7096,7 +7096,7 @@
       "valgrind"
     ];
     provides = [ "valgrind-vgdb-any" ];
-    sha256 = "2587ccf6d117348d1cecf0f89c3ee288e0fad662b1f9f56d4ffac80308826844";
+    sha256 = "c1eee7b3f23c5646fc5bd399357f55ea6944ceb4a24b46e79c0ff8c0169f8609";
   };
   vti = {
     version = "5";
@@ -7167,7 +7167,7 @@
       "ucode-mod-uci"
     ];
     provides = [ "wifi-scripts-any" ];
-    sha256 = "c0dbfad80842900deda146928ce3ef3ecc74b4e43526242e35596c055849229d";
+    sha256 = "2cb42a4b00f4258ed49bb485b436007c5b96f449975c4b2045494a8ecd4636bc";
   };
   wil6210-firmware = {
     version = "20260810-r1";
@@ -7251,7 +7251,7 @@
       "ucode-mod-uloop"
     ];
     provides = [ "wpa-supplicant-any" ];
-    sha256 = "92a1a3a3a922defb64e5c218e5fb07e610183a3db18d82b72e80cbe425c55024";
+    sha256 = "efd63e5aab00e015ae7e85aa5e29b3e8a2ee4b6ffe5d9718aae26da8eafc0f74";
   };
   wpa-supplicant-basic = {
     version = "2026.08.07~831364bf-r2";
@@ -7275,7 +7275,7 @@
       "wpa-supplicant"
       "wpa-supplicant-basic-any"
     ];
-    sha256 = "708dc6851878a4e24234e24cefa2b41a4164b3a5ec6feb1856ffa13c738d0c5d";
+    sha256 = "585574c20e5378d0adf9c841cafb7bc8f5edd294185a4831bcb05c3d85c2fd1e";
   };
   wpa-supplicant-mbedtls = {
     version = "2026.08.07~831364bf-r2";
@@ -7300,7 +7300,7 @@
       "wpa-supplicant"
       "wpa-supplicant-mbedtls-any"
     ];
-    sha256 = "12c46e921dc44fb9c9e7a68acbb56d1f0e07d6f77221aadc5384cae61aeeb1d8";
+    sha256 = "bc3c23e1aa8a559b381f47982cf00b4027dc9d09ca87a07d8b0ac85b32a07796";
   };
   wpa-supplicant-mesh-mbedtls = {
     version = "2026.08.07~831364bf-r2";
@@ -7326,7 +7326,7 @@
       "wpa-supplicant-mesh"
       "wpa-supplicant-mesh-mbedtls-any"
     ];
-    sha256 = "6be471c9efdd9c935680400b74d856efe587f827dc389173d197188b75c17993";
+    sha256 = "217fa77a3d289e751d293a3f152a5a487678874d4596a269dd1acb7a49c0d0a8";
   };
   wpa-supplicant-mesh-openssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7353,7 +7353,7 @@
       "wpa-supplicant-mesh"
       "wpa-supplicant-mesh-openssl-any"
     ];
-    sha256 = "c9031b5d782a8bd5c7e89f4af70c47929079b6b26c6ecd9ac336eb0b3a750f66";
+    sha256 = "238474ead26e22560c7834f18034bd7a862d3022d89f0e59f0a8b4c1adf0a21d";
   };
   wpa-supplicant-mesh-wolfssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7379,7 +7379,7 @@
       "wpa-supplicant-mesh"
       "wpa-supplicant-mesh-wolfssl-any"
     ];
-    sha256 = "dcaba0c6fec2b9502eab1c5140fa76f554bfd34827749f8efd2f2e09ae483c2c";
+    sha256 = "fa0068b14578dbeb3577d608454da786694de9293602923acc2d996a0e0c709d";
   };
   wpa-supplicant-mini = {
     version = "2026.08.07~831364bf-r2";
@@ -7403,7 +7403,7 @@
       "wpa-supplicant"
       "wpa-supplicant-mini-any"
     ];
-    sha256 = "a7383144db55794e7fad9bdc393d0ccf4a3ce5bf686b895eb2e33e43d5976ab8";
+    sha256 = "a610bc4fd94a0da953824bcd32f7742755e081ddbbdbd172e470408a665b629d";
   };
   wpa-supplicant-openssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7429,7 +7429,7 @@
       "wpa-supplicant"
       "wpa-supplicant-openssl-any"
     ];
-    sha256 = "2c634155bab8477f52262523fae375b522644ef3bab070bb72b115e6a86bacee";
+    sha256 = "0fd3855071ea856014c74ca0ebed8f673be8827d06744aa1de31568bd3bd966f";
   };
   wpa-supplicant-p2p = {
     version = "2026.08.07~831364bf-r2";
@@ -7453,7 +7453,7 @@
       "wpa-supplicant"
       "wpa-supplicant-p2p-any"
     ];
-    sha256 = "b7d02482a6f9c1b361837cfa9f6abc9a8f01a08adc3d6597d101c46f63e068db";
+    sha256 = "ee8bb914af0d697b001566a9214f89d9a53d167f017c84cf913bc053e41d7465";
   };
   wpa-supplicant-wolfssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7478,7 +7478,7 @@
       "wpa-supplicant"
       "wpa-supplicant-wolfssl-any"
     ];
-    sha256 = "ce6bd0fcbb21e3c31a1a1af760975303963a076c6ad5b5329f0b960aaaee6de0";
+    sha256 = "68d70405f4d851af823836a89c30d241d9e19871505aada08655be550ee76640";
   };
   wpad = {
     version = "2026.08.07~831364bf-r2";
@@ -7503,7 +7503,7 @@
       "wpa-supplicant"
       "wpad-any"
     ];
-    sha256 = "8cdb0ba34697c0be04c5ce61aa5f54f9cff47c1183e957288d162d3750bac852";
+    sha256 = "79fd1ccab70404469e0189c813b58029acf706dc0ec52a5d2f4bb3278481db0e";
   };
   wpad-basic = {
     version = "2026.08.07~831364bf-r2";
@@ -7528,7 +7528,7 @@
       "wpa-supplicant"
       "wpad-basic-any"
     ];
-    sha256 = "dfd1c6c3a6f32401d399ebfeb4ce72e3282311428cdcccdb598cc5847eefffb4";
+    sha256 = "24d8e483c2373d98f14cab438c15cac4a46e5caa132d21b46fd314cb1c5ed4ee";
   };
   wpad-basic-mbedtls = {
     version = "2026.08.07~831364bf-r2";
@@ -7554,7 +7554,7 @@
       "wpa-supplicant"
       "wpad-basic-mbedtls-any"
     ];
-    sha256 = "431a4d1f7f6c1478212fb53880cb373ef16c80879b8e62e5eac25a5689f10a2a";
+    sha256 = "6c0159401c4f329da7bd8bcc337f5080351e1d97004de932c00236bbb68911c4";
   };
   wpad-basic-openssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7581,7 +7581,7 @@
       "wpa-supplicant"
       "wpad-basic-openssl-any"
     ];
-    sha256 = "7711d7aed19e2bff98bffd70026b89787ffa99851a20351f121724d51e793de5";
+    sha256 = "3f4ef5c8c88148535443fe6e4d36b4faf63ba1f38c869979601742991ef9f52a";
   };
   wpad-basic-wolfssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7607,7 +7607,7 @@
       "wpa-supplicant"
       "wpad-basic-wolfssl-any"
     ];
-    sha256 = "5786dbf402c3996c68dec6168df0d4a391fe9cbbd4fe018afc4b3ac49ce193c0";
+    sha256 = "7b91ab32c84be8aed0dd2633209f4a7c3663bf1174ddc6dd7386a02b57a1e31c";
   };
   wpad-mbedtls = {
     version = "2026.08.07~831364bf-r2";
@@ -7633,7 +7633,7 @@
       "wpa-supplicant"
       "wpad-mbedtls-any"
     ];
-    sha256 = "c33616f20b84a550463a8aff196e7239b14876d2631dd27dd44dd40a3a2cde41";
+    sha256 = "378049a629508d21d807efbdafa5c4e4133a11dedcb80a0be66409b5666c9650";
   };
   wpad-mesh-mbedtls = {
     version = "2026.08.07~831364bf-r2";
@@ -7661,7 +7661,7 @@
       "wpad-mesh"
       "wpad-mesh-mbedtls-any"
     ];
-    sha256 = "f9bff4df272c02ad450429a073f792d21dbb2a41fa995915b6b84896972345e8";
+    sha256 = "3734aa023dfc619c70260a2a62fe14131bb63c517ef4718f6809d7695bc172af";
   };
   wpad-mesh-openssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7690,7 +7690,7 @@
       "wpad-mesh"
       "wpad-mesh-openssl-any"
     ];
-    sha256 = "3a857a2013bb5cd620c79d1904d354805a0e9269604fcc1244ce86c4382e1c07";
+    sha256 = "d42a1e1d4c1b7a35dda0bc22dfd696cef4f93f189b2af91607b47bec0a63a3cb";
   };
   wpad-mesh-wolfssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7718,7 +7718,7 @@
       "wpad-mesh"
       "wpad-mesh-wolfssl-any"
     ];
-    sha256 = "d2a71fc08f608586768d910aa3145d131a8b42431b8a86202527f22ce683a761";
+    sha256 = "3ce508417529c7c3364be6d0392b4f664d98c4a0102d3b4a3d01fd4d262e7e95";
   };
   wpad-mini = {
     version = "2026.08.07~831364bf-r2";
@@ -7743,7 +7743,7 @@
       "wpa-supplicant"
       "wpad-mini-any"
     ];
-    sha256 = "4c18efb44fa710013b1ace1c772bf9b12797be4dc2fe8260bf4673ad802a91e4";
+    sha256 = "035eabaa3fdeddd1bf106805ec675906e98dfb72b3374b8fca19454dea145818";
   };
   wpad-openssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7770,7 +7770,7 @@
       "wpa-supplicant"
       "wpad-openssl-any"
     ];
-    sha256 = "33b138a8d9f7d5f46282f8f71092bae0ce55b080c045e5c251053eabbe0faf9f";
+    sha256 = "b8f6a66cd7e81d37ab713b8a132f0312d3edcc0286ec941f099269dc8f7788e3";
   };
   wpad-wolfssl = {
     version = "2026.08.07~831364bf-r2";
@@ -7796,7 +7796,7 @@
       "wpa-supplicant"
       "wpad-wolfssl-any"
     ];
-    sha256 = "4198a547e43ca383f30626b2694d4098ea09ac45ed3dbabab0eaf0bfbf04bbb0";
+    sha256 = "8540b7653066d428c25de9de30bdf9e10e2495b78a43d2d182f62706e99c5ab9";
   };
   wpan-tools = {
     version = "0.10-r1";
@@ -7871,7 +7871,7 @@
       "zlib"
     ];
     provides = [ "zlib-dev-any" ];
-    sha256 = "bde1da267da3e67e56c6b39f103f92ca1d77c1dbe26edca5f2742c9fcc50d2ba";
+    sha256 = "3a9e0a3a219f355ec7c10f7134dbbeee8a70db6871a18bb35a183a01e686feaa";
   };
   zram-swap = {
     version = "32";
