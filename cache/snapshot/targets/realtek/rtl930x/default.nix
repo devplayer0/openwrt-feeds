@@ -2,16 +2,16 @@
 {
   baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/";
   sha256sums = {
-    hash = "sha256-mspbzbViDE7N+uaGj5gFG1cLIIi+rFlVnQNBml6/pgE=";
+    hash = "sha256-kayN9/rYgbF1R3aCNp+Z2PmF4ubzo7lq/RAM+zMOZBs=";
     name = "realtek_rtl930x-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/sha256sums";
   };
   imagebuilder = {
-    sha256 = "b9d44f17cfabb74ffd0e5b0ffac90432829a4919c9afbda2075f9d5f7c3c59c6";
+    sha256 = "7341b23f81637915ca41f7b4cc3d0e17ac0993106fa793b60250b3dcee216d78";
     filename = "openwrt-imagebuilder-realtek-rtl930x.Linux-x86_64.tar.zst";
   };
   profiles.sourceInfo = {
-    hash = "sha256-lj2vhvFqDOr0vOoPEL6Tuh+YHXLtZRxeDW5z8Mp3hB4=";
+    hash = "sha256-lxSOxSi657K0SlkYMXxkCz1C9HkTuguilqJm97G63w4=";
     name = "realtek_rtl930x-profiles.json";
     url = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/profiles.json";
   };
@@ -19,8 +19,8 @@
     arch_packages = "mips_24kc";
     linux_kernel = {
       release = "1";
-      vermagic = "212c46a4916d07d3327429c92631ba1e";
-      version = "6.18.44";
+      vermagic = "1ce271a6016e955ab65061df37373b14";
+      version = "6.18.64";
     };
     default_packages = [
       "apk-mbedtls"
@@ -45,27 +45,29 @@
       "urandom-seed"
       "urngd"
     ];
-    kmods_target = "6.18.44-1-212c46a4916d07d3327429c92631ba1e";
+    kmods_target = "6.18.64-1-1ce271a6016e955ab65061df37373b14";
     profiles = {
       d-link_dgs-1250-28x = {
         device_packages = [ "kmod-hwmon-lm75" ];
       };
+      draytek_g2282x = {
+        device_packages = [ "kmod-hwmon-adt7475" ];
+      };
+      goodtop_gt-swtxg8fm = {
+        device_packages = [ ];
+      };
       hasivo_f1100w-4sx-4xgt = {
         device_packages = [
-          "kmod-hasivo-mcu-sensor"
-          "kmod-hasivo-mcu-wdt"
-          "kmod-mfd-hasivo-stc8"
           "kmod-phy-realtek"
           "rtl826x-firmware"
+          "uboot-envtools"
         ];
       };
       hasivo_f1100w-4sx-4xgt-512mb = {
         device_packages = [
-          "kmod-hasivo-mcu-sensor"
-          "kmod-hasivo-mcu-wdt"
-          "kmod-mfd-hasivo-stc8"
           "kmod-phy-realtek"
           "rtl826x-firmware"
+          "uboot-envtools"
         ];
       };
       hasivo_f1100wp-4sx-4xgt = {
@@ -90,6 +92,15 @@
       };
       hasivo_s1100w-8xgt-se = {
         device_packages = [ "rtl826x-firmware" ];
+      };
+      hasivo_s1100wp-8gt-2s-plus = {
+        device_packages = [
+          "kmod-pse-hasivo-hs104"
+          "kmod-mfd-hasivo-stc8"
+          "kmod-hasivo-mcu-wdt"
+          "kmod-rtc-pcf8563"
+          "uboot-envtools"
+        ];
       };
       hasivo_s1100wp-8gt-se = {
         device_packages = [
@@ -116,7 +127,31 @@
           "kmod-mfd-hasivo-stc8"
         ];
       };
+      horaco_zx-sw82ts-l2p = {
+        device_packages = [
+          "kmod-block2mtd"
+          "kmod-hasivo-mcu-sensor"
+          "kmod-hasivo-mcu-wdt"
+          "kmod-loop"
+          "kmod-mfd-hasivo-stc8"
+          "kmod-pse-hasivo-hs104"
+          "kmod-rtc-pcf8563"
+          "losetup"
+        ];
+      };
       horaco_zx-swtgw2c8f = {
+        device_packages = [ ];
+      };
+      keeplink_kp-9000-8xm = {
+        device_packages = [ ];
+      };
+      lianguo_lg-swtgw3c8f = {
+        device_packages = [ ];
+      };
+      lianguo_lg510s-4t2xs = {
+        device_packages = [ "rtl826x-firmware" ];
+      };
+      mokerlink_2g080gm = {
         device_packages = [ ];
       };
       nicgiga_s100-0800s-m = {
@@ -137,11 +172,20 @@
           "rtl826x-firmware"
         ];
       };
+      sirivision_sr-st3808f = {
+        device_packages = [ ];
+      };
       tplink_tl-st1008f-v2 = {
         device_packages = [ "kmod-gpio-pca953x" ];
       };
       ubnt_usw-aggregation = {
         device_packages = [ ];
+      };
+      ubnt_usw-pro-max-24-poe = {
+        device_packages = [
+          "kmod-hwmon-adt7475"
+          "kmod-pse-realtek-mcu-i2c"
+        ];
       };
       vimin_vm-s100-0800ms = {
         device_packages = [ ];
@@ -203,10 +247,10 @@
       };
     };
   };
-  kmods."6.18.44-1-212c46a4916d07d3327429c92631ba1e" = {
-    baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/kmods/6.18.44-1-212c46a4916d07d3327429c92631ba1e/";
+  kmods."6.18.64-1-1ce271a6016e955ab65061df37373b14" = {
+    baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/kmods/6.18.64-1-1ce271a6016e955ab65061df37373b14/";
     sourceInfo = {
-      hash = "sha256-QCYh22aaILCF3ykuaw3jSwnsJAmjRVKiVy3MNhaG4k0=";
+      hash = "sha256-BDxTVQ6jFLEhrazk8eWH46NY78A/DPsQ4SBRDeD7HS4=";
       name = "kmods-realtek_rtl930x-packages.adb";
       url = "file://${../../../indexes/kmods-realtek_rtl930x-packages.adb}";
     };
@@ -219,7 +263,7 @@
   corePackages = {
     baseUrl = "https://downloads.openwrt.org/snapshots/targets/realtek/rtl930x/packages/";
     sourceInfo = {
-      hash = "sha256-dxG4JmO51RQtacEw5RwV4UPCIMiPyqmJLEKXpgTnjak=";
+      hash = "sha256-OVMJmyCvtoFxliVVkMWxfdPRTFRRvF4uuAKDKiIsrwg=";
       name = "realtek_rtl930x-packages.adb";
       url = "file://${../../../indexes/realtek_rtl930x-packages.adb}";
     };

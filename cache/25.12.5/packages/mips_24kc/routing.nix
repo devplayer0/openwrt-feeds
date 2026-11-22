@@ -11,15 +11,15 @@
     sha256 = "c3e39057560e52373fb24a3c3b503842aa256c89d358b5a2c4e9d701df18b9a3";
   };
   alfred = {
-    version = "2025.4-r3";
-    filename = "alfred-2025.4-r3.apk";
+    version = "2025.4-r4";
+    filename = "alfred-2025.4-r4.apk";
     depends = [
       "libc"
       "libnl-tiny1"
       "librt"
     ];
     provides = [ "alfred-any" ];
-    sha256 = "28bfc5ed115d884a66627156465b5d39ce50f6363f936c6b52e480456001c83a";
+    sha256 = "2a652dbd9d19b1b6d89bf27b910a628a775298094ecdea55a0dcb4eb4def8c20";
   };
   babel-pinger = {
     version = "0.1-r1";
@@ -32,19 +32,19 @@
     sha256 = "caadd993780538abc4665bc1d2f9e4569c2d2e0135a3cfe413a0270e1bac86eb";
   };
   babeld = {
-    version = "1.13.1-r2";
-    filename = "babeld-1.13.1-r2.apk";
+    version = "1.13.1-r3";
+    filename = "babeld-1.13.1-r3.apk";
     depends = [
       "libc"
       "libubox20260213"
       "libubus20251202"
     ];
     provides = [ "babeld-any" ];
-    sha256 = "41490e22ce13521863e916bbd66ccdd3a3b6e1926eebbc8fb891d4ade1dfefd5";
+    sha256 = "f4f383d7832bc869ce17f106cc5a46393818f068103467e5d0caae43c5b8b7b6";
   };
   batctl-default = {
-    version = "2025.4-r2";
-    filename = "batctl-default-2025.4-r2.apk";
+    version = "2025.4-r4";
+    filename = "batctl-default-2025.4-r4.apk";
     depends = [
       "libc"
       "libnl-tiny1"
@@ -54,11 +54,11 @@
       "batctl"
       "batctl-default-any"
     ];
-    sha256 = "cefe4a4af68c9b9c893cbecc10ea3e3e8253638394ffee133ecb55ea0f345c3b";
+    sha256 = "d76284ad41f84a60fc18ada160b9344f6007bcaeb250a96254792c0a73ac362b";
   };
   batctl-full = {
-    version = "2025.4-r2";
-    filename = "batctl-full-2025.4-r2.apk";
+    version = "2025.4-r4";
+    filename = "batctl-full-2025.4-r4.apk";
     depends = [
       "libc"
       "libnl-tiny1"
@@ -68,11 +68,11 @@
       "batctl"
       "batctl-full-any"
     ];
-    sha256 = "b7a9b955b04b8ca5c82d34a6d06ac4548b21ea524a08794237815a8caa928780";
+    sha256 = "22923db041b5594e107fd332f71d8718ec554ef9c34552ebf09a9f2a7cb8c1b9";
   };
   batctl-tiny = {
-    version = "2025.4-r2";
-    filename = "batctl-tiny-2025.4-r2.apk";
+    version = "2025.4-r4";
+    filename = "batctl-tiny-2025.4-r4.apk";
     depends = [
       "libc"
       "libnl-tiny1"
@@ -82,7 +82,7 @@
       "batctl"
       "batctl-tiny-any"
     ];
-    sha256 = "7a4c5a67df483924a752e1929fadc7c8d87d1e83ffb41db785d9f3efa85cb4e2";
+    sha256 = "b2baf09ef261589b38a271dd24699edf57ab19cd06c8492d4843ea88202ddec2";
   };
   batmand = {
     version = "2022.12.31~2f62b17d-r2";
@@ -250,8 +250,8 @@
     sha256 = "1c2b8ea97c75d7e91eb48c7e6bf60ba8d43fc744157fd415193fbb7ea73a8a78";
   };
   cjdns = {
-    version = "21.1-r6";
-    filename = "cjdns-21.1-r6.apk";
+    version = "21.1-r7";
+    filename = "cjdns-21.1-r7.apk";
     depends = [
       "dkjson"
       "kmod-tun"
@@ -265,18 +265,18 @@
       "luasocket"
     ];
     provides = [ "cjdns-any" ];
-    sha256 = "bd7c576cbc2944d5520598aec74e65bf81c188056d0cc5ddf0a768953bd7e738";
+    sha256 = "2e4ed909f0bf8142aa52b6ae700f2e4a6ea991904e0ad45637a8044ba4aa1303";
   };
   cjdns-tests = {
-    version = "21.1-r6";
-    filename = "cjdns-tests-21.1-r6.apk";
+    version = "21.1-r7";
+    filename = "cjdns-tests-21.1-r7.apk";
     depends = [
       "libc"
       "libpthread"
       "librt"
     ];
     provides = [ "cjdns-tests-any" ];
-    sha256 = "96f4b320e45984b0a76e14f915f1fc6f3ff0b909d9b7a2d3f3a7766b819c8980";
+    sha256 = "4e2a943aef355854eb4193ff5d3940c2bcd0809c5c643f0a26e3cd1d436bf9ac";
   };
   luci-app-cjdns = {
     version = "1.3-r9";
@@ -288,14 +288,14 @@
       "luci-compat"
     ];
     provides = [ "luci-app-cjdns-any" ];
-    sha256 = "14b72a613285ee5d4c2cdd5b3af78ad322ec5b9d91d4547b4bfca6bf243fa592";
+    sha256 = "7437af07ce631dd1d2b3cb108ce11f85155eefda41b18b3b4c956d99553752bc";
   };
   mesh11sd = {
-    version = "6.2.1-r1";
-    filename = "mesh11sd-6.2.1-r1.apk";
+    version = "7.3.1-r1";
+    filename = "mesh11sd-7.3.1-r1.apk";
     depends = [ "libc" ];
     provides = [ "mesh11sd-any" ];
-    sha256 = "dcbe51c3b8fa129ec116c0f7f707377c67e1fb495875f1c3df2315df60c7f991";
+    sha256 = "9ec4072d3b7d8af8fdfe0b6813fb683d57ab3b7eb40dbcff18baf7f3509320c6";
   };
   naywatch = {
     version = "1-r8";
@@ -305,7 +305,7 @@
       "owipcalc"
     ];
     provides = [ "naywatch-any" ];
-    sha256 = "17f9716f95f141f599ab532cd21e1398febfefa9609bb4c3c9c74fd572a8e243";
+    sha256 = "962b7be3c5600e6d4d186dde1db59181cc05611bb80cd59cfa3af56dc5257859";
   };
   ndppd = {
     version = "0.2.6-r1";
@@ -318,8 +318,8 @@
     sha256 = "47d2dfbac670666cc2e15e97f236dc59d7cee2d3fa19136da984fe307e549ecb";
   };
   nodogsplash = {
-    version = "5.0.2-r1";
-    filename = "nodogsplash-5.0.2-r1.apk";
+    version = "5.0.2-r2";
+    filename = "nodogsplash-5.0.2-r2.apk";
     depends = [
       "iptables-mod-conntrack-extra"
       "iptables-mod-ipopt"
@@ -330,7 +330,7 @@
       "libpthread"
     ];
     provides = [ "nodogsplash-any" ];
-    sha256 = "5e04defd88bd674b07f980990d5c043967acc457978026c640920cc22b501bed";
+    sha256 = "d9a08a7811e1737e85ff738df7d48e8c7d96532fc4a00c33054901fb296eaca2";
   };
   ohybridproxy = {
     version = "2020.05.22~0dfef1eb-r3";
@@ -344,8 +344,8 @@
     sha256 = "c6afed9adc29b86705a9ecaf4f9e1209cbefad13d7c62e9d84e3f34cd4facbda";
   };
   olsrd = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "ip6tables"
       "iptables"
@@ -354,219 +354,219 @@
       "libubus20251202"
     ];
     provides = [ "olsrd-any" ];
-    sha256 = "644513084620ca397723d2802028a3e6ece867e284eb9345f9151d53860f9c02";
+    sha256 = "54424ba53b6184e17d94879347915117ccc26e51cc98d80f484204be129900f0";
   };
   olsrd-mod-arprefresh = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-arprefresh-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-arprefresh-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-arprefresh-any" ];
-    sha256 = "88d16c162c38cda44d1867d97194106138308224d35b21c9781a1bc3496111bb";
+    sha256 = "97d4e769cfb0cae43741e6768d18955e2ec88f3fa601342efb91097f954044ba";
   };
   olsrd-mod-bmf = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-bmf-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-bmf-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "kmod-tun"
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-bmf-any" ];
-    sha256 = "74a640d6debd0900db6e89653d97524465cadd1e79c7a97570da5b45e357d0b6";
+    sha256 = "2f3d7f8ecc6ad2b5f6615cf7a053fa9de241eab7dba4699e8464bc83b728a831";
   };
   olsrd-mod-dot-draw = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-dot-draw-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-dot-draw-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-dot-draw-any" ];
-    sha256 = "7340c4b3a68d357d11e5862a34c128d60948d2edbadc71cf3ed8167b71383c57";
+    sha256 = "50bf0929ab32149865cfb9f929c96b38d64d30e7253c63a51955b0bda325b934";
   };
   olsrd-mod-dyn-gw = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-dyn-gw-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-dyn-gw-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-dyn-gw-any" ];
-    sha256 = "be99dcc48abbfdc833bf754763bb04b425a486195d3126ccd916c5fc150c502b";
+    sha256 = "ade8213f03212b5efe7e11ee5f2f9af90af6ed9d0d26df1b7db038741c101290";
   };
   olsrd-mod-dyn-gw-plain = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-dyn-gw-plain-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-dyn-gw-plain-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-dyn-gw-plain-any" ];
-    sha256 = "b4006c66aad012aca633eb2b03e775569f6c140b5a86eee0820cb1eea124dad6";
+    sha256 = "1db5b480da82fbedd1086be349fd6514390b14bd43ea3b7cc27976f69c77fb12";
   };
   olsrd-mod-filtergw = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-filtergw-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-filtergw-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-filtergw-any" ];
-    sha256 = "78aadc62ad0c4361c971f258563e25d371de184e4de63fa6a4d52b1bc4fe2bb0";
+    sha256 = "17715b625bfc3cebe7dee61c720a77a097405a885b934254a9e5d88b34d8d49d";
   };
   olsrd-mod-httpinfo = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-httpinfo-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-httpinfo-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-httpinfo-any" ];
-    sha256 = "01421f381399a1d33e818fa482dfe7c2425c261dc104042d304f37e820f98f88";
+    sha256 = "fd6c12c9e9a5d2f0c3698b798ac3cec3b52844e7d8d9de05ab786e2569db3504";
   };
   olsrd-mod-jsoninfo = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-jsoninfo-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-jsoninfo-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-jsoninfo-any" ];
-    sha256 = "3dee612d86d4f1158d90486e0a665e69da5c88faf91f81c9c8a58678af8c20a0";
+    sha256 = "ba03c504f93db2b8830bd7674cae36f130c3cd7e4657c63b00b060f1bf9c9bf8";
   };
   olsrd-mod-mdns = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-mdns-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-mdns-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-mdns-any" ];
-    sha256 = "a10e8183d6f1207926d416b295ed804dff0abeed4d2bf9c92fa038d849bb9295";
+    sha256 = "650baa53ac29f012427c84df3357e66bd396b484ffa4766896fbae93f0a4e39e";
   };
   olsrd-mod-nameservice = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-nameservice-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-nameservice-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-nameservice-any" ];
-    sha256 = "2677f9b370001b3487a7117d249a30929c76e4a39b32c3c7cceb0b16f726a8af";
+    sha256 = "7c2b4f0531ec1ebc30f5bbe098810d6a305753eb62bc5ae36a07ed892b9b5773";
   };
   olsrd-mod-netjson = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-netjson-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-netjson-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-netjson-any" ];
-    sha256 = "58f621791c08897a0d216ca9935c0d6c130ac001c448dd429fe7282c15cd08e0";
+    sha256 = "954c710101b26e46e43e66196c29b1ccc4394232432d6f3240de6658c576b337";
   };
   olsrd-mod-p2pd = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-p2pd-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-p2pd-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-p2pd-any" ];
-    sha256 = "65df2468bc66949282410d3d97d56a791005e5910c23851915092fdf38167ee6";
+    sha256 = "addbf0ec97cc98a7a18ecd0406946d783624e3ed97187dd5125b8850e2049ea0";
   };
   olsrd-mod-pgraph = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-pgraph-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-pgraph-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-pgraph-any" ];
-    sha256 = "1d86510801b4b2b5a7b7b4fa84c5f735a57346b99bcb8f17ca0e0f4233aa5821";
+    sha256 = "7830c713ab95a8158be304948b2e32061587ac97233ca5af195f7dc14db4a051";
   };
   olsrd-mod-pud = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-pud-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-pud-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "libgps31"
       "olsrd"
     ];
     provides = [ "olsrd-mod-pud-any" ];
-    sha256 = "69f3a853bbcdfcd974d2e0da647a0ee738cae00ed86a87264d06b49b4cbddb65";
+    sha256 = "0085d30fc84cf04300655c4ac72c661220b09861b72fb83df55bb91c01031f1e";
   };
   olsrd-mod-quagga = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-quagga-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-quagga-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-quagga-any" ];
-    sha256 = "677bf0ee892e9e61f0c2ebceedc63d6a2f1a07a6a40222a953b26decea0a3cc7";
+    sha256 = "73fba22cf9a9667418b65a145b8ff79f78cb3f28bc483703063fa1c8591e669c";
   };
   olsrd-mod-secure = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-secure-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-secure-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-secure-any" ];
-    sha256 = "50a398206fa7507b70fd232ca646e8239324306efd76abf7e201dd2a017f6307";
+    sha256 = "76589b5bd62ea1d611dab4f2dc9e979eeaa69cc88600d62116bd28a8d236099d";
   };
   olsrd-mod-sgwdynspeed = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-sgwdynspeed-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-sgwdynspeed-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-sgwdynspeed-any" ];
-    sha256 = "10442c31e0c8d75f02a207739bcb35ede48971ce417d595d330411daaaafd861";
+    sha256 = "8309ed973d5f2463e82ade217d19cd32188ed167468cb250a00da80b1cce836c";
   };
   olsrd-mod-txtinfo = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-txtinfo-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-txtinfo-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-txtinfo-any" ];
-    sha256 = "9d4a80fa5624c7f5fa4bf578b98db748d1a9cf9b0948ad21ca0df9c99e18bd06";
+    sha256 = "715094c7556aead5479a09e72a10cbd81229a8e915916a0845cf4b5a31e7c7b9";
   };
   olsrd-mod-watchdog = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-mod-watchdog-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-mod-watchdog-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-mod-watchdog-any" ];
-    sha256 = "f60f6320670fe6ef5ec4cca12ca063375fac4bf9f345905ead1b57975f682a64";
+    sha256 = "894861d0abeda2e938253a8a447ae5d31dbff30906700c7f50e3cbbc30e7fd07";
   };
   olsrd-utils = {
-    version = "2024.06.09~d72be9ad-r2";
-    filename = "olsrd-utils-2024.06.09~d72be9ad-r2.apk";
+    version = "2024.06.09~d72be9ad-r3";
+    filename = "olsrd-utils-2024.06.09~d72be9ad-r3.apk";
     depends = [
       "libc"
       "olsrd"
     ];
     provides = [ "olsrd-utils-any" ];
-    sha256 = "67248850f19435286abb521b3b71be9bdbf35c62eb95567426897f64fbee71d2";
+    sha256 = "f1543fbd24f296092296a784001a814da205ac0f398c7b718ddbc92d165c8534";
   };
   opennds = {
-    version = "10.3.1-r2";
-    filename = "opennds-10.3.1-r2.apk";
+    version = "10.3.1-r3";
+    filename = "opennds-10.3.1-r3.apk";
     depends = [
       "libc"
       "libmicrohttpd-no-ssl"
     ];
     provides = [ "opennds-any" ];
-    sha256 = "fdee48dc98dbebdb2f98f31c33d5ca09796247e1d755725de9a342ad9b72f0c4";
+    sha256 = "c994f97e892325dcb368f819380041bae4e1b36a2e2068e017633b92d3429356";
   };
   pimbd = {
     version = "2018.06.19~dbf4e591-r5";

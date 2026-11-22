@@ -15,7 +15,7 @@
       "zlib"
     ];
     provides = [ "asterisk-any" ];
-    sha256 = "e6368ace3b5b0fa189b00754ecdab0b5e8a8a09dfb3abfab17abac63d34fe7ee";
+    sha256 = "cceb464c6df5857539c1392ee9739d7b21aeeff8618921cc58688f47b14345c1";
   };
   asterisk-app-adsiprog = {
     version = "23.1.0-r1";
@@ -1782,7 +1782,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-version-any" ];
-    sha256 = "6a964865cebbc849a00041889583fcf3130909afe4b093f39bf1e48456c4fcd9";
+    sha256 = "eff54a823aa61db825a7ee42f2263fce213b4b1160854db8f25915ec739e691f";
   };
   asterisk-func-vmcount = {
     version = "23.1.0-r1";
@@ -3735,7 +3735,7 @@
       "libsqlite3-0"
     ];
     provides = [ "coturn-any" ];
-    sha256 = "86cdb4fe530c2e5223df141ac308fd0ccb41bc86666557e7fba62733ac5d0c3d";
+    sha256 = "591a74d2dca81e5c72b7019f0bf6cf393dbf376f582b404183ea8e89be013e92";
   };
   dahdi-cfg = {
     version = "3.4.0-r3";
@@ -4241,7 +4241,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-curl-any" ];
-    sha256 = "63ebaf3bd9908f2282933b4c1149e8c4a8c8a1b1481eab340c422b3957f0e17f";
+    sha256 = "7601fe4c7326a59a855186dd62ebcf859ee1cd3479feb0c990e290d47b27b295";
   };
   freeswitch-mod-dahdi-codec = {
     version = "1.10.12-r3";
@@ -4453,7 +4453,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-format-cdr-any" ];
-    sha256 = "33fd4dea38443d408f70c9ce7f53664fe0f2efaf3e658612f6cd8379945b51e1";
+    sha256 = "faf8c4425af7d994c62f47c02f56dbbb140b036dbaef932b252c687b08962b86";
   };
   freeswitch-mod-freetdm = {
     version = "2021.08.30~8918ee1c-r3";
@@ -4569,7 +4569,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-httapi-any" ];
-    sha256 = "8357259dd9e4812d7f15a47add0e1bb02fd1d846f524a4b86b0699ce5b416447";
+    sha256 = "af95a0d278fb56bb9ac06a960878b48e51553245c74b7fc1828d96f4ff9a7021";
   };
   freeswitch-mod-http-cache = {
     version = "1.10.12-r3";
@@ -4599,7 +4599,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-json-cdr-any" ];
-    sha256 = "5a616e6d53ae979e15db945ac658c89da7202a994f5e2de01ab350ea2d26932a";
+    sha256 = "6f84b1aae927f6fecdbf645e3b5122426552695eec91467872ab8bc1840318fb";
   };
   freeswitch-mod-lcr = {
     version = "1.10.12-r3";
@@ -5190,7 +5190,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-snom-any" ];
-    sha256 = "07045213c8258d019d56ec3849ba5a8e9e49240dfe00c2f9138344c403183fe7";
+    sha256 = "35ee1c6e81bf045cce6017d679b040415ca194c862bf8f71eaeddeceece99287";
   };
   freeswitch-mod-sofia = {
     version = "1.10.12-r3";
@@ -5374,7 +5374,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-xml-cdr-any" ];
-    sha256 = "443dc07c251a97ad06eddfda664d91854910ef5892dbe59b7f758a9d499b91a1";
+    sha256 = "bd20af4dd6a41a450b89d98a7537eb55d89690fb4ef2839b436b29f075fa6ffe";
   };
   freeswitch-mod-xml-curl = {
     version = "1.10.12-r3";
@@ -5384,7 +5384,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-xml-curl-any" ];
-    sha256 = "3b6e9051debbe901cae79692efc55ae1fbdda13e1941b66213f2f80c4a8531b7";
+    sha256 = "6c5e525953b02195c0b408f2af0603589fa983a9a7c50ba29c89712ea3a0f08a";
   };
   freeswitch-mod-xml-ldap = {
     version = "1.10.12-r3";
@@ -5501,7 +5501,7 @@
       "libc"
     ];
     provides = [ "gsm-utils-any" ];
-    sha256 = "7994c4bf8296716ef94b453afbfe590a4e31cf1b795931bd0f13ec96fe849bea";
+    sha256 = "59d2acd8ae1d2e40f0f1f9d323a5f0b1b9f19dfff49962eac570d90d023fb169";
   };
   gsmlib = {
     version = "1.10.20140304-r6";
@@ -7451,7 +7451,7 @@
       "libopenssl3"
     ];
     provides = [ "kamailio-mod-tls-any" ];
-    sha256 = "f418fc60587dc10a2526e262db32d9ca2d9ef7768e454600079c1ed41d536d99";
+    sha256 = "76140bbdc2aa570186904a7b628f1aaa56293ba1f081631178b2e78d6cd7fcec";
   };
   kamailio-mod-tm = {
     version = "6.0.1-r2";
@@ -7929,7 +7929,7 @@
       "libuuid1"
     ];
     provides = [ "libpj-any" ];
-    sha256 = "3c1ea6426d553cd19d54f8fd54e385edfcd2917aeecd6861e4a359e867566084";
+    sha256 = "e935174e6bbc0999fe9204b9dce9d467f127aa8d5296371f1491929fef685547";
   };
   libpjlib-util = {
     version = "2.15.1-r1";
@@ -8183,7 +8183,7 @@
       "zlib"
     ];
     provides = [ "rtpengine-any" ];
-    sha256 = "64a4a18aadd2f1a13a3b305e4c0c4b872e8bd1cb5005b394646dfd66bdbf83a3";
+    sha256 = "1486ef5604fa2ca74d8add68c1653f1fcd6200a473fd680031a19a63e7ee8f73";
   };
   rtpengine-no-transcode = {
     version = "11.5.1.49-r1";
@@ -8208,7 +8208,7 @@
       "zlib"
     ];
     provides = [ "rtpengine-no-transcode-any" ];
-    sha256 = "8e521b932428b876b1024096d34a8bc2ad3813b5341d173014c7904a6a076a83";
+    sha256 = "041ebe92c2d7904bcc35974333418f3b02494183019a84a569e8a5ccbaa818ea";
   };
   rtpengine-recording = {
     version = "11.5.1.49-r1";
@@ -8223,7 +8223,7 @@
       "libopenssl3"
     ];
     provides = [ "rtpengine-recording-any" ];
-    sha256 = "2cd39d6cf50121c65dcf1a8822510732ee1e8d2a8692f16aee5892b5788141d5";
+    sha256 = "3c1fb04fe26252f696b7998cb43872adde0f8cdc7d381be4744f9881730920a4";
   };
   rtpproxy = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8236,7 +8236,7 @@
       "libsrtp2-1"
     ];
     provides = [ "rtpproxy-any" ];
-    sha256 = "0aac75f2dfbca2d411ef91f9edc52be2e80fbb5d9cd073e28c4ebeba9e07aff1";
+    sha256 = "744497dfbb9f93674771b501942a1e9966d1f6391fbcd37207cae05edbfe5613";
   };
   rtpproxy-mod-acct-csv = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8246,7 +8246,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-csv-any" ];
-    sha256 = "05f92bbaad2e473903f71f5a54dfa5376ff26b326489b6c31f1f42044a5f633f";
+    sha256 = "4005dce04eaf87ccab1a685e71cce103001a21d86b3aeffd7e41bb32ac0d9176";
   };
   rtpproxy-mod-acct-rtcp-hep = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8256,7 +8256,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-rtcp-hep-any" ];
-    sha256 = "d9d851f64cfe6c0b457bae0bfd9462a4bb2d9981d3863860dfe53b1f168bc771";
+    sha256 = "55e52a717891373a6195b3ac90c937ae26c2e9e32fa8041b87ca249026cac193";
   };
   rtpproxy-util-extractaudio = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8331,7 +8331,7 @@
       "libpthread"
     ];
     provides = [ "siproxd-any" ];
-    sha256 = "c0695cc360a121dbe2863a14b48a07874dacae9cf537f2e9976bcc001ea97259";
+    sha256 = "25c5dd69734d5d657ba8746acd72c8cb582309d2b16a9e2b9b1b68302f6f3ab7";
   };
   siproxd-mod-blacklist = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8510,7 +8510,7 @@
       "sofia-sip"
       "sofia-sip-any"
     ];
-    sha256 = "06d44c62ad8c28e0843817f41cb1bb86dc15d9a2f19d99752350722a59b0ea7a";
+    sha256 = "c41506cdd03f17c3d0aaf14fe58fa78f6c380f88d2dd608056d726b503b6bd20";
   };
   yate = {
     version = "2024.09.03~d009381e-r1";
@@ -9006,7 +9006,7 @@
       "yate"
     ];
     provides = [ "yate-mod-openssl-any" ];
-    sha256 = "6a02cb9d42143976b30ee25749c42d4ce47f6dae7635f6a7d75e230b8e9c31f4";
+    sha256 = "b8829057e297d966d2c6748096e8e6623906f1a6f828af8b3382829c67cb45e4";
   };
   yate-mod-osschan = {
     version = "2024.09.03~d009381e-r1";

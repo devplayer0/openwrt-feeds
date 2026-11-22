@@ -1,4 +1,14 @@
 {
+  aeonsemi-as21xxx-firmware = {
+    version = "20261019-r1";
+    filename = "aeonsemi-as21xxx-firmware-20261019-r1.apk";
+    depends = [
+      "kmod-phy-aeonsemi-as21xxx"
+      "libc"
+    ];
+    provides = [ "aeonsemi-as21xxx-firmware-any" ];
+    sha256 = "b375038b24cc1d70198a18dfd636260b09648cce5c4e273b9bb7ee8501eb6776";
+  };
   arptables-nft = {
     version = "1.8.10-r3";
     filename = "arptables-nft-1.8.10-r3.apk";
@@ -12,7 +22,7 @@
       "arptables"
       "arptables-nft-any"
     ];
-    sha256 = "77d9c3cfaee9642caeeed2c24a5b9bacf531412f542c3e5574088175fe13088b";
+    sha256 = "0db3986f8699a98db41c04ea8628d1c5b0ce01a2b0ed1bd3c88ca282f30ae786";
   };
   atm-aread = {
     version = "2.5.2-r8";
@@ -22,7 +32,7 @@
       "linux-atm"
     ];
     provides = [ "atm-aread-any" ];
-    sha256 = "74e186d941403f8f8010002f2b9f6a17af0a45d8243547a8a8479ffb6f9132d7";
+    sha256 = "ea430821f66ffe07fc598a5fd70265469dd47db4735719d1fbba333d26d09837";
   };
   atm-atmaddr = {
     version = "2.5.2-r8";
@@ -32,7 +42,7 @@
       "linux-atm"
     ];
     provides = [ "atm-atmaddr-any" ];
-    sha256 = "54ea3ee74d0c900215cdd4d255764c801e82167b11958a6214b7c644e12e2bff";
+    sha256 = "1e2056c43f86067de8fd726877b1bca8d3a947eed349d6950b2a23c8ee230b2d";
   };
   atm-atmdiag = {
     version = "2.5.2-r8";
@@ -42,7 +52,7 @@
       "linux-atm"
     ];
     provides = [ "atm-atmdiag-any" ];
-    sha256 = "cd7048d4f41da860bdc711a17cdb07c130926e415d5ed56ffbb587db9817364a";
+    sha256 = "363efc43db7aa16679c6e35ffae74b058eaa48123a1be36937d1d1daefee087b";
   };
   atm-atmdump = {
     version = "2.5.2-r8";
@@ -52,7 +62,7 @@
       "linux-atm"
     ];
     provides = [ "atm-atmdump-any" ];
-    sha256 = "ae57b155a90fc395d8e7147bfc04745886df82fe2afb198a059f87a9c2756390";
+    sha256 = "7de409527de2e03f2dbe4ae876ca9d1d66d4e08c13631645e203a96c7e4e7665";
   };
   atm-atmloop = {
     version = "2.5.2-r8";
@@ -62,7 +72,7 @@
       "linux-atm"
     ];
     provides = [ "atm-atmloop-any" ];
-    sha256 = "9ee50fefe2ce356c7e1edd0b731fa7c1d07c55d9f2154f3cc63950158db02dca";
+    sha256 = "0ac2baf19e630942b30483f3476a337c131c151d69cca7aa0569ff75d762efa0";
   };
   atm-atmsigd = {
     version = "2.5.2-r8";
@@ -72,7 +82,7 @@
       "linux-atm"
     ];
     provides = [ "atm-atmsigd-any" ];
-    sha256 = "c672de132cbca0648b2d9e4fc521328145038549682b9ba4577dba85fda4d381";
+    sha256 = "2c8dab39ef22725afa6bda793add869ed10a5db39e3db577cd444b82d65c735e";
   };
   atm-atmswitch = {
     version = "2.5.2-r8";
@@ -82,7 +92,7 @@
       "linux-atm"
     ];
     provides = [ "atm-atmswitch-any" ];
-    sha256 = "1ceafb3233ccc8926d90d96897219a8d6e6acbef2341003f7df86fdd82c12e21";
+    sha256 = "558c17611aac820e24f40d5ad664a76cc0921ccef1810c12b48c43c8c19ddd78";
   };
   atm-atmtcp = {
     version = "2.5.2-r8";
@@ -92,7 +102,7 @@
       "linux-atm"
     ];
     provides = [ "atm-atmtcp-any" ];
-    sha256 = "563175ca52f98c8dc3dee946062aa3cb877405bb38a3a611b9b10808f6cd13fb";
+    sha256 = "2bb3a9690776835fb624a7a0d982a98bdef3be1107811a1d9e34eecaafa14423";
   };
   atm-awrite = {
     version = "2.5.2-r8";
@@ -102,7 +112,7 @@
       "linux-atm"
     ];
     provides = [ "atm-awrite-any" ];
-    sha256 = "29878a6d291eab9eb3e09572affe417870a3d500bcc7599999c07c9816ef745a";
+    sha256 = "d83e3f58c77920845c0b714890544401b6321c385fd49713c2d8fe8c74a899f3";
   };
   atm-bus = {
     version = "2.5.2-r8";
@@ -112,7 +122,7 @@
       "linux-atm"
     ];
     provides = [ "atm-bus-any" ];
-    sha256 = "1e51b7a1856a4403bd8d9996262c5e77faa2efb217e88bd671c74b05dcecd2ca";
+    sha256 = "ebb7f740e545b3d459b5c415262772fe78b261b6a54ff4b0947eabd8ba24085c";
   };
   atm-debug-tools = {
     version = "2.5.2-r8";
@@ -122,7 +132,7 @@
       "linux-atm"
     ];
     provides = [ "atm-debug-tools-any" ];
-    sha256 = "b2cc3588828187cebabc3897fc375e3c66b4313a86992ce9d8fdd454df6fef1f";
+    sha256 = "b5627cf9b832fadaa48c4d378a2d5b4375b39af4084dfb8f2f4bdfe5030e286d";
   };
   atm-diagnostics = {
     version = "2.5.2-r8";
@@ -132,7 +142,7 @@
       "linux-atm"
     ];
     provides = [ "atm-diagnostics-any" ];
-    sha256 = "d1f2c6b4783d94fdde04b1636c6c6fe17912f19fb830fe4a6270e4c61d39689b";
+    sha256 = "6c41919305d77d5a9442bd63ac9a55b37d70b4f8916244032337da5ef9207456";
   };
   atm-esi = {
     version = "2.5.2-r8";
@@ -142,7 +152,7 @@
       "linux-atm"
     ];
     provides = [ "atm-esi-any" ];
-    sha256 = "400a478ed68df01461607b33defe16c78dca80df1c6c24cda6b2c3339301f0a1";
+    sha256 = "b4b8b30f6d2dbacd42484436ff5b597ebbe16c6a0598d0b2f60a963bf262e4f2";
   };
   atm-ilmid = {
     version = "2.5.2-r8";
@@ -152,7 +162,7 @@
       "linux-atm"
     ];
     provides = [ "atm-ilmid-any" ];
-    sha256 = "ca600b6ebe6e56fb5f35d57a3ac4b8e93bcded68ad4dda309d167bf8245bb204";
+    sha256 = "e37043b0067c466171546df3b5068f322a019c178dc7d5328991b7f05dcbf0c9";
   };
   atm-ilmidiag = {
     version = "2.5.2-r8";
@@ -162,7 +172,7 @@
       "linux-atm"
     ];
     provides = [ "atm-ilmidiag-any" ];
-    sha256 = "d106a96554040167ad2c733a8be93fbc9b460c62f0eb97094f45f7b78e574cd2";
+    sha256 = "c582b584aad310d802082092dc3a0dc09d2d26d7645d7e662164d6c57fd6a354";
   };
   atm-lecs = {
     version = "2.5.2-r8";
@@ -172,7 +182,7 @@
       "linux-atm"
     ];
     provides = [ "atm-lecs-any" ];
-    sha256 = "f33d384fdedfc3838304919c5521f5ced93a51fdc5ba8ddcf753ac64be645bfd";
+    sha256 = "54d68ec4491d1c3a28372072db8b8e2f9264c6d8c12eb5bff0fba744fbe05ad6";
   };
   atm-les = {
     version = "2.5.2-r8";
@@ -182,7 +192,7 @@
       "linux-atm"
     ];
     provides = [ "atm-les-any" ];
-    sha256 = "6921a97d95d4663e41a2d08fac8a7435698eca736845200e8e21ba9fdf973f55";
+    sha256 = "cb436e7d61337ff20d314ca16add1ae2c86f6a5eb170f5c293b5fbaa4ccdf058";
   };
   atm-mpcd = {
     version = "2.5.2-r8";
@@ -192,7 +202,7 @@
       "linux-atm"
     ];
     provides = [ "atm-mpcd-any" ];
-    sha256 = "81bc12d3971968a13a0d2852e4ce1d6c8b13f8fa27f8edf1d1278dbbe5a7e5da";
+    sha256 = "04f16fd29663747064006a1f34aa06ef1fcf4ef21813c72b63f039651b267ee3";
   };
   atm-saaldump = {
     version = "2.5.2-r8";
@@ -202,7 +212,7 @@
       "linux-atm"
     ];
     provides = [ "atm-saaldump-any" ];
-    sha256 = "e637d929668969e5e97b91cb68cec5cc504e873efed10e9eeacdb29af36162af";
+    sha256 = "f113228cd57a918936a9215cc6d3967d54db8ea885737b85d1858482ee91085f";
   };
   atm-sonetdiag = {
     version = "2.5.2-r8";
@@ -212,7 +222,7 @@
       "linux-atm"
     ];
     provides = [ "atm-sonetdiag-any" ];
-    sha256 = "afd99643e7caa95638e638acca7c387a04887d9b2751da7df7d90c2db7d3f076";
+    sha256 = "b23313e17005791db1b979272c9c50aae48f76dba8fcc315737fad244bc71013";
   };
   atm-svc_recv = {
     version = "2.5.2-r8";
@@ -222,7 +232,7 @@
       "linux-atm"
     ];
     provides = [ "atm-svc_recv-any" ];
-    sha256 = "28efce9a5d690055bda8c96fc8ad0efcf1601aed52dd2cbd259c4c828d1726d1";
+    sha256 = "26b4fcc5c187941e060c4daa538c85c76b935c3dc59a77a6217706e91b930ab4";
   };
   atm-svc_send = {
     version = "2.5.2-r8";
@@ -232,7 +242,7 @@
       "linux-atm"
     ];
     provides = [ "atm-svc_send-any" ];
-    sha256 = "2dd7f29d59c3a3f09d5f8687ec7d4f6d0625ee532059b000322d121f0f732d97";
+    sha256 = "e417eb4251eb8e076d00419494bd3c8eb10c9b044d49ad59b37b1a8647d5d2b0";
   };
   atm-tools = {
     version = "2.5.2-r8";
@@ -242,7 +252,7 @@
       "linux-atm"
     ];
     provides = [ "atm-tools-any" ];
-    sha256 = "5ffd59955949e20581b4fc157a7a161bebc58976412afee20ed1b12512d5ba69";
+    sha256 = "3a9c077238cc88e64ff8497bb867716219664689b725c6083fc127905ce14079";
   };
   atm-ttcp_atm = {
     version = "2.5.2-r8";
@@ -252,7 +262,7 @@
       "linux-atm"
     ];
     provides = [ "atm-ttcp_atm-any" ];
-    sha256 = "77c3f814be2f27887ae2cbbc51114d83d483012009e471ccad0b9eb209c0b7e1";
+    sha256 = "799ad5b809269582a4061373078f8fb1c1dec442b516b9d35b0beb86b8d602d5";
   };
   atm-zeppelin = {
     version = "2.5.2-r8";
@@ -262,11 +272,11 @@
       "linux-atm"
     ];
     provides = [ "atm-zeppelin-any" ];
-    sha256 = "951ce6fb0c3f51480e481fefb73855daa98f65b2fe62fdfb11af6261456d9b49";
+    sha256 = "fc9072787cfebd4c9cab473eabf313eae08816b9d32ba2adfdbccec72ff24dcd";
   };
   base-files = {
-    version = "1706~3d902d07a9";
-    filename = "base-files-1706~3d902d07a9.apk";
+    version = "1725~8a6b3a312a";
+    filename = "base-files-1725~8a6b3a312a.apk";
     depends = [
       "busybox"
       "fstools"
@@ -283,36 +293,36 @@
       "usign"
     ];
     provides = [ "base-files-any" ];
-    sha256 = "5387167190ab1de6ab1c1b19d2f77802c16ddf8821c86bc7eb93ab57c345b3c0";
+    sha256 = "14181678ebd1a8fc2369e0a45fc40857f2e41f532e839d8eba61ad5647ab73d7";
   };
   block-mount = {
-    version = "2026.07.25~2aa16407-r1";
-    filename = "block-mount-2026.07.25~2aa16407-r1.apk";
+    version = "2026.11.07~5e371ecf-r1";
+    filename = "block-mount-2026.11.07~5e371ecf-r1.apk";
     depends = [
-      "libblobmsg-json20260721"
+      "libblobmsg-json20261103"
       "libc"
       "libjson-c5"
-      "libubox20260721"
+      "libubox20261103"
       "libuci20250120"
       "ubox"
     ];
     provides = [ "block-mount-any" ];
-    sha256 = "0f2ab85fd481d3e9038e9507a64f8d94f6859905ad6c75c84a17831cc2024150";
+    sha256 = "14bb8446b09ce5a8f5ab0fc25a398305bae7d038e240c305f8d372420af3d487";
   };
   blockd = {
-    version = "2026.07.25~2aa16407-r1";
-    filename = "blockd-2026.07.25~2aa16407-r1.apk";
+    version = "2026.11.07~5e371ecf-r1";
+    filename = "blockd-2026.11.07~5e371ecf-r1.apk";
     depends = [
       "block-mount"
       "fstools"
       "kmod-fs-autofs4"
-      "libblobmsg-json20260721"
+      "libblobmsg-json20261103"
       "libc"
       "libjson-c5"
-      "libubus20260628"
+      "libubus20261028"
     ];
     provides = [ "blockd-any" ];
-    sha256 = "c517e85010e4902ffcfe8d138ae529bf3ae98c2b70639a7871d11327b2dd6296";
+    sha256 = "07e60bd8c43c4de1785e5d1b4df29e3c441d0e0bc380faa3fc407c56298a2dba";
   };
   br2684ctl = {
     version = "2.5.2-r8";
@@ -322,31 +332,31 @@
       "linux-atm"
     ];
     provides = [ "br2684ctl-any" ];
-    sha256 = "ff3df29e8a9ef692605b2513edac407916651df9fde428980840ee025c02823e";
+    sha256 = "26d13b3e84331689cc6914b2e68a3ce32affec761013aecdc907ae09c3d6d9c3";
   };
   comgt = {
-    version = "0.32-r36";
-    filename = "comgt-0.32-r36.apk";
+    version = "0.32-r38";
+    filename = "comgt-0.32-r38.apk";
     depends = [
       "chat"
       "libc"
     ];
     provides = [ "comgt-any" ];
-    sha256 = "696fa7a45de5b0614233913fd137cd7d8de4d30c439dba0bf786c5b0877ef7be";
+    sha256 = "f1490ef76bd1a6dfa59517d7a57a7d2e160f92b167b225f43b5d6a41f4930b8d";
   };
   dropbear = {
-    version = "2026.94-r1";
-    filename = "dropbear-2026.94-r1.apk";
+    version = "2026.94-r3";
+    filename = "dropbear-2026.94-r3.apk";
     depends = [ "libc" ];
     provides = [ "dropbear-any" ];
-    sha256 = "061c58d953a951737824d4a917744cf394858e0ea8c33f49e61a9fe772bd0f7a";
+    sha256 = "f6257128ddff9f711d245b15a2a180ed1ec0a18bac754e9790537815625e8c36";
   };
   dropbearconvert = {
-    version = "2026.94-r1";
-    filename = "dropbearconvert-2026.94-r1.apk";
+    version = "2026.94-r3";
+    filename = "dropbearconvert-2026.94-r3.apk";
     depends = [ "libc" ];
     provides = [ "dropbearconvert-any" ];
-    sha256 = "6564d6e994c64b421ef13cdfe056f32b2b8fd144de11b7faaf984f3c1b17b3a9";
+    sha256 = "26f99c92f95fad1dfa62f30bb1d5aa0794e62c260c1a546ab52142cf3bdc3dd4";
   };
   ebtables-nft = {
     version = "1.8.10-r3";
@@ -361,24 +371,24 @@
       "ebtables"
       "ebtables-nft-any"
     ];
-    sha256 = "09ab0b0da768baaf00d082bfc37f24121dbc98e10fdce1e72f8af5e838695b54";
+    sha256 = "b6b0d68e9f6ad625ea2be25b1d6136d9b1aebd6edf3b9d155d7a019f1d7e0ac0";
   };
   fstools = {
-    version = "2026.07.25~2aa16407-r1";
-    filename = "fstools-2026.07.25~2aa16407-r1.apk";
+    version = "2026.11.07~5e371ecf-r1";
+    filename = "fstools-2026.11.07~5e371ecf-r1.apk";
     depends = [
       "libc"
       "ubox"
     ];
     provides = [ "fstools-any" ];
-    sha256 = "895d57e41fa5b736726e285be947a8594e37a2cea15a78c35d1fb65f883a1e6b";
+    sha256 = "5fe6d258c05b179807acb1b901954949504cb7811d8a5b64bc5297d53fcaf6a2";
   };
   fwtool = {
     version = "2025.10.03~04cd252e-r1";
     filename = "fwtool-2025.10.03~04cd252e-r1.apk";
     depends = [ "libc" ];
     provides = [ "fwtool-any" ];
-    sha256 = "5ca60057929afbac997feea8800c0c395c07ae3d2649aa0a5d103f1e33b47d65";
+    sha256 = "c626be616f76b396214c0ddd6bd196deabcb8e54984ea6fd1d1d6f472eab273f";
   };
   ip6tables-extra = {
     version = "1.8.10-r3";
@@ -389,7 +399,7 @@
       "libxtables12"
     ];
     provides = [ "ip6tables-extra-any" ];
-    sha256 = "be7ffa2525598e442ee9a902bb8414495608cbb7ff92e13a85c07146e440f23b";
+    sha256 = "dfc3f1e1eda4d85d7db8174b7673d553c49a5f9a51439b96552405e4bbffb69c";
   };
   ip6tables-mod-nat = {
     version = "1.8.10-r3";
@@ -400,7 +410,7 @@
       "libxtables12"
     ];
     provides = [ "ip6tables-mod-nat-any" ];
-    sha256 = "4df948d3bdebe3e96e28516c56bd8947231354450e3899840b6aa4ea150951fb";
+    sha256 = "5f077508e881796e772b7b12778045a315d6e60ff57fabee9f2885b972605960";
   };
   ip6tables-nft = {
     version = "1.8.10-r3";
@@ -462,7 +472,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-conntrack-extra-any" ];
-    sha256 = "f11b171e3f61dafd0b43e173dd0fedda2c28775408465fea1128333060a7d59a";
+    sha256 = "e5426231aceef5e8b2981d70e99a9a5e19c84c8049c9fcf5d014e365d595c4ec";
   };
   iptables-mod-extra = {
     version = "1.8.10-r3";
@@ -473,7 +483,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-extra-any" ];
-    sha256 = "26c866ebe66e7f2343ae39cc97ab6e2e4623a2632033de78008d6278bf1b5fea";
+    sha256 = "8a7d6589ff0a03669f0a40351a16479aa6b9d8e30e798f746a0812f0987f49ff";
   };
   iptables-mod-filter = {
     version = "1.8.10-r3";
@@ -484,7 +494,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-filter-any" ];
-    sha256 = "125fffc45e8aa17a92bfcdb81dee44eab58a3da04d2cbb298a4648ac11f69b8a";
+    sha256 = "5c006d721b73c79565b7bffe8c9451f54df640d84adcd9e4c7582e74a960821a";
   };
   iptables-mod-hashlimit = {
     version = "1.8.10-r3";
@@ -495,7 +505,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-hashlimit-any" ];
-    sha256 = "d6166ed2b1060b5b782e1cde84d8197aa1c5caae762f19f222a6488ddf0476e8";
+    sha256 = "9c60b856a5d27bd5e4f0734b3bf3817ac4d60b7f4bb7ff481e68cee1ce245a75";
   };
   iptables-mod-ipopt = {
     version = "1.8.10-r3";
@@ -506,7 +516,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-ipopt-any" ];
-    sha256 = "d349c4bbe63c473fb0742026da88785b849a4f9cf3a69f0cf6ac45e9ff6480db";
+    sha256 = "d5341448c735a730531d06b79ecd950d685fb2f9c9cb8f4a2a8ed8908aa3691a";
   };
   iptables-mod-iprange = {
     version = "1.8.10-r3";
@@ -517,7 +527,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-iprange-any" ];
-    sha256 = "eadd96b9aa79bdba2155874a1bc1f58730db795a210014b8dd0b82509d92b72f";
+    sha256 = "4db0e92aa391afd91d54c4d899117e6fba9cdefce81f231666e16e88ba5a1ad5";
   };
   iptables-mod-ipsec = {
     version = "1.8.10-r3";
@@ -528,7 +538,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-ipsec-any" ];
-    sha256 = "bdb5f21c501ee749ee262c9511c9bf636e508ea465ae5cb1934d4438b77d796d";
+    sha256 = "822bd7bee512b30f48f838c21102da6c79b62c260f7962fa00af4e88b3775715";
   };
   iptables-mod-led = {
     version = "1.8.10-r3";
@@ -550,7 +560,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-nat-extra-any" ];
-    sha256 = "c5f6f20fb092d00fc4a52ec251b644834fee50869c1920cde56404425e5dde54";
+    sha256 = "048a3d40da4b7d384e83251cb5e408fba36730e5bc82b6757b4048ec0ac71eb4";
   };
   iptables-mod-nflog = {
     version = "1.8.10-r3";
@@ -562,7 +572,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-nflog-any" ];
-    sha256 = "78d6b6f1da2da38918cf3f3dd4ad830789a25ffd37950158af76c314b8984f76";
+    sha256 = "f1120159af03d4bca96a6a7d2f7db1fb2b0c90c17a94534df8d6b21f0aac1bd3";
   };
   iptables-mod-nfqueue = {
     version = "1.8.10-r3";
@@ -574,7 +584,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-nfqueue-any" ];
-    sha256 = "d57d290d263053bbdf61530e34aa3bab4f27261f3c66c91d0a92928055754626";
+    sha256 = "998ff94eadbda67e7ed745c1e3078325d2b1c80c8c49b931308d584c32568486";
   };
   iptables-mod-physdev = {
     version = "1.8.10-r3";
@@ -596,7 +606,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-rpfilter-any" ];
-    sha256 = "57bc87d86a47bfaa993239acb96ff93e84484e955385c616060ca19cdf73b983";
+    sha256 = "faa2dfe01eeddab0c6cc48772a0683795cfd8fe43874ff89600927eb22ee020d";
   };
   iptables-mod-socket = {
     version = "1.8.10-r3";
@@ -607,7 +617,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-socket-any" ];
-    sha256 = "b0114e13581b6ce250b164d2daa1c796343f75f361d73c038c568411a30d6588";
+    sha256 = "6c820578151027f49bfdedc10bf810d8fba22b21790307641d3751eaffe796a1";
   };
   iptables-mod-tee = {
     version = "1.8.10-r3";
@@ -651,7 +661,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-u32-any" ];
-    sha256 = "944c0b99f261f5c90d03fc9a32bfa656670921b791818ebb7a42df22a43a97f6";
+    sha256 = "db82cc341592a653c205b969f7ea98394828b5beb57b3c61fa9c8fe3ee0d566b";
   };
   iptables-nft = {
     version = "1.8.10-r3";
@@ -692,40 +702,40 @@
       "libnl200"
     ];
     provides = [ "jool-tools-netfilter-any" ];
-    sha256 = "20434eec20fc5536ac3a3b7bd5ca50dc9a0d7e7463a24554d341ee6e7c070113";
+    sha256 = "727b46a1ce0ae216d60cbf1e49711a9fcaf2c38af147340547255c04fe4044bf";
   };
   kernel = {
-    version = "6.18.44~212c46a4916d07d3327429c92631ba1e-r1";
-    filename = "kernel-6.18.44~212c46a4916d07d3327429c92631ba1e-r1.apk";
+    version = "6.18.64~1ce271a6016e955ab65061df37373b14-r1";
+    filename = "kernel-6.18.64~1ce271a6016e955ab65061df37373b14-r1.apk";
     depends = [ "libc" ];
     provides = [ "kernel-any" ];
-    sha256 = "570f5fe91c0dc512e99b8db6ff62462f1a071041a34d4a33f44bc7c48f4cc028";
+    sha256 = "843605b5b383445af26b079781b1cc50c3de4ecd5071c0a4651803c75deb718f";
   };
   libatomic1 = {
-    version = "14.4.0-r5";
-    filename = "libatomic1-14.4.0-r5.apk";
+    version = "15.3.0-r5";
+    filename = "libatomic1-15.3.0-r5.apk";
     depends = [ "libgcc1" ];
     provides = [
       "libatomic"
       "libatomic-any"
     ];
-    sha256 = "72ec648d4da23218143e5145364e63f92f112024c44125c4fefbc9efb21a1b16";
+    sha256 = "f0b4071e1d393c971ac64e4eff36c10b49214c843d03a77b222a1e7c666b7d51";
   };
   libc = {
     version = "1.2.6-r5";
     filename = "libc-1.2.6-r5.apk";
     depends = [ "libgcc1" ];
     provides = [ "libc-any" ];
-    sha256 = "5a07f8fc8f824bdc5c2b4ec85e7c2dd7695384938c048986cbb71f0be4cd3068";
+    sha256 = "789e25c1c1304820c9bbca5fa8bb2b33131b8698114554b2db72ba9621354761";
   };
   libgcc1 = {
-    version = "14.4.0-r5";
-    filename = "libgcc1-14.4.0-r5.apk";
+    version = "15.3.0-r5";
+    filename = "libgcc1-15.3.0-r5.apk";
     provides = [
       "libgcc"
       "libgcc-any"
     ];
-    sha256 = "00641323651bd5762dc53dcabcf877ecea5305df3cf086433ffc4310214fb8da";
+    sha256 = "9e7c449d5a336d8874d2f179b6fdff96d3f161fcc8527283cb34d8ded1cf75a2";
   };
   libip4tc2 = {
     version = "1.8.10-r3";
@@ -735,7 +745,7 @@
       "libip4tc"
       "libip4tc-any"
     ];
-    sha256 = "b13f5ca132d8aef252cf6a697391de2cf9f8e6db59f4ca4e1d4a892fb383e762";
+    sha256 = "f6b750e7eb78f4c3da7396a6e08897b00edf0a0d34c02068cbbc3abd4a35f3ec";
   };
   libip6tc2 = {
     version = "1.8.10-r3";
@@ -745,7 +755,7 @@
       "libip6tc"
       "libip6tc-any"
     ];
-    sha256 = "a007883d07c03aec9aff10b6273a19c373c616f84aceb496fa7140b801d5fb1d";
+    sha256 = "493334477dd4633b6164a210af9df8cf3983c6b2cd5a1b5e92ff7a10ee1d6bda";
   };
   libiptext-nft0 = {
     version = "1.8.10-r3";
@@ -771,7 +781,7 @@
       "libiptext"
       "libiptext-any"
     ];
-    sha256 = "6522764ec95243a891fdc2ea8f5b1aab34003439fe33bbbd547f2295747dfb88";
+    sha256 = "28f25e9ba883f831ca41be6a87893d9c28afd0e777c8c767c04e9791ad879024";
   };
   libiptext6-0 = {
     version = "1.8.10-r3";
@@ -784,7 +794,7 @@
       "libiptext6"
       "libiptext6-any"
     ];
-    sha256 = "5551bffc132a340224730f85c131a874c1b4f24299c7a0e9b90eabae439afb27";
+    sha256 = "58c0ab9334575c033c3a6a81e625f0f572002876b4d45d566a4681f46c66e16a";
   };
   libpthread = {
     version = "1.2.6-r5";
@@ -801,13 +811,13 @@
     sha256 = "ba7f50f045c82bc7d33184258165d3e9030a1c6fce8324e3dd366357c04eb1a9";
   };
   libstdcpp6 = {
-    version = "14.4.0-r5";
-    filename = "libstdcpp6-14.4.0-r5.apk";
+    version = "15.3.0-r5";
+    filename = "libstdcpp6-15.3.0-r5.apk";
     provides = [
       "libstdcpp"
       "libstdcpp-any"
     ];
-    sha256 = "2b0902c7a6eb60747a92f2c228425048ca083dbe5f93829004a01c6a53f27e14";
+    sha256 = "f193d0ad106fda02962202a4ab11a761e5036f524759467e91fe39d0d2c57966";
   };
   libxtables12 = {
     version = "1.8.10-r3";
@@ -817,59 +827,74 @@
       "libxtables"
       "libxtables-any"
     ];
-    sha256 = "d5ed5a057731ff908fcc292bacb4999ff633c6778f076020b7c6ed2e2dc424d6";
+    sha256 = "ce675ba89a1081f7a63cd972a3b560eb5280603e23c9ceed967c0b82dc856711";
   };
   linux-atm = {
     version = "2.5.2-r8";
     filename = "linux-atm-2.5.2-r8.apk";
     depends = [ "libc" ];
     provides = [ "linux-atm-any" ];
-    sha256 = "b8cc07c0aaeabe61662d5270f36ef31412952556a25c69dcca92cfa2440b855a";
+    sha256 = "a3c9f72f12220894a54c1b8d3eacede0c98bab3283a09798d81eda63a8143380";
   };
   mtd = {
-    version = "28";
-    filename = "mtd-28.apk";
+    version = "29";
+    filename = "mtd-29.apk";
     depends = [
       "libc"
-      "libubox20260721"
+      "libubox20261103"
     ];
     provides = [ "mtd-any" ];
-    sha256 = "bdc4632571e9894e4d3e99b2987b1d57b7dd70ee711838795f01dd5186d881ac";
+    sha256 = "aa3e00d44165753719f11225c2f6097a38a7d68fa3dd3849bd12d190c9a424e8";
+  };
+  procd-ujail = {
+    version = "2026.11.03~fb611687-r3";
+    filename = "procd-ujail-2026.11.03~fb611687-r3.apk";
+    depends = [
+      "libblobmsg-json20261103"
+      "libc"
+      "libubox20261103"
+      "libubus20261028"
+      "libuci20250120"
+      "libudebug"
+    ];
+    provides = [ "procd-ujail-any" ];
+    sha256 = "61db8b2207da4cd139f15a69c7f138ce40d2bc565916766699b8e12e3ccb6ebd";
   };
   qosify = {
-    version = "2026.06.22~beeb87ec-r1";
-    filename = "qosify-2026.06.22~beeb87ec-r1.apk";
+    version = "2026.10.15~143d71d2-r1";
+    filename = "qosify-2026.10.15~143d71d2-r1.apk";
     depends = [
       "kmod-ifb"
       "kmod-sched-bpf"
       "kmod-sched-cake"
+      "kmod-sched-flower"
       "libbpf1"
       "libc"
       "libnl-tiny1"
-      "libubox20260721"
-      "libubus20260628"
+      "libubox20261103"
+      "libubus20261028"
       "tc"
     ];
     provides = [ "qosify-any" ];
-    sha256 = "057d9d2c6a21696c982241f49ddf47b2323bf9ba9806de55d5ac1f5957dd37f2";
+    sha256 = "d5ca10114ca173b7e518383a7c1e9a612bed818aaf3d01a6e6380b7b94f9a257";
   };
   snapshot-tool = {
-    version = "2026.07.25~2aa16407-r1";
-    filename = "snapshot-tool-2026.07.25~2aa16407-r1.apk";
+    version = "2026.11.07~5e371ecf-r1";
+    filename = "snapshot-tool-2026.11.07~5e371ecf-r1.apk";
     depends = [
       "fstools"
       "libc"
-      "libubox20260721"
+      "libubox20261103"
     ];
     provides = [ "snapshot-tool-any" ];
-    sha256 = "4312282f9f1fd57f2b0e976b53f1408f9de2352886a18801557ed880566ba5e5";
+    sha256 = "93815677bf56ba39b4af52ef80b7d54cb93a0649201061c799738a00cb576cf3";
   };
   uboot-envtools = {
-    version = "2026.07-r1";
-    filename = "uboot-envtools-2026.07-r1.apk";
+    version = "2026.10-r3";
+    filename = "uboot-envtools-2026.10-r3.apk";
     depends = [ "libc" ];
     provides = [ "uboot-envtools-any" ];
-    sha256 = "2391055aacdce1f52bf379d6f539799a30538850fc352f5cdfb5fe3d7ccd0f8e";
+    sha256 = "e7a7ded57878d6611b2b14e2de8aff9fb6e7437f445275a744b5500e2409af46";
   };
   xtables-legacy = {
     version = "1.8.10-r3";
@@ -884,7 +909,7 @@
       "libxtables12"
     ];
     provides = [ "xtables-legacy-any" ];
-    sha256 = "2b7183cefc63b5738c753f791df623b870decee5e3408688f6e896d7e182035d";
+    sha256 = "37cc61dd6fea838ce5f581917d8a8efa36437e947f45a2b821327c8b5739d519";
   };
   xtables-nft = {
     version = "1.8.10-r3";
@@ -898,6 +923,6 @@
       "libnftnl11"
     ];
     provides = [ "xtables-nft-any" ];
-    sha256 = "5d5cd46dcb5086a587d1492c36b1cb9789f664a6cc68907fb799d1be07052d63";
+    sha256 = "00311e58a3a8c5018236f6534f4d31d24687c661c74d90009b2773c84688d150";
   };
 }

@@ -8,7 +8,7 @@
       "librt"
     ];
     provides = [ "ahcpd-any" ];
-    sha256 = "86de511143ee61a1fc5af042f7cebcee6596bfe541a481e58e558be2e8eab5de";
+    sha256 = "a6f8cdaeb0a48c4e236184e3e00032e25d2205f6196de0ca83a9bcf0891b241c";
   };
   babel-pinger = {
     version = "0.1-r1";
@@ -18,36 +18,18 @@
       "librt"
     ];
     provides = [ "babel-pinger-any" ];
-    sha256 = "dc8f8fde34e5daefce453f0b169dd6afa2290b31b2f2317fbb471f69ada9e32e";
+    sha256 = "e0f5703f6e33973f929bba69a31cc81fddb5cba1cda4e3b85c088058b5fa0752";
   };
-  cjdns = {
-    version = "21.1-r6";
-    filename = "cjdns-21.1-r6.apk";
+  batmand = {
+    version = "2022.12.31~2f62b17d-r3";
+    filename = "batmand-2022.12.31~2f62b17d-r3.apk";
     depends = [
-      "dkjson"
       "kmod-tun"
       "libc"
-      "libnl-tiny1"
       "libpthread"
-      "librt"
-      "libuci-lua"
-      "lua-bencode"
-      "lua-sha2"
-      "luasocket"
     ];
-    provides = [ "cjdns-any" ];
-    sha256 = "cada4a94b0dcad46590c2c288543b94aa2ca9eb77ff579f0755370196c44abc9";
-  };
-  cjdns-tests = {
-    version = "21.1-r6";
-    filename = "cjdns-tests-21.1-r6.apk";
-    depends = [
-      "libc"
-      "libpthread"
-      "librt"
-    ];
-    provides = [ "cjdns-tests-any" ];
-    sha256 = "722c0cd022f6dc57e5ce3cd3faa2a0aa1c13a0c79512c71845d1c792c5442ab0";
+    provides = [ "batmand-any" ];
+    sha256 = "cc6cc26ed5e141089754abc187ddef76d79a44dc9953c6e3f0c6851e27940fe6";
   };
   luci-app-cjdns = {
     version = "1.3-r9";
@@ -79,18 +61,18 @@
       "libstdcpp6"
     ];
     provides = [ "ndppd-any" ];
-    sha256 = "391613ad6a24f10bfd8ef456b8f7dd6782a599e1df92171b4e21ba4b7ff48035";
+    sha256 = "388f6c61d91e0215b5c2eff1c667791383b63bb551604258321f77dccb96357d";
   };
   ohybridproxy = {
     version = "2020.05.22~0dfef1eb-r3";
     filename = "ohybridproxy-2020.05.22~0dfef1eb-r3.apk";
     depends = [
       "libc"
-      "libubox20260721"
+      "libubox20261103"
       "mdnsd"
     ];
     provides = [ "ohybridproxy-any" ];
-    sha256 = "9e6cf03c0471eafeeb8b122df313a89c408d466cca84a0f9062c449ff7c4838e";
+    sha256 = "98643cf0acd738d9687ea1c37ec2b00077a06bd59b1063b3b18bb0ceb960cb06";
   };
   pimbd = {
     version = "2018.06.19~dbf4e591-r5";
@@ -100,7 +82,7 @@
       "netifd"
     ];
     provides = [ "pimbd-any" ];
-    sha256 = "4765a2860358411d195a9f940a4d5c6555358b2819501bb66906f720ebd72c3f";
+    sha256 = "1298896cef9f4bbc491dc07d37f696aa4094f114f6c27eef6b7ffcbdcb0031bb";
   };
   prince = {
     version = "0.4-r3";
@@ -111,7 +93,7 @@
       "libpthread"
     ];
     provides = [ "prince-any" ];
-    sha256 = "bce10b5bbd70ce0f56ad90e075c18920755a66eaa217ea99883a5acb2e664f61";
+    sha256 = "2c91a76aea8d2e6cc555e3098b8d618c1017113625dd070e8f7e0b2b8f3c9963";
   };
   vis = {
     version = "2013.04.07~7710cce4-r10";
@@ -121,16 +103,16 @@
       "libpthread"
     ];
     provides = [ "vis-any" ];
-    sha256 = "ddde2830fcc3028a00ebb3c9fc7f1966e6bf268fdbbd64c1161f6e966c350cb1";
+    sha256 = "e52d7ae463a92bb0a515cbb7991d9402dd4b6c8cac98094512d8e901f28e682c";
   };
   zonestitcher = {
     version = "2020.05.22~0dfef1eb-r3";
     filename = "zonestitcher-2020.05.22~0dfef1eb-r3.apk";
     depends = [
       "libc"
-      "libubox20260721"
+      "libubox20261103"
     ];
     provides = [ "zonestitcher-any" ];
-    sha256 = "1de212f71688f35dcd411682ada099b14c6fd5bd3f25582ae547913d684e72eb";
+    sha256 = "c36eca954d0ce5c9c39ebdf6d22e8e1337897d71af1503f394947279677f7538";
   };
 }

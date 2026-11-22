@@ -71,6 +71,7 @@
   targets.qualcommax.ipq50xx = import ./targets/qualcommax/ipq50xx/default.nix;
   targets.qualcommax.ipq60xx = import ./targets/qualcommax/ipq60xx/default.nix;
   targets.qualcommax.ipq807x = import ./targets/qualcommax/ipq807x/default.nix;
+  targets.qualcommbe.ipq95xx = import ./targets/qualcommbe/ipq95xx/default.nix;
   targets.ramips.mt7620 = import ./targets/ramips/mt7620/default.nix;
   targets.ramips.mt7621 = import ./targets/ramips/mt7621/default.nix;
   targets.ramips.mt76x8 = import ./targets/ramips/mt76x8/default.nix;
@@ -82,6 +83,7 @@
   targets.realtek.rtl930x_nand = import ./targets/realtek/rtl930x_nand/default.nix;
   targets.realtek.rtl931x = import ./targets/realtek/rtl931x/default.nix;
   targets.realtek.rtl931x_nand = import ./targets/realtek/rtl931x_nand/default.nix;
+  targets.rockchip.armv7 = import ./targets/rockchip/armv7/default.nix;
   targets.rockchip.armv8 = import ./targets/rockchip/armv8/default.nix;
   targets.sifiveu.generic = import ./targets/sifiveu/generic/default.nix;
   targets.siflower.sf21 = import ./targets/siflower/sf21/default.nix;
