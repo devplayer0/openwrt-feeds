@@ -87,8 +87,6 @@
           fi
         '';
       };
-    in
-    {
       # Paths to pass as `nix-openwrt-imagebuilder`'s `cachePath`. A flake's source is copied to
       # the store, so these resolve to importable store paths in a consumer.
       cachePaths = builtins.listToAttrs (map
@@ -97,6 +95,32 @@
           value = ./cache + "/${release}";
         })
         pins);
+
+      # Build an OpenWrt image against the pinned feeds. Emits a `sources` output referencing the
+      # fetched ImageBuilder tarball, packages and repository indexes so binary caches can retain
+      # and GC-root the fixed-output inputs independently of `out`.
+      build = args:
+        let
+          drv = openwrt-imagebuilder.lib.build ({
+            cachePath = cachePaths.${args.release};
+          } // args);
+        in
+        drv.overrideAttrs (old: {
+          outputs = (old.outputs or [ "out" ]) ++ [ "sources" ];
+
+          # `old.src` is referenced in Nix because upstream's `installPhase` overwrites `$src`.
+          # Writing `old.configurePhase` retains `install-openwrt-packages` (and every `.apk` FOD
+          # it references, even ones pre-bundled in the tarball) and the `.adb` repository indexes.
+          postInstall = (old.postInstall or "") + ''
+            mkdir -p "$sources"
+            ln -s "${old.src}" "$sources/imagebuilder"
+            printf '%s\n' ${nixpkgs.lib.escapeShellArg old.configurePhase} > "$sources/configure-inputs"
+          '';
+        });
+    in
+    {
+      inherit cachePaths;
+      lib.build = build;
 
       packages.${system}.update = update;
       apps.${system} =

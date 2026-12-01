@@ -1,0 +1,66 @@
+name: Update feeds
+
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Single release pin to refresh (leave blank to refresh all)
+        required: false
+        default: ""
+
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: master
+          persist-credentials: false
+
+      - uses: DeterminateSystems/determinate-nix-action@v3
+        with:
+          github-token: ${{ secrets.GH_PULL_TOKEN }}
+          extra-conf: |
+            extra-substituters = https://nix-cache.nul.ie
+            extra-trusted-public-keys = nix-cache.nul.ie-1:BzH5yMfF4HbzY1C977XzOxoPhEc9Zbu39ftPkUbH+m4=
+
+      - name: Refresh pinned feeds
+        env:
+          RELEASE: ${{ inputs.release }}
+        run: |
+          if [ -n "$RELEASE" ]; then
+            nix run .#update -- "$RELEASE"
+          else
+            nix run .#update
+          fi
+
+      - name: Commit and push if changed
+        env:
+          GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          RELEASE: ${{ inputs.release }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          TOKEN="${GITEA_TOKEN:-${GITHUB_TOKEN}}"
+          REPO_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}"
+          git remote set-url origin "${REPO_URL/https:\/\//https:\/\/oauth2:${TOKEN}@}"
+
+          git add cache/
+          if ! git diff --cached --quiet; then
+            if [ -n "$RELEASE" ]; then
+              msg="feeds: Refresh ${RELEASE}"
+            else
+              msg="feeds: Refresh pinned releases"
+            fi
+            git commit -m "$msg"
+            git push
+          fi

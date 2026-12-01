@@ -3,21 +3,26 @@
 Pinned OpenWrt package feed hashes for use with
 [`astro/nix-openwrt-imagebuilder`](https://github.com/astro/nix-openwrt-imagebuilder).
 
-Take this repo as a flake input and pass one of its `cachePaths` to that project's `cachePath`, and
-image builds resolve their packages from these pins instead of from whatever the download server is
-serving today:
+Take this repo as a flake input and build images with `lib.build` (or pass one of its `cachePaths`
+to `nix-openwrt-imagebuilder`'s `cachePath`), so image builds resolve their packages from these pins
+instead of from whatever the download server is serving today:
 
 ```nix
-openwrt-imagebuilder.lib.build {
+openwrt-feeds.lib.build {
   inherit pkgs;
   release = "snapshot";
-  cachePath = openwrt-feeds.cachePaths.snapshot;
   target = "realtek";
   variant = "rtl930x";
   profile = "xikestor_sks8300-8x";
   packages = [ "luci" ];
 }
 ```
+
+`lib.build` wraps `openwrt-imagebuilder.lib.build`, sets `cachePath` from `cachePaths`, and adds a
+`sources` output referencing the fetched ImageBuilder tarball, `.apk` packages, and repository
+indexes. Caching and GC-rooting `sources` in a binary cache keeps those fixed-output inputs
+substitutable across consumer `nixpkgs` upgrades even after OpenWrt overwrites them upstream,
+without adding them to `out`'s runtime closure.
 
 `cachePaths` has one entry per pinned release. A flake's source is copied to the store, so each is
 an importable store path.
