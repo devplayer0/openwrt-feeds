@@ -15,7 +15,7 @@
       "zlib"
     ];
     provides = [ "asterisk-any" ];
-    sha256 = "cceb464c6df5857539c1392ee9739d7b21aeeff8618921cc58688f47b14345c1";
+    sha256 = "26d5b19bbe66f375dfac0b1af8789543ba086bc599fe23f78e381049aa54e5b1";
   };
   asterisk-app-adsiprog = {
     version = "23.1.0-r1";
@@ -1782,7 +1782,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-version-any" ];
-    sha256 = "eff54a823aa61db825a7ee42f2263fce213b4b1160854db8f25915ec739e691f";
+    sha256 = "c4c22424e060a71e25e7ac0283b7b7bce3941c327a419be75a0e63693aded5a5";
   };
   asterisk-func-vmcount = {
     version = "23.1.0-r1";
@@ -5501,7 +5501,7 @@
       "libc"
     ];
     provides = [ "gsm-utils-any" ];
-    sha256 = "59d2acd8ae1d2e40f0f1f9d323a5f0b1b9f19dfff49962eac570d90d023fb169";
+    sha256 = "d5d8f0d7958d7335d6c21b9585580d9ca5d31ee3137d225df402c2f3952bae4b";
   };
   gsmlib = {
     version = "1.10.20140304-r6";
@@ -8236,7 +8236,7 @@
       "libsrtp2-1"
     ];
     provides = [ "rtpproxy-any" ];
-    sha256 = "744497dfbb9f93674771b501942a1e9966d1f6391fbcd37207cae05edbfe5613";
+    sha256 = "95e75e0bca0fd375e820d0142818e9a4594cdd03aefec174d30d0a387c6158a9";
   };
   rtpproxy-mod-acct-csv = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8246,7 +8246,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-csv-any" ];
-    sha256 = "4005dce04eaf87ccab1a685e71cce103001a21d86b3aeffd7e41bb32ac0d9176";
+    sha256 = "cd93170a460c3dcd4dd4ae4525f6792ee3fab33226cf70538ff9a4cb219c3b50";
   };
   rtpproxy-mod-acct-rtcp-hep = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8256,7 +8256,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-rtcp-hep-any" ];
-    sha256 = "55e52a717891373a6195b3ac90c937ae26c2e9e32fa8041b87ca249026cac193";
+    sha256 = "6a6dcdc602de602006d1983d4e384539c1105e61765dce1226839eed02880d4d";
   };
   rtpproxy-util-extractaudio = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8331,7 +8331,7 @@
       "libpthread"
     ];
     provides = [ "siproxd-any" ];
-    sha256 = "25c5dd69734d5d657ba8746acd72c8cb582309d2b16a9e2b9b1b68302f6f3ab7";
+    sha256 = "3fe83af748838d05ed7a7f0d4b67b4dac5d10fd308c190dbfd38cf4ab25e9fad";
   };
   siproxd-mod-blacklist = {
     version = "2025.07.24~0bb5dd4a-r1";

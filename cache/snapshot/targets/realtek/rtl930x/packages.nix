@@ -1,13 +1,13 @@
 {
   aeonsemi-as21xxx-firmware = {
-    version = "20261019-r1";
-    filename = "aeonsemi-as21xxx-firmware-20261019-r1.apk";
+    version = "20261124-r4";
+    filename = "aeonsemi-as21xxx-firmware-20261124-r4.apk";
     depends = [
       "kmod-phy-aeonsemi-as21xxx"
       "libc"
     ];
     provides = [ "aeonsemi-as21xxx-firmware-any" ];
-    sha256 = "b375038b24cc1d70198a18dfd636260b09648cce5c4e273b9bb7ee8501eb6776";
+    sha256 = "cce832a7925d9a52f9f2e8cec1a9ad75a97b33e5a02584cb5159ede6efc72505";
   };
   arptables-nft = {
     version = "1.8.10-r3";
@@ -275,8 +275,8 @@
     sha256 = "fc9072787cfebd4c9cab473eabf313eae08816b9d32ba2adfdbccec72ff24dcd";
   };
   base-files = {
-    version = "1725~8a6b3a312a";
-    filename = "base-files-1725~8a6b3a312a.apk";
+    version = "1730~bdd6a19b10";
+    filename = "base-files-1730~bdd6a19b10.apk";
     depends = [
       "busybox"
       "fstools"
@@ -293,36 +293,36 @@
       "usign"
     ];
     provides = [ "base-files-any" ];
-    sha256 = "14181678ebd1a8fc2369e0a45fc40857f2e41f532e839d8eba61ad5647ab73d7";
+    sha256 = "01aba0eb55cfc884cdc43ddcddf5e449a1913764f4d4989505d007b18edd7ac7";
   };
   block-mount = {
-    version = "2026.11.07~5e371ecf-r1";
-    filename = "block-mount-2026.11.07~5e371ecf-r1.apk";
+    version = "2026.11.28~b5f65a44-r1";
+    filename = "block-mount-2026.11.28~b5f65a44-r1.apk";
     depends = [
-      "libblobmsg-json20261103"
+      "libblobmsg-json20261127"
       "libc"
       "libjson-c5"
-      "libubox20261103"
+      "libubox20261127"
       "libuci20250120"
       "ubox"
     ];
     provides = [ "block-mount-any" ];
-    sha256 = "14bb8446b09ce5a8f5ab0fc25a398305bae7d038e240c305f8d372420af3d487";
+    sha256 = "b2250e3b0cbc26721f37c33c0f1d2f96bdbfe5f2d154157554c10c3f6ad6bec4";
   };
   blockd = {
-    version = "2026.11.07~5e371ecf-r1";
-    filename = "blockd-2026.11.07~5e371ecf-r1.apk";
+    version = "2026.11.28~b5f65a44-r1";
+    filename = "blockd-2026.11.28~b5f65a44-r1.apk";
     depends = [
       "block-mount"
       "fstools"
       "kmod-fs-autofs4"
-      "libblobmsg-json20261103"
+      "libblobmsg-json20261127"
       "libc"
       "libjson-c5"
       "libubus20261028"
     ];
     provides = [ "blockd-any" ];
-    sha256 = "07e60bd8c43c4de1785e5d1b4df29e3c441d0e0bc380faa3fc407c56298a2dba";
+    sha256 = "1f8facf02299dca2b3c672b642656ea5c3560b8ba3a00a701101782b4197ea93";
   };
   br2684ctl = {
     version = "2.5.2-r8";
@@ -374,14 +374,14 @@
     sha256 = "b6b0d68e9f6ad625ea2be25b1d6136d9b1aebd6edf3b9d155d7a019f1d7e0ac0";
   };
   fstools = {
-    version = "2026.11.07~5e371ecf-r1";
-    filename = "fstools-2026.11.07~5e371ecf-r1.apk";
+    version = "2026.11.28~b5f65a44-r1";
+    filename = "fstools-2026.11.28~b5f65a44-r1.apk";
     depends = [
       "libc"
       "ubox"
     ];
     provides = [ "fstools-any" ];
-    sha256 = "5fe6d258c05b179807acb1b901954949504cb7811d8a5b64bc5297d53fcaf6a2";
+    sha256 = "c24d85a40ce712fcabbcf7b03ff5d4c9de84723ac76ceb4c63933931e2ffef5e";
   };
   fwtool = {
     version = "2025.10.03~04cd252e-r1";
@@ -705,11 +705,11 @@
     sha256 = "727b46a1ce0ae216d60cbf1e49711a9fcaf2c38af147340547255c04fe4044bf";
   };
   kernel = {
-    version = "6.18.64~1ce271a6016e955ab65061df37373b14-r1";
-    filename = "kernel-6.18.64~1ce271a6016e955ab65061df37373b14-r1.apk";
+    version = "6.18.64~0fd2b9e2556728d6f99c5e1aa6a9e973-r1";
+    filename = "kernel-6.18.64~0fd2b9e2556728d6f99c5e1aa6a9e973-r1.apk";
     depends = [ "libc" ];
     provides = [ "kernel-any" ];
-    sha256 = "843605b5b383445af26b079781b1cc50c3de4ecd5071c0a4651803c75deb718f";
+    sha256 = "9e3a74fd7beb29257bcc70a39b1c7e4f2a4ac9910ac12a775c728161ad622613";
   };
   libatomic1 = {
     version = "15.3.0-r5";
@@ -841,24 +841,24 @@
     filename = "mtd-29.apk";
     depends = [
       "libc"
-      "libubox20261103"
+      "libubox20261127"
     ];
     provides = [ "mtd-any" ];
-    sha256 = "aa3e00d44165753719f11225c2f6097a38a7d68fa3dd3849bd12d190c9a424e8";
+    sha256 = "8e93f5aabffd59311d5884840cda081c3947be7c3367bf3a87f385dbacc447f7";
   };
   procd-ujail = {
     version = "2026.11.03~fb611687-r3";
     filename = "procd-ujail-2026.11.03~fb611687-r3.apk";
     depends = [
-      "libblobmsg-json20261103"
+      "libblobmsg-json20261127"
       "libc"
-      "libubox20261103"
+      "libubox20261127"
       "libubus20261028"
       "libuci20250120"
       "libudebug"
     ];
     provides = [ "procd-ujail-any" ];
-    sha256 = "61db8b2207da4cd139f15a69c7f138ce40d2bc565916766699b8e12e3ccb6ebd";
+    sha256 = "ca3b88e9b1757ee88ae4f9206e5b812b7c7d70e9d9f883dc3086d4b992de5bdd";
   };
   qosify = {
     version = "2026.10.15~143d71d2-r1";
@@ -871,30 +871,30 @@
       "libbpf1"
       "libc"
       "libnl-tiny1"
-      "libubox20261103"
+      "libubox20261127"
       "libubus20261028"
       "tc"
     ];
     provides = [ "qosify-any" ];
-    sha256 = "d5ca10114ca173b7e518383a7c1e9a612bed818aaf3d01a6e6380b7b94f9a257";
+    sha256 = "d4fadbbbacb99bdbd0659e631c8dcb8b22563cd416a936c9211ca16313d20f22";
   };
   snapshot-tool = {
-    version = "2026.11.07~5e371ecf-r1";
-    filename = "snapshot-tool-2026.11.07~5e371ecf-r1.apk";
+    version = "2026.11.28~b5f65a44-r1";
+    filename = "snapshot-tool-2026.11.28~b5f65a44-r1.apk";
     depends = [
       "fstools"
       "libc"
-      "libubox20261103"
+      "libubox20261127"
     ];
     provides = [ "snapshot-tool-any" ];
-    sha256 = "93815677bf56ba39b4af52ef80b7d54cb93a0649201061c799738a00cb576cf3";
+    sha256 = "22d3a52e8c84bc04b0bca657290c0642fada5c5c5ca4692117ad6ea8cf7fc99d";
   };
   uboot-envtools = {
-    version = "2026.10-r3";
-    filename = "uboot-envtools-2026.10-r3.apk";
+    version = "2026.10-r5";
+    filename = "uboot-envtools-2026.10-r5.apk";
     depends = [ "libc" ];
     provides = [ "uboot-envtools-any" ];
-    sha256 = "e7a7ded57878d6611b2b14e2de8aff9fb6e7437f445275a744b5500e2409af46";
+    sha256 = "8600b304fa69a9e31e2e2c20a277561b4bf52e6d6baf9f328a3fe8833f076dbc";
   };
   xtables-legacy = {
     version = "1.8.10-r3";

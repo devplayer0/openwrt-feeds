@@ -3440,13 +3440,13 @@
       "libpcap1"
       "libpcre2"
       "libspandsp3-3"
-      "libwebsockets-openssl"
+      "libwebsockets-openssl23"
       "xmlrpc-c"
       "xmlrpc-c-client"
       "zlib"
     ];
     provides = [ "rtpengine-any" ];
-    sha256 = "8d2c9d68837196b74ae9aada89017bb692b296ca4c801d2ff5d999dbaa4cdf22";
+    sha256 = "86016c6f284c3917afe777a4a5c8c048156257a66490553cec5679eceff944dd";
   };
   rtpengine-no-transcode = {
     version = "11.5.1.49-r2";
@@ -3465,13 +3465,13 @@
       "libopus"
       "libpcap1"
       "libpcre2"
-      "libwebsockets-openssl"
+      "libwebsockets-openssl23"
       "xmlrpc-c"
       "xmlrpc-c-client"
       "zlib"
     ];
     provides = [ "rtpengine-no-transcode-any" ];
-    sha256 = "9d74f795e0cd35abed3a090cbfbb5dd6531c7f02ba8e95d22dc95194e10ad7be";
+    sha256 = "45604de83b143df270e5808f2bace5c5634a552f938cea772ce2999d6d167679";
   };
   rtpengine-recording = {
     version = "11.5.1.49-r2";
@@ -3486,7 +3486,7 @@
       "libopenssl3"
     ];
     provides = [ "rtpengine-recording-any" ];
-    sha256 = "46bc01218e99e9618c3ccb12c82b7f133ceb477b94161d7640be2bdf79b84f1f";
+    sha256 = "68af727580ba4e2f7bdc8cfe4c36e53aff6f7984d9ab5aeb1388cf983dde3f37";
   };
   rtpproxy = {
     version = "2025.11.04~4909e7b7-r2";
@@ -3499,7 +3499,7 @@
       "libsrtp2-1"
     ];
     provides = [ "rtpproxy-any" ];
-    sha256 = "f93a376929e2112a47619c07f93e1f934eebb26b830ecb06ff481273aa6dd430";
+    sha256 = "8550f48212f874060c6aa59fc55be08dce693e8c5df768a4d5ef622633f5f2a4";
   };
   rtpproxy-mod-acct-csv = {
     version = "2025.11.04~4909e7b7-r2";
@@ -3509,7 +3509,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-csv-any" ];
-    sha256 = "40884a0ceb2efc8222313720452af0302f477950d7a34967297621d8936aa0c8";
+    sha256 = "851dad1a31bb6c2ba808ab1035045202f5c5b4f98469a439ba1e15047f80d72c";
   };
   rtpproxy-mod-acct-rtcp-hep = {
     version = "2025.11.04~4909e7b7-r2";
@@ -3519,7 +3519,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-rtcp-hep-any" ];
-    sha256 = "0d6a2d8b5d0a2787385a77e11ffb7ed2ac0a641a1f68aa56288a08e80c818aad";
+    sha256 = "5a66de27ee65dcf900d86da14f12dd79c3b901717cc6670e886278996d96ae80";
   };
   rtpproxy-util-extractaudio = {
     version = "2025.11.04~4909e7b7-r2";

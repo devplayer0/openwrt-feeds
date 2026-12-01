@@ -96,18 +96,18 @@
     sha256 = "d695e9a8edb02bdf854126042f468a492169bc1d06aac97c832257c2b7a260f3";
   };
   bird2 = {
-    version = "2.19.2-r1";
-    filename = "bird2-2.19.2-r1.apk";
+    version = "2.19.3-r1";
+    filename = "bird2-2.19.3-r1.apk";
     depends = [
       "libc"
       "libpthread"
     ];
     provides = [ "bird2-any" ];
-    sha256 = "76954b60e8ac8cf72afc3daa399608acadb23d800510ca8acfa352e52b4630d9";
+    sha256 = "aa9ba56f4586ac481af76d08c6eefce8515c999836a0de53a12ee8c939dc0f5a";
   };
   bird2c = {
-    version = "2.19.2-r1";
-    filename = "bird2c-2.19.2-r1.apk";
+    version = "2.19.3-r1";
+    filename = "bird2c-2.19.3-r1.apk";
     depends = [
       "bird2"
       "libc"
@@ -115,32 +115,32 @@
       "libreadline8"
     ];
     provides = [ "bird2c-any" ];
-    sha256 = "c878b1112e5e63a3e6085b4c7a8b30911a0c00ab5c7221bbc7ca520991b8184c";
+    sha256 = "879f47cf12ac8311955403e40e7187d716b25273fc3be2c7f645d22dcdcf81bd";
   };
   bird2cl = {
-    version = "2.19.2-r1";
-    filename = "bird2cl-2.19.2-r1.apk";
+    version = "2.19.3-r1";
+    filename = "bird2cl-2.19.3-r1.apk";
     depends = [
       "bird2"
       "libc"
     ];
     provides = [ "bird2cl-any" ];
-    sha256 = "d0189fbe5a0e26be3759c49c21dc17365f047ade259c1d04789dbca0870451f0";
+    sha256 = "b592d6149e89c01bd9365f992ed555c40561997dd5c40a8e1f03d3f2c6c9906a";
   };
   bird3 = {
-    version = "3.3.2-r1";
-    filename = "bird3-3.3.2-r1.apk";
+    version = "3.3.3-r1";
+    filename = "bird3-3.3.3-r1.apk";
     depends = [
       "libatomic1"
       "libc"
       "libpthread"
     ];
     provides = [ "bird3-any" ];
-    sha256 = "ddd2fa19f476a60e0e88b54a81c29736a5556ab299be698e91c52dea49584d35";
+    sha256 = "0643ac33db17fa01fa4d18d0cb754b83bfe5bd972fb474a0edabce9b3acec7d6";
   };
   bird3c = {
-    version = "3.3.2-r1";
-    filename = "bird3c-3.3.2-r1.apk";
+    version = "3.3.3-r1";
+    filename = "bird3c-3.3.3-r1.apk";
     depends = [
       "bird3"
       "libc"
@@ -148,17 +148,17 @@
       "libreadline8"
     ];
     provides = [ "bird3c-any" ];
-    sha256 = "db97b3dd3bd5951beb04eb8a38c75f5a27f4263d75d446e2ddeb410fbc6c46dc";
+    sha256 = "03dc866a5e87ed7e6d19170a9b75147d69870e13512fd6a563c1c5872ebe5c6b";
   };
   bird3cl = {
-    version = "3.3.2-r1";
-    filename = "bird3cl-3.3.2-r1.apk";
+    version = "3.3.3-r1";
+    filename = "bird3cl-3.3.3-r1.apk";
     depends = [
       "bird3"
       "libc"
     ];
     provides = [ "bird3cl-any" ];
-    sha256 = "cc4968592502ff429076e8fcbd3847af51ad6fc7c64132c3747333d84dc8b870";
+    sha256 = "29bac137f567401564e0675b5e0ed8436b26825d7eadeacf330320d6c829072b";
   };
   bmx7 = {
     version = "2024.06.11-r2";
@@ -265,7 +265,7 @@
       "luasocket"
     ];
     provides = [ "cjdns-any" ];
-    sha256 = "2e4ed909f0bf8142aa52b6ae700f2e4a6ea991904e0ad45637a8044ba4aa1303";
+    sha256 = "b10668416113cbf2d0f61a855f8aa409477dbdea358a53c22e297f58a639a9fd";
   };
   cjdns-tests = {
     version = "21.1-r7";
@@ -276,7 +276,7 @@
       "librt"
     ];
     provides = [ "cjdns-tests-any" ];
-    sha256 = "4e2a943aef355854eb4193ff5d3940c2bcd0809c5c643f0a26e3cd1d436bf9ac";
+    sha256 = "e8275c67a2959d87a3dced58026d9975b134d78fc7955a9a29279af62415b9c0";
   };
   luci-app-cjdns = {
     version = "1.3-r9";
@@ -288,7 +288,7 @@
       "luci-compat"
     ];
     provides = [ "luci-app-cjdns-any" ];
-    sha256 = "7437af07ce631dd1d2b3cb108ce11f85155eefda41b18b3b4c956d99553752bc";
+    sha256 = "ba3df6567dc4a3d73fc29f35c2a897bbc903feddaf23c0cb7ead79d11a7c5c4d";
   };
   mesh11sd = {
     version = "7.3.1-r1";
@@ -305,7 +305,7 @@
       "owipcalc"
     ];
     provides = [ "naywatch-any" ];
-    sha256 = "962b7be3c5600e6d4d186dde1db59181cc05611bb80cd59cfa3af56dc5257859";
+    sha256 = "80abb65e41c801ec66fa69e2e1ca80fb987aff2cedbd618222433e13d57858b3";
   };
   ndppd = {
     version = "0.2.6-r1";

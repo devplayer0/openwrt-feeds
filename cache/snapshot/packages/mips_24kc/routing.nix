@@ -68,11 +68,11 @@
     filename = "ohybridproxy-2020.05.22~0dfef1eb-r3.apk";
     depends = [
       "libc"
-      "libubox20261103"
+      "libubox20261127"
       "mdnsd"
     ];
     provides = [ "ohybridproxy-any" ];
-    sha256 = "98643cf0acd738d9687ea1c37ec2b00077a06bd59b1063b3b18bb0ceb960cb06";
+    sha256 = "ef0bdff3e0c52bb338aea54033c337bb0d0d9fa07f206db95d48756102fa94d0";
   };
   pimbd = {
     version = "2018.06.19~dbf4e591-r5";
@@ -82,7 +82,7 @@
       "netifd"
     ];
     provides = [ "pimbd-any" ];
-    sha256 = "1298896cef9f4bbc491dc07d37f696aa4094f114f6c27eef6b7ffcbdcb0031bb";
+    sha256 = "ac1e4de81fda8ab9d4e7dcffa60f2dbb9456dd6d05cc0b9863de809c0ffdeee8";
   };
   prince = {
     version = "0.4-r3";
@@ -110,9 +110,9 @@
     filename = "zonestitcher-2020.05.22~0dfef1eb-r3.apk";
     depends = [
       "libc"
-      "libubox20261103"
+      "libubox20261127"
     ];
     provides = [ "zonestitcher-any" ];
-    sha256 = "c36eca954d0ce5c9c39ebdf6d22e8e1337897d71af1503f394947279677f7538";
+    sha256 = "df02eafe10b1362c1d68bf0d3c0dd131bec8960888485fdde25b2f9ed1408ca2";
   };
 }
