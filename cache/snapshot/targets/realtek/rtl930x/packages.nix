@@ -275,8 +275,8 @@
     sha256 = "fc9072787cfebd4c9cab473eabf313eae08816b9d32ba2adfdbccec72ff24dcd";
   };
   base-files = {
-    version = "1730~bdd6a19b10";
-    filename = "base-files-1730~bdd6a19b10.apk";
+    version = "1732~d4448d32d0";
+    filename = "base-files-1732~d4448d32d0.apk";
     depends = [
       "busybox"
       "fstools"
@@ -293,7 +293,7 @@
       "usign"
     ];
     provides = [ "base-files-any" ];
-    sha256 = "01aba0eb55cfc884cdc43ddcddf5e449a1913764f4d4989505d007b18edd7ac7";
+    sha256 = "d3fba7b16a2dc725b4491c43ab2593138e0dd95cee2c11d2661d68f80f89c6ed";
   };
   block-mount = {
     version = "2026.11.28~b5f65a44-r1";
@@ -307,7 +307,7 @@
       "ubox"
     ];
     provides = [ "block-mount-any" ];
-    sha256 = "b2250e3b0cbc26721f37c33c0f1d2f96bdbfe5f2d154157554c10c3f6ad6bec4";
+    sha256 = "6740a851f6803435e09b30e86473c5fec729873ad945f066ab723aeeaf14071e";
   };
   blockd = {
     version = "2026.11.28~b5f65a44-r1";
@@ -319,10 +319,10 @@
       "libblobmsg-json20261127"
       "libc"
       "libjson-c5"
-      "libubus20261028"
+      "libubus20261123"
     ];
     provides = [ "blockd-any" ];
-    sha256 = "1f8facf02299dca2b3c672b642656ea5c3560b8ba3a00a701101782b4197ea93";
+    sha256 = "24193a657a04663e57c2cdead342be8fdd210c1cec15becd206e3fe163754a98";
   };
   br2684ctl = {
     version = "2.5.2-r8";
@@ -345,18 +345,18 @@
     sha256 = "f1490ef76bd1a6dfa59517d7a57a7d2e160f92b167b225f43b5d6a41f4930b8d";
   };
   dropbear = {
-    version = "2026.94-r3";
-    filename = "dropbear-2026.94-r3.apk";
+    version = "2026.95-r1";
+    filename = "dropbear-2026.95-r1.apk";
     depends = [ "libc" ];
     provides = [ "dropbear-any" ];
-    sha256 = "f6257128ddff9f711d245b15a2a180ed1ec0a18bac754e9790537815625e8c36";
+    sha256 = "b8bd059cef5bb34643fcfd523aec3ba087a8ea0e51eebb141c07301470c873fe";
   };
   dropbearconvert = {
-    version = "2026.94-r3";
-    filename = "dropbearconvert-2026.94-r3.apk";
+    version = "2026.95-r1";
+    filename = "dropbearconvert-2026.95-r1.apk";
     depends = [ "libc" ];
     provides = [ "dropbearconvert-any" ];
-    sha256 = "26f99c92f95fad1dfa62f30bb1d5aa0794e62c260c1a546ab52142cf3bdc3dd4";
+    sha256 = "9e81a0fd317fbf4fcaf61891940c16d98feeb7099875f9bf4317c00c44dac4b6";
   };
   ebtables-nft = {
     version = "1.8.10-r3";
@@ -692,8 +692,8 @@
     sha256 = "ce2c91f45811036411f58e43615caf8802c9ed3d442814d592adc781bbd63aa5";
   };
   jool-tools-netfilter = {
-    version = "4.1.15-r1";
-    filename = "jool-tools-netfilter-4.1.15-r1.apk";
+    version = "4.1.15-r3";
+    filename = "jool-tools-netfilter-4.1.15-r3.apk";
     depends = [
       "ethtool"
       "kmod-jool-netfilter"
@@ -702,14 +702,14 @@
       "libnl200"
     ];
     provides = [ "jool-tools-netfilter-any" ];
-    sha256 = "727b46a1ce0ae216d60cbf1e49711a9fcaf2c38af147340547255c04fe4044bf";
+    sha256 = "3af5b673c513324b3c5e259fafb478dadc16189b7124866a7116789b6c1c2897";
   };
   kernel = {
-    version = "6.18.64~0fd2b9e2556728d6f99c5e1aa6a9e973-r1";
-    filename = "kernel-6.18.64~0fd2b9e2556728d6f99c5e1aa6a9e973-r1.apk";
+    version = "6.18.67~8bbbebf4451bd43d957684153de08b48-r1";
+    filename = "kernel-6.18.67~8bbbebf4451bd43d957684153de08b48-r1.apk";
     depends = [ "libc" ];
     provides = [ "kernel-any" ];
-    sha256 = "9e3a74fd7beb29257bcc70a39b1c7e4f2a4ac9910ac12a775c728161ad622613";
+    sha256 = "16968abd3d350a072d3f6e8a2d944adddb22f03b5a0b739c1810b8f49611ced6";
   };
   libatomic1 = {
     version = "15.3.0-r5";
@@ -847,18 +847,18 @@
     sha256 = "8e93f5aabffd59311d5884840cda081c3947be7c3367bf3a87f385dbacc447f7";
   };
   procd-ujail = {
-    version = "2026.11.03~fb611687-r3";
-    filename = "procd-ujail-2026.11.03~fb611687-r3.apk";
+    version = "2026.12.09~bcbe3eda-r1";
+    filename = "procd-ujail-2026.12.09~bcbe3eda-r1.apk";
     depends = [
       "libblobmsg-json20261127"
       "libc"
       "libubox20261127"
-      "libubus20261028"
+      "libubus20261123"
       "libuci20250120"
       "libudebug"
     ];
     provides = [ "procd-ujail-any" ];
-    sha256 = "ca3b88e9b1757ee88ae4f9206e5b812b7c7d70e9d9f883dc3086d4b992de5bdd";
+    sha256 = "9e12cd0fd9c1fba316197bbd2800abfd1bc06335742a0bb0b12f855aa73cab3e";
   };
   qosify = {
     version = "2026.10.15~143d71d2-r1";
@@ -872,11 +872,11 @@
       "libc"
       "libnl-tiny1"
       "libubox20261127"
-      "libubus20261028"
+      "libubus20261123"
       "tc"
     ];
     provides = [ "qosify-any" ];
-    sha256 = "d4fadbbbacb99bdbd0659e631c8dcb8b22563cd416a936c9211ca16313d20f22";
+    sha256 = "79f3c627338040b04cf91ddba3ca3da49e0c1460331cf6ebc01398221f5d3d93";
   };
   snapshot-tool = {
     version = "2026.11.28~b5f65a44-r1";
@@ -890,11 +890,11 @@
     sha256 = "22d3a52e8c84bc04b0bca657290c0642fada5c5c5ca4692117ad6ea8cf7fc99d";
   };
   uboot-envtools = {
-    version = "2026.10-r5";
-    filename = "uboot-envtools-2026.10-r5.apk";
+    version = "2026.10-r6";
+    filename = "uboot-envtools-2026.10-r6.apk";
     depends = [ "libc" ];
     provides = [ "uboot-envtools-any" ];
-    sha256 = "8600b304fa69a9e31e2e2c20a277561b4bf52e6d6baf9f328a3fe8833f076dbc";
+    sha256 = "dd8e3b4cd3a14705684764e4fa0a07b924e5d4346bf77d02b01259b679784cdf";
   };
   xtables-legacy = {
     version = "1.8.10-r3";

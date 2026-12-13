@@ -1,14 +1,14 @@
 # snapshot package feeds for mips_24kc
 {
   sha256sums = {
-    hash = "sha256-4bIG/5PDxd7MpzVfJs5AAPdQiyZI/wfmmBV21owkxuk=";
+    hash = "sha256-yIJnemDCErusbz1y9gNIUEaxulb5UXRf5/hajCdODX8=";
     name = "mips_24kc-sha256sums";
     url = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/sha256sums";
   };
   feeds."base" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/base/";
     sourceInfo = {
-      hash = "sha256-JKMZfTuCy6ubJmw1MzHQkbjO5PHaAHAe/AoSLYRUllg=";
+      hash = "sha256-+17snls0/swtMHq/nvc+oLow8OlZ278nQ6YkWg6Apsc=";
       name = "mips_24kc-base-packages.adb";
       url = "file://${../indexes/mips_24kc-base-packages.adb}";
     };
@@ -21,7 +21,7 @@
   feeds."luci" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/luci/";
     sourceInfo = {
-      hash = "sha256-k3bluFn5T2UpIsGYVcVtIg3ca9VBfZKHMWuij7YXm68=";
+      hash = "sha256-DmJT2BKbZCeI9gpomzBTTKert3bmmraYE8g3O1lE6aY=";
       name = "mips_24kc-luci-packages.adb";
       url = "file://${../indexes/mips_24kc-luci-packages.adb}";
     };
@@ -34,7 +34,7 @@
   feeds."packages" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/packages/";
     sourceInfo = {
-      hash = "sha256-leILI2/QXwonwr8H5SiRfUEa7/mBuwTCuv+tCD4pr+U=";
+      hash = "sha256-4aSxN/5jb8lTClFMK9B+MSw+aTHh251fukd/1oZHJt0=";
       name = "mips_24kc-packages-packages.adb";
       url = "file://${../indexes/mips_24kc-packages-packages.adb}";
     };
@@ -47,7 +47,7 @@
   feeds."routing" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/routing/";
     sourceInfo = {
-      hash = "sha256-L6oZMiIP/PY8Xa6zrar3c9TtzIjGxzE1jDdEvFpnEpU=";
+      hash = "sha256-dXNzxqJk/G+78Dys7ctw0bqhfsiIxFQ1PAek4EWI8J0=";
       name = "mips_24kc-routing-packages.adb";
       url = "file://${../indexes/mips_24kc-routing-packages.adb}";
     };
@@ -60,7 +60,7 @@
   feeds."telephony" = {
     baseUrl = "https://downloads.openwrt.org/snapshots/packages/mips_24kc/telephony/";
     sourceInfo = {
-      hash = "sha256-x+qXJncLMsAsXFLltf3HHq+Sv+30cpYc22gUTqtAIfg=";
+      hash = "sha256-pjVMOwq898/BG6cJazDL73bs3T367+9JreQW6/8tndE=";
       name = "mips_24kc-telephony-packages.adb";
       url = "file://${../indexes/mips_24kc-telephony-packages.adb}";
     };
