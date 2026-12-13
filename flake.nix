@@ -13,10 +13,10 @@
       pkgs = nixpkgs.legacyPackages.${system};
 
       # What `update` regenerates. Each entry becomes a `cache/<release>` tree holding the
-      # ImageBuilder hash and the expanded package feeds for that target's architecture.
+      # ImageBuilder hashes and expanded package feeds for the listed targets.
       pins = [
-        { release = "snapshot"; target = "realtek/rtl930x"; }
-        { release = "25.12.5"; target = "realtek/rtl930x"; }
+        { release = "snapshot"; targets = [ "realtek/rtl930x" "realtek/rtl931x" ]; }
+        { release = "25.12.5"; targets = [ "realtek/rtl930x" ]; }
       ];
 
       vendorIndexes = pkgs.writeShellApplication {
@@ -44,13 +44,19 @@
 
           generate_release() {
             local release="$1"
-            local target="$2"
+            shift
             local destination="$generated/$release"
 
             for attempt in 1 2 3; do
               rm -rf "$destination"
-              if release2nix -o "$destination" "$release" "$target" \
-                && vendor-openwrt-indexes "$destination"; then
+              local ok=true
+              for target in "$@"; do
+                if ! release2nix -o "$destination" "$release" "$target"; then
+                  ok=false
+                  break
+                fi
+              done
+              if [ "$ok" = true ] && vendor-openwrt-indexes "$destination"; then
                 return
               fi
               if [ "$attempt" -lt 3 ]; then
@@ -64,10 +70,10 @@
 
           matched=false
           ${builtins.concatStringsSep "\n" (map
-            ({ release, target }: ''
+            ({ release, targets }: ''
               if [ -z "$release_filter" ] || [ "$release_filter" = '${release}' ]; then
                 matched=true
-                generate_release '${release}' '${target}'
+                generate_release '${release}' ${builtins.concatStringsSep " " (map (t: "'${t}'") targets)}
               fi
             '')
             pins)}
