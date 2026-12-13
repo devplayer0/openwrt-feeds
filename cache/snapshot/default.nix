@@ -81,6 +81,7 @@
   targets.realtek.rtl839x = import ./targets/realtek/rtl839x/default.nix;
   targets.realtek.rtl930x = import ./targets/realtek/rtl930x/default.nix;
   targets.realtek.rtl930x_nand = import ./targets/realtek/rtl930x_nand/default.nix;
+  targets.realtek.rtl931x = import removed '/tmp/tmp.zlS62JrrJQ/snapshot/targets/realtek/rtl931x/default.nix.tmp';
   targets.realtek.rtl931x = import ./targets/realtek/rtl931x/default.nix;
   targets.realtek.rtl931x_nand = import ./targets/realtek/rtl931x_nand/default.nix;
   targets.rockchip.armv7 = import ./targets/rockchip/armv7/default.nix;

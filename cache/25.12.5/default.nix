@@ -71,6 +71,7 @@
   targets.ramips.rt3883 = import ./targets/ramips/rt3883/default.nix;
   targets.realtek.rtl838x = import ./targets/realtek/rtl838x/default.nix;
   targets.realtek.rtl839x = import ./targets/realtek/rtl839x/default.nix;
+  targets.realtek.rtl930x = import removed '/tmp/tmp.zlS62JrrJQ/25.12.5/targets/realtek/rtl930x/default.nix.tmp';
   targets.realtek.rtl930x = import ./targets/realtek/rtl930x/default.nix;
   targets.realtek.rtl930x_nand = import ./targets/realtek/rtl930x_nand/default.nix;
   targets.realtek.rtl931x = import ./targets/realtek/rtl931x/default.nix;
