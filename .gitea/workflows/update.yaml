@@ -28,6 +28,7 @@ jobs:
         with:
           github-token: ${{ secrets.GH_PULL_TOKEN }}
           extra-conf: |
+            extra-experimental-features = nix-command
             extra-substituters = https://nix-cache.nul.ie
             extra-trusted-public-keys = nix-cache.nul.ie-1:BzH5yMfF4HbzY1C977XzOxoPhEc9Zbu39ftPkUbH+m4=
 
@@ -40,6 +41,11 @@ jobs:
           else
             nix run .#update
           fi
+
+      - name: Check generated feeds
+        run: |
+          git add cache/
+          nix flake check --no-build --option allow-import-from-derivation false
 
       - name: Commit and push if changed
         env:
@@ -54,7 +60,6 @@ jobs:
           REPO_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}"
           git remote set-url origin "${REPO_URL/https:\/\//https:\/\/oauth2:${TOKEN}@}"
 
-          git add cache/
           if ! git diff --cached --quiet; then
             if [ -n "$RELEASE" ]; then
               msg="feeds: Refresh ${RELEASE}"

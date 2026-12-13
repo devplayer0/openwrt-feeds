@@ -87,6 +87,9 @@ def main():
     for nix_file in sorted(cache_dir.rglob("*.nix")):
         changed += vendor_file(nix_file, indexes_dir)
 
+    if changed == 0:
+        raise SystemExit(f"no repository indexes found in {cache_dir}")
+
     print(f"Vendored {changed} repository indexes in {cache_dir}", file=sys.stderr)
 
 

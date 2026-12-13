@@ -9,6 +9,7 @@
 
   outputs = { self, nixpkgs, openwrt-imagebuilder }:
     let
+      inherit (nixpkgs) lib;
       system = "x86_64-linux";
       pkgs = nixpkgs.legacyPackages.${system};
 
@@ -27,10 +28,36 @@
         '';
       };
 
+      validateRelease = pkgs.writeText "validate-openwrt-release.nix" ''
+        let
+          destination = builtins.getEnv "OPENWRT_CACHE_DIR";
+          target = builtins.getEnv "OPENWRT_TARGET";
+          variant = builtins.getEnv "OPENWRT_VARIANT";
+          rel = import (destination + "/default.nix");
+          info = rel.targets.''${target}.''${variant};
+          kmodsTarget = info.profiles.extract.kmods_target;
+          kmods = info.kmods.''${kmodsTarget};
+          feeds = info.feeds.feeds;
+          isVendored = src: builtins.substring 0 7 src.url == "file://";
+        in
+        assert builtins.isString info.imagebuilder.sha256 && info.imagebuilder.sha256 != "";
+        assert builtins.isAttrs info.corePackages.packages && info.corePackages.packages != { };
+        assert isVendored info.corePackages.sourceInfo;
+        assert builtins.isAttrs kmods.packages && kmods.packages != { };
+        assert isVendored kmods.sourceInfo;
+        assert builtins.isAttrs feeds && feeds != { };
+        assert builtins.all (f: builtins.isAttrs f.packages && f.packages != { } && isVendored f.sourceInfo) (builtins.attrValues feeds);
+        info.imagebuilder.sha256
+      '';
+
       update = pkgs.writeShellApplication {
         name = "update-openwrt-feeds";
-        runtimeInputs = [ pkgs.coreutils openwrt-imagebuilder.packages.${system}.release2nix vendorIndexes ];
+        runtimeInputs = [ pkgs.coreutils pkgs.nix openwrt-imagebuilder.packages.${system}.release2nix vendorIndexes ];
         text = ''
+          # `release2nix` bundles stock `pkgs.nix`, which requires `nix-command` in
+          # `NIX_CONFIG` on Determinate Nix hosts where `/etc/nix/nix.conf` omits it.
+          export NIX_CONFIG="''${NIX_CONFIG:+$NIX_CONFIG$'\n'}extra-experimental-features = nix-command"
+
           release_filter="''${1:-}"
           root="''${2:-$PWD}"
           if [ ! -e "$root/flake.nix" ]; then
@@ -41,6 +68,28 @@
 
           generated=$(mktemp -d)
           trap 'rm -rf "$generated"' EXIT
+
+          validate_release() {
+            local destination="$1"
+            shift
+
+            for target in "$@"; do
+              local target_file="$destination/targets/$target/default.nix"
+              if [ ! -s "$target_file" ]; then
+                echo "Missing generated target metadata: $target_file" >&2
+                return 1
+              fi
+
+              local t="''${target%%/*}"
+              local v="''${target#*/}"
+              if ! OPENWRT_CACHE_DIR="$destination" OPENWRT_TARGET="$t" OPENWRT_VARIANT="$v" \
+                nix eval --impure --raw --option allow-import-from-derivation false \
+                  --file ${validateRelease} >/dev/null; then
+                echo "Validation failed for $target in $destination" >&2
+                return 1
+              fi
+            done
+          }
 
           generate_release() {
             local release="$1"
@@ -56,7 +105,7 @@
                   break
                 fi
               done
-              if [ "$ok" = true ] && vendor-openwrt-indexes "$destination"; then
+              if [ "$ok" = true ] && vendor-openwrt-indexes "$destination" && validate_release "$destination" "$@"; then
                 return
               fi
               if [ "$attempt" -lt 3 ]; then
@@ -102,6 +151,36 @@
         })
         pins);
 
+      # Force evaluation of every pinned release and target during `nix flake check --no-build`
+      # so broken or incomplete cache refreshes fail CI before they are merged or pushed.
+      mkCacheCheck = { release, targets }:
+        let
+          rel = import (cachePaths.${release} + "/default.nix");
+          checkTarget = targetSpec:
+            let
+              parts = lib.splitString "/" targetSpec;
+              target = builtins.elemAt parts 0;
+              variant = builtins.elemAt parts 1;
+              info = rel.targets.${target}.${variant};
+              kmodsTarget = info.profiles.extract.kmods_target;
+              kmods = info.kmods.${kmodsTarget};
+              feeds = info.feeds.feeds;
+              isVendored = src: lib.hasPrefix "file://" src.url;
+            in
+            assert builtins.isString info.imagebuilder.sha256 && info.imagebuilder.sha256 != "";
+            assert builtins.isAttrs info.corePackages.packages && info.corePackages.packages != { };
+            assert isVendored info.corePackages.sourceInfo;
+            assert builtins.isAttrs kmods.packages && kmods.packages != { };
+            assert isVendored kmods.sourceInfo;
+            assert builtins.isAttrs feeds && feeds != { };
+            assert builtins.all (f: builtins.isAttrs f.packages && f.packages != { } && isVendored f.sourceInfo) (builtins.attrValues feeds);
+            "${targetSpec} ${info.imagebuilder.sha256}";
+          summary = builtins.concatStringsSep "\n" (map checkTarget targets);
+        in
+        pkgs.runCommand "check-openwrt-feeds-${release}" { } ''
+          printf '%s\n' ${lib.escapeShellArg summary} > "$out"
+        '';
+
       # Build an OpenWrt image against the pinned feeds. Emits a `sources` output referencing the
       # fetched ImageBuilder tarball, packages and repository indexes so binary caches can retain
       # and GC-root the fixed-output inputs independently of `out`.
@@ -120,13 +199,20 @@
           postInstall = (old.postInstall or "") + ''
             mkdir -p "$sources"
             ln -s "${old.src}" "$sources/imagebuilder"
-            printf '%s\n' ${nixpkgs.lib.escapeShellArg old.configurePhase} > "$sources/configure-inputs"
+            printf '%s\n' ${lib.escapeShellArg old.configurePhase} > "$sources/configure-inputs"
           '';
         });
     in
     {
       inherit cachePaths;
       lib.build = build;
+
+      checks.${system} = builtins.listToAttrs (map
+        (pin: {
+          name = "cache-${pin.release}";
+          value = mkCacheCheck pin;
+        })
+        pins);
 
       packages.${system}.update = update;
       apps.${system} =
