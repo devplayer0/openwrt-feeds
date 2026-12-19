@@ -48,6 +48,7 @@ jobs:
           nix flake check --no-build --option allow-import-from-derivation false
 
       - name: Commit and push if changed
+        id: push
         env:
           GITEA_TOKEN: ${{ secrets.GITEA_TOKEN }}
           GITHUB_TOKEN: ${{ github.token }}
@@ -68,4 +69,23 @@ jobs:
             fi
             git commit -m "$msg"
             git push
+            echo "rev=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
+
+      # Consumers cache the packages a new pin refers to before OpenWrt replaces them upstream
+      - name: Dispatch the nixfiles pin update
+        if: steps.push.outputs.rev != ''
+        env:
+          TOKEN: ${{ secrets.NIXFILES_DISPATCH_TOKEN }}
+          REV: ${{ steps.push.outputs.rev }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::warning::NIXFILES_DISPATCH_TOKEN is not set; run dev/nixfiles' update-openwrt-feeds workflow by hand"
+            exit 0
+          fi
+
+          curl -fsS -X POST \
+            -H "Authorization: token $TOKEN" \
+            -H "Content-Type: application/json" \
+            -d "{\"ref\": \"master\", \"inputs\": {\"rev\": \"$REV\"}}" \
+            "$GITHUB_SERVER_URL/api/v1/repos/dev/nixfiles/actions/workflows/update-openwrt-feeds.yaml/dispatches"

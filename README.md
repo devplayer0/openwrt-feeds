@@ -67,6 +67,11 @@ nix run .#update
 This rewrites `cache/` for every entry in `pins` in `flake.nix`. Review and commit the result, then
 update the pin in the consuming flake.
 
+The `Update feeds` workflow does the same on `master`. After pushing a refresh, it dispatches
+`dev/nixfiles`' `update-openwrt-feeds` workflow with the new revision, which caches the packages
+its images use before OpenWrt replaces them upstream and proposes the new pin. The dispatch uses
+the `NIXFILES_DISPATCH_TOKEN` Actions secret; if that isn't set, the workflow warns and skips it.
+
 Pass a release to regenerate only that pin:
 
 ```sh
