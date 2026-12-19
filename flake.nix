@@ -54,10 +54,6 @@
         name = "update-openwrt-feeds";
         runtimeInputs = [ pkgs.coreutils pkgs.nix openwrt-imagebuilder.packages.${system}.release2nix vendorIndexes ];
         text = ''
-          # `release2nix` bundles stock `pkgs.nix`, which requires `nix-command` in
-          # `NIX_CONFIG` on Determinate Nix hosts where `/etc/nix/nix.conf` omits it.
-          export NIX_CONFIG="''${NIX_CONFIG:+$NIX_CONFIG$'\n'}extra-experimental-features = nix-command"
-
           release_filter="''${1:-}"
           root="''${2:-$PWD}"
           if [ ! -e "$root/flake.nix" ]; then
@@ -67,7 +63,14 @@
           cd "$root"
 
           generated=$(mktemp -d)
-          trap 'rm -rf "$generated"' EXIT
+          nix_conf=$(mktemp -d)
+          trap 'rm -rf "$generated" "$nix_conf"' EXIT
+
+          # `release2nix` and the validation below run nixpkgs' `nix`, which can reject the host's
+          # `/etc/nix/nix.conf` (Determinate Nix adds keys and features it can't parse) and then
+          # fails every prefetch. They only need the daemon, so give them a config of their own.
+          echo 'experimental-features = nix-command' > "$nix_conf/nix.conf"
+          export NIX_CONF_DIR="$nix_conf"
 
           validate_release() {
             local destination="$1"
