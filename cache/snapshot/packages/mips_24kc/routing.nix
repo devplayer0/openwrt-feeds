@@ -8,7 +8,7 @@
       "librt"
     ];
     provides = [ "ahcpd-any" ];
-    sha256 = "a6f8cdaeb0a48c4e236184e3e00032e25d2205f6196de0ca83a9bcf0891b241c";
+    sha256 = "daa30e5d49712599df813a083975c0cced46e3452e3d9008de63b41fa72b0bd2";
   };
   babel-pinger = {
     version = "0.1-r1";
@@ -18,7 +18,7 @@
       "librt"
     ];
     provides = [ "babel-pinger-any" ];
-    sha256 = "e0f5703f6e33973f929bba69a31cc81fddb5cba1cda4e3b85c088058b5fa0752";
+    sha256 = "114992ffaddb716895f630e98e23a139d4064c195ae2fe2e944da081dc978e3c";
   };
   batmand = {
     version = "2022.12.31~2f62b17d-r3";
@@ -29,7 +29,7 @@
       "libpthread"
     ];
     provides = [ "batmand-any" ];
-    sha256 = "cc6cc26ed5e141089754abc187ddef76d79a44dc9953c6e3f0c6851e27940fe6";
+    sha256 = "9ca60a8a0e187d11d44ecfde54fc85695cae0e0f29dac2e6e1f6c4d4cad4094e";
   };
   luci-app-cjdns = {
     version = "1.3-r9";
@@ -41,7 +41,7 @@
       "luci-compat"
     ];
     provides = [ "luci-app-cjdns-any" ];
-    sha256 = "f48b04800f12bf9401a78e1e3b1f73dbf445e60fbdf5d01e4bad0f4289852c8e";
+    sha256 = "5c4c0e0187715db0936d81ad1e145721c9f44ddeb54a30da0518d33f2e21f5c0";
   };
   naywatch = {
     version = "1-r8";
@@ -51,7 +51,7 @@
       "owipcalc"
     ];
     provides = [ "naywatch-any" ];
-    sha256 = "4f19c50c708f41394c1a1eb8e9bed338277a426c802113d7493d7ef42601962b";
+    sha256 = "c9f1577c17d25ba953b5a1da2a0b197146e3d9c4e477d29ddfdf51d1555842d2";
   };
   ndppd = {
     version = "0.2.6-r1";
@@ -61,7 +61,7 @@
       "libstdcpp6"
     ];
     provides = [ "ndppd-any" ];
-    sha256 = "388f6c61d91e0215b5c2eff1c667791383b63bb551604258321f77dccb96357d";
+    sha256 = "d8df85db8806fb381991d9d64dcb5e9639bd6942ca720a6ac5c927935912d283";
   };
   ohybridproxy = {
     version = "2020.05.22~0dfef1eb-r3";
@@ -72,7 +72,7 @@
       "mdnsd"
     ];
     provides = [ "ohybridproxy-any" ];
-    sha256 = "ef0bdff3e0c52bb338aea54033c337bb0d0d9fa07f206db95d48756102fa94d0";
+    sha256 = "bf3db5a5673b915c81e559912071a35635e750ffcffab8fa66472259c9821588";
   };
   pimbd = {
     version = "2018.06.19~dbf4e591-r5";
@@ -82,7 +82,7 @@
       "netifd"
     ];
     provides = [ "pimbd-any" ];
-    sha256 = "ac1e4de81fda8ab9d4e7dcffa60f2dbb9456dd6d05cc0b9863de809c0ffdeee8";
+    sha256 = "6c39c4693a54a9485e1ab59cf01a1d749dbbb23e09b1ca8aa2bb166f37e5ab72";
   };
   prince = {
     version = "0.4-r3";
@@ -93,7 +93,7 @@
       "libpthread"
     ];
     provides = [ "prince-any" ];
-    sha256 = "2c91a76aea8d2e6cc555e3098b8d618c1017113625dd070e8f7e0b2b8f3c9963";
+    sha256 = "eea319b5cbad93989d7e984bc434aaf6ac3798cc97ec6b8e04272799c024d7fc";
   };
   vis = {
     version = "2013.04.07~7710cce4-r10";
@@ -103,7 +103,7 @@
       "libpthread"
     ];
     provides = [ "vis-any" ];
-    sha256 = "e52d7ae463a92bb0a515cbb7991d9402dd4b6c8cac98094512d8e901f28e682c";
+    sha256 = "4290a1578c8d71ab1e4faa00d202ce3ea5cf47765b5a4f4bbf3ade9973a7569e";
   };
   zonestitcher = {
     version = "2020.05.22~0dfef1eb-r3";
@@ -113,6 +113,6 @@
       "libubox20261127"
     ];
     provides = [ "zonestitcher-any" ];
-    sha256 = "df02eafe10b1362c1d68bf0d3c0dd131bec8960888485fdde25b2f9ed1408ca2";
+    sha256 = "e7569c3813ffa11b189ae65fbced73f3121fa826b7d2984d1d041a103d50cec3";
   };
 }
