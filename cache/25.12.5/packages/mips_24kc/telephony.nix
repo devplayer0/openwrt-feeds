@@ -15,7 +15,7 @@
       "zlib"
     ];
     provides = [ "asterisk-any" ];
-    sha256 = "fbd2f204cb391e4d149a9d745b5c872c9e965e2673503cbbfd09264cca135f46";
+    sha256 = "5dbc5eae28d4ad12b54fe3a08152a2552e87710aab0912595e625dc9a7a0b029";
   };
   asterisk-app-adsiprog = {
     version = "23.1.0-r1";
@@ -26,7 +26,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-adsiprog-any" ];
-    sha256 = "e841f05d60cfe35f0913c87eba0204fa30f5ad83b2d50374ef913f2208112743";
+    sha256 = "3343cd38ffccbbf83f54deee38c324d6813c2af61cf4056c9348a560b7d90625";
   };
   asterisk-app-agent-pool = {
     version = "23.1.0-r1";
@@ -36,7 +36,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-agent-pool-any" ];
-    sha256 = "06f5a9e968b7064f189aea3d2e7a66d6b6891cfb529bb82d569c936fbc5aedb7";
+    sha256 = "a5837c2f1bb17fae6e90deec716b66452147c0054c808b604b5de65e4216bc17";
   };
   asterisk-app-alarmreceiver = {
     version = "23.1.0-r1";
@@ -46,7 +46,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-alarmreceiver-any" ];
-    sha256 = "73678009142fe0acd6b64969b808fb36504914820d5c44d169f50c6eb3cb3082";
+    sha256 = "c1d877f12cb32b88624e56f135ff122c5f339daf3c58de3b6519b016b9802f24";
   };
   asterisk-app-amd = {
     version = "23.1.0-r1";
@@ -56,7 +56,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-amd-any" ];
-    sha256 = "199273ae2c741545b44f22a02ebffe17c38f3e15eae9bed7c849b554d4ab40c2";
+    sha256 = "cf2e94c22e8e709086a28aad1b80feaf9aad7b60fe585475d751d33fb8a8e316";
   };
   asterisk-app-attended-transfer = {
     version = "23.1.0-r1";
@@ -66,7 +66,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-attended-transfer-any" ];
-    sha256 = "c420967b0650fdfb952894ddd7b365738f7ca1b326bcdb7dd1208efe85c893ef";
+    sha256 = "96815d083807d5bafb37b030b817ea73a25a9971c4c53076a7bcb4127deac5b2";
   };
   asterisk-app-audiosocket = {
     version = "23.1.0-r1";
@@ -77,7 +77,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-audiosocket-any" ];
-    sha256 = "6ccf31a0f56a8bdc470fd6b4078063887ccdae6338d25a8e0e892a35b2d94b7e";
+    sha256 = "08643176f25687b5f83b71fccd73d23779c5aabc76e7bda9c85096418e9591eb";
   };
   asterisk-app-authenticate = {
     version = "23.1.0-r1";
@@ -87,7 +87,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-authenticate-any" ];
-    sha256 = "d2567fecf1aee229ad627d912814e890b6d049229cc75096331ab7fc6bed1c81";
+    sha256 = "4541bba1bc218145880e111a0ca6de1f066c0e4395be3b177ebd86affa15ca6c";
   };
   asterisk-app-blind-transfer = {
     version = "23.1.0-r1";
@@ -97,7 +97,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-blind-transfer-any" ];
-    sha256 = "058d0976905cde104a27a0ded7f4a126bfa442bd86c1a5bd3529aae0f1d67a9f";
+    sha256 = "87e7a5a48681b34ea618677fb88ccc08192b1c7047dc01e4e55e1fae3590bf93";
   };
   asterisk-app-bridgeaddchan = {
     version = "23.1.0-r1";
@@ -107,7 +107,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-bridgeaddchan-any" ];
-    sha256 = "2e478fa06742b66a071032f24ffe0ddd9343366018e56e44ff0e82317fe9614c";
+    sha256 = "c5f7dde728aa5ad1df7593e67cc2e37908c970076a9eac05bd11d8a0846e8f2d";
   };
   asterisk-app-bridgewait = {
     version = "23.1.0-r1";
@@ -118,7 +118,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-bridgewait-any" ];
-    sha256 = "45db281357f444c6d8c03687bd88b595ae4c488a2656b00255cff1320287c216";
+    sha256 = "17debe107c2acb30a74b55574d7be2bd4fcad04d43f72a7b184b3da87e602a6b";
   };
   asterisk-app-broadcast = {
     version = "23.1.0-r1";
@@ -128,7 +128,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-broadcast-any" ];
-    sha256 = "ad73887060bc7f57d098402c8bb1f524d4997e8ac09612f54daa2de84bd965a3";
+    sha256 = "9492ca88600f588686788274cae21514f5bcbe4b30a78a482595997b5e76df38";
   };
   asterisk-app-celgenuserevent = {
     version = "23.1.0-r1";
@@ -138,7 +138,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-celgenuserevent-any" ];
-    sha256 = "7a3515dd116d84e3acf181231e45d20aeaeb2e157466242cf652fd5f42f33504";
+    sha256 = "2c51cb8d2f5e1a077c907750e94cf890b582755464329ede7a4fa33cfebcbe71";
   };
   asterisk-app-chanisavail = {
     version = "23.1.0-r1";
@@ -148,7 +148,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-chanisavail-any" ];
-    sha256 = "f5daa6b02c1d83144e049c3f072910ce914f35a302bcd373b027c20b7a328342";
+    sha256 = "6bdabe4fe73cd2d47d11221a8cd934a6b8cddd95717b306811002b289f0de0e7";
   };
   asterisk-app-channelredirect = {
     version = "23.1.0-r1";
@@ -158,7 +158,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-channelredirect-any" ];
-    sha256 = "f9e569db8702e4ba698393f0203db7cd0b55c18a828f23a6b11769519cc4e35a";
+    sha256 = "aad2b26c00d2ae53d45117189a81a58b86a3f39546c2cad2562471386c2be46c";
   };
   asterisk-app-chanspy = {
     version = "23.1.0-r1";
@@ -168,7 +168,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-chanspy-any" ];
-    sha256 = "6d74d02e75d7e50de2c5c501c70bc733401b1d9f207bce616b6d4a20c8c120d7";
+    sha256 = "4f6264da4ad44f9475f8fe73bcdeefa6cdf5e8686de61b972756d3c348bfb9ed";
   };
   asterisk-app-confbridge = {
     version = "23.1.0-r1";
@@ -181,7 +181,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-confbridge-any" ];
-    sha256 = "d0062e0a68465013a7edb9aecfa2de6ec56564dc2951e86effa5fc928342dbbf";
+    sha256 = "191332433bd22edda421286e6d4510e54892e054f623b13c1304245b07e05d99";
   };
   asterisk-app-controlplayback = {
     version = "23.1.0-r1";
@@ -191,7 +191,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-controlplayback-any" ];
-    sha256 = "b46fff6c5e4d534d02b0ece07898edc9dcf604b03f56fa6dff123b7264564e2a";
+    sha256 = "987f76592706a7af8c0f2858ac2fe0027bf49d9795b74c2a345053e453df9add";
   };
   asterisk-app-dictate = {
     version = "23.1.0-r1";
@@ -201,7 +201,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-dictate-any" ];
-    sha256 = "4f15d9a35dfc89349e045365e4993f662fb66c056318d4a130cb7ef2ef9b383a";
+    sha256 = "6d8ab3be163b16312ddba5a044999f93abbb601e7ed35e0a283530e50811b25a";
   };
   asterisk-app-directed-pickup = {
     version = "23.1.0-r1";
@@ -211,7 +211,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-directed-pickup-any" ];
-    sha256 = "5a316ed9720054ac6d510c254957da63385f974fdc0368646952fe58006aa210";
+    sha256 = "dcaddc63b48da699b67b2cdf094be864a8f0b85e290861c4e11b8162a91e00b1";
   };
   asterisk-app-directory = {
     version = "23.1.0-r1";
@@ -221,7 +221,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-directory-any" ];
-    sha256 = "8f5da0eaa2880105002b546bf4f8d2595f061865d27884d877e349af9f105e31";
+    sha256 = "35c8a2f5e9e2bc8733846eac231a67b171a395e7fb5105a19053b69331d7fe6a";
   };
   asterisk-app-disa = {
     version = "23.1.0-r1";
@@ -231,7 +231,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-disa-any" ];
-    sha256 = "0266fc0921717bac882db48c365ea7454d84c6382d182a155a2dceb2bc71c44f";
+    sha256 = "18b5ddba7fb55514feae71174c45c3dcd50fde46fd3405edcf3429dd0d55e9bc";
   };
   asterisk-app-dtmfstore = {
     version = "23.1.0-r1";
@@ -241,7 +241,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-dtmfstore-any" ];
-    sha256 = "7517c93c24ff3f52fd1638c3d05694c8d7c5f442ce768449867a1ba6d6f66e79";
+    sha256 = "1ed18bd2123d7f07e93439fdbc2073e357d727a241a5613e27cf8fe7e20aa587";
   };
   asterisk-app-dumpchan = {
     version = "23.1.0-r1";
@@ -251,7 +251,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-dumpchan-any" ];
-    sha256 = "dab48e7486716bb6cf35028145c47bbcff1cad7b4f15ce67dffa07fd65bc3fac";
+    sha256 = "13f9f87d1170c93288758d58d61d8eaf0d7ce03318ae4fa9789efa224a3ae61c";
   };
   asterisk-app-exec = {
     version = "23.1.0-r1";
@@ -261,7 +261,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-exec-any" ];
-    sha256 = "2b0cbfa558270e9434ec05ce5df0eff866c4583335c53f7fe652c65089e1d38f";
+    sha256 = "b40fc7f7ecbc0fd39a5eeb4548e3b532ff569b4e9a36a5ac1bd1954c0565364c";
   };
   asterisk-app-externalivr = {
     version = "23.1.0-r1";
@@ -271,7 +271,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-externalivr-any" ];
-    sha256 = "65eb4a710773d4c30639493d9ce6736773ad1a1f17d2cdd32e40b25de9cba8d1";
+    sha256 = "6bd4ae9b536288bc0c3e481cd02cc9ec65ef91a5786d57cf96e4647820f2bdd1";
   };
   asterisk-app-festival = {
     version = "23.1.0-r1";
@@ -281,7 +281,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-festival-any" ];
-    sha256 = "93c47ebf5ed98b3028c2061023bf5b9ed88cb1375b726f94d98fe67657637edf";
+    sha256 = "f8949af005930b6ba1347ae5d74bea9bcba501d2d55255889e0d356fdc301ced";
   };
   asterisk-app-flash = {
     version = "23.1.0-r1";
@@ -292,7 +292,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-flash-any" ];
-    sha256 = "7ea0d8d8e0c54fcd439c1e5c5086b7c9970adb5d2633e62eab8ba329f0a070e4";
+    sha256 = "716d435e50c7fa0e1c48fbd40aebcfe2b82b8180efee7c51e76dd050594a232c";
   };
   asterisk-app-followme = {
     version = "23.1.0-r1";
@@ -302,7 +302,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-followme-any" ];
-    sha256 = "597590ef927ebd67f4b25e028e96f1033330dbee5c61150fc9f9d78fb3a948c3";
+    sha256 = "5d3976fd3565044ec40b77281454dbf72b3cf096f450237aa9a6fc187fe9152b";
   };
   asterisk-app-getcpeid = {
     version = "23.1.0-r1";
@@ -313,7 +313,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-getcpeid-any" ];
-    sha256 = "38ebe06e41a3c36239efbaf8f99c955f7c2a3a346b6ec0557b35880e55bc106f";
+    sha256 = "17c41c69691298e27dcbae754226dd9ad83ff63ead3e5c88e5e8fd5f1afb4a31";
   };
   asterisk-app-if = {
     version = "23.1.0-r1";
@@ -323,7 +323,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-if-any" ];
-    sha256 = "d1644a6b56026b3e68646f90f88495f6605dc3567e565981045b9776b51241b2";
+    sha256 = "0df98c6f1ddf0becfe5143827279cbd427fa8fb166b3521156416e2fe23e8c68";
   };
   asterisk-app-ivrdemo = {
     version = "23.1.0-r1";
@@ -333,7 +333,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-ivrdemo-any" ];
-    sha256 = "14bdd6652f7bcf5bbec851c8486373dddd8b80d974241657874580ca66a70075";
+    sha256 = "b040c0ad929b3f57acf6cdaf6d226c7ba73bc53e895b021875118f4506b1f756";
   };
   asterisk-app-mf = {
     version = "23.1.0-r1";
@@ -343,7 +343,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-mf-any" ];
-    sha256 = "849ae0717e70e5d41a74a0908e8ddf008656d421b66f0982ad433210fca1bedc";
+    sha256 = "519a8b6e438c14a47da75e58679c5782371078e1414f744fadaeabd9743108be";
   };
   asterisk-app-milliwatt = {
     version = "23.1.0-r1";
@@ -353,7 +353,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-milliwatt-any" ];
-    sha256 = "d3c9c5f34c0c86ab15db04fe50492c6ce8b3784f5ec38341b4ed18c3851c6ef6";
+    sha256 = "a462064ad7cc81b53a3f4cb17be0a682a75c117d322fa432d85c5b03945c9cf2";
   };
   asterisk-app-minivm = {
     version = "23.1.0-r1";
@@ -363,7 +363,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-minivm-any" ];
-    sha256 = "a98ace65f052fb7c8e82b6766985b8bc2e86d4fdc89162b4c636a9398851afb1";
+    sha256 = "586d5e7427c25cdf5be54f564e27a0217fb3b046f06a248f54b40c097bc286c0";
   };
   asterisk-app-mixmonitor = {
     version = "23.1.0-r1";
@@ -373,7 +373,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-mixmonitor-any" ];
-    sha256 = "b977ab6c6f56f40fa2d0452dcc4e5c20aed9784beeae8a6ab9c544680a6e5a9a";
+    sha256 = "339cf517493e0007ac8192c2576aa1b0a513fe45a0e31d2223e985b2cc6a7ca5";
   };
   asterisk-app-morsecode = {
     version = "23.1.0-r1";
@@ -383,7 +383,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-morsecode-any" ];
-    sha256 = "ad62cb2f3577278cf8a44c5caa72d53983ef493df5d892e8f4686726ccdbc7bd";
+    sha256 = "191decabe244ff831cb3ac5b28d06594acac0921eeabb4e67af32187d912dd3c";
   };
   asterisk-app-mp3 = {
     version = "23.1.0-r1";
@@ -394,7 +394,7 @@
       "mpg123"
     ];
     provides = [ "asterisk-app-mp3-any" ];
-    sha256 = "bf10c1bacbe2c5e3cb6a7ec4874fdd457723f0342253ffe06cbb81a1ecad9b12";
+    sha256 = "04de10c47637896a4467d48c9d0bf42b6a690da3a6670d8dae7b1f1a735c3de7";
   };
   asterisk-app-originate = {
     version = "23.1.0-r1";
@@ -404,7 +404,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-originate-any" ];
-    sha256 = "2e325d19aae53be03b9bcf85fd46cb6bcbd43d5bd6cd0011a68898588fd96c04";
+    sha256 = "ace68e8e0927c42d8839f4db39ab84284ca50bdb07da3b8ac172ada888b44ee0";
   };
   asterisk-app-page = {
     version = "23.1.0-r1";
@@ -415,7 +415,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-page-any" ];
-    sha256 = "f4500374ad95eda83bbd8fb7e2a832e2c6dd4a8e3a733e45c24a30cf6f2fa5f5";
+    sha256 = "48f05ca4e4d539071ec28b0e3a2f9708bcac198602e405e9390036e47c58c47e";
   };
   asterisk-app-playtones = {
     version = "23.1.0-r1";
@@ -425,7 +425,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-playtones-any" ];
-    sha256 = "0c91fb903cdc0bdfc851b6fdbcb9707567f85539b717f39e9c3f5a4454814040";
+    sha256 = "c001225942728e06be8bf2cd9a343ba773e654e17a33532a4bc14df60b14e9bf";
   };
   asterisk-app-privacy = {
     version = "23.1.0-r1";
@@ -435,7 +435,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-privacy-any" ];
-    sha256 = "06999d73e5d3b386da9e017a5e1f4a3a5c0f9320bf30ec6a859c2f74844c6219";
+    sha256 = "e57bee38d3a63f04ad268c8b65a78cc6801ae59eacdcf9f48d751a124f7fbd8e";
   };
   asterisk-app-queue = {
     version = "23.1.0-r1";
@@ -445,7 +445,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-queue-any" ];
-    sha256 = "b4980aafccf123cf75965a718f2a2484a87b79d6f98062ea7e591a4c0051c089";
+    sha256 = "24eda5e5268e129533754c896b805706e1890c9233912b191639d3c9e872eb67";
   };
   asterisk-app-read = {
     version = "23.1.0-r1";
@@ -455,7 +455,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-read-any" ];
-    sha256 = "a8a0a13392f5f4db4a127dcab52b7ac88e027f3b07111ed6934201a005c3e5ec";
+    sha256 = "b249de2acf9c0865ea1ee3e3004e5977d25368304cac9ae3e9ec27bba904244b";
   };
   asterisk-app-readexten = {
     version = "23.1.0-r1";
@@ -465,7 +465,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-readexten-any" ];
-    sha256 = "4c7a9de3bd85ce24d0889f12e8ef670937a077c873b7373fc81ca3e41e04d6d2";
+    sha256 = "199ad2096d488227665202bcfd0a46ded287f11f77a66873559798b1a501427f";
   };
   asterisk-app-record = {
     version = "23.1.0-r1";
@@ -475,7 +475,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-record-any" ];
-    sha256 = "81dc1fe9268899decafdba60c5164d444b9918aa077dba8cae66a397c427bea3";
+    sha256 = "24b88b0c2b4dbd5ad06fa0315c17aeefdf0e6f0091c7ebc9eb9aa2e82317ac8d";
   };
   asterisk-app-reload = {
     version = "23.1.0-r1";
@@ -485,7 +485,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-reload-any" ];
-    sha256 = "603f7836c2a99af17ffcddcc89eede71cd07ced94da31e72e752f2298ed0edea";
+    sha256 = "1d6653600617593b83bf2f0f29d189f17d4d548b0fb03803de95d52c2a45336c";
   };
   asterisk-app-saycounted = {
     version = "23.1.0-r1";
@@ -495,7 +495,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-saycounted-any" ];
-    sha256 = "ea8a1c0a10fc73c33518065c853f00da80789e28892b34d62966d53e5ecf315d";
+    sha256 = "b77e0d0a3ad694a7a4f7b3d703762181d30d69cf5c2d3fb9546dc1f0d7b4e2bc";
   };
   asterisk-app-sayunixtime = {
     version = "23.1.0-r1";
@@ -505,7 +505,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-sayunixtime-any" ];
-    sha256 = "67e452eac68ca64d965c58341ef6bb5878961196bac2ee1b821425da2daff9b3";
+    sha256 = "f88308b077cb7c6d5ddec9df4ce10a112f7f4544e6dd9a110bf47ec7f2effd21";
   };
   asterisk-app-senddtmf = {
     version = "23.1.0-r1";
@@ -515,7 +515,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-senddtmf-any" ];
-    sha256 = "4a65a6d6f52ff11317da1d7f4b5f97791b31bb11eff0b2c9a9dbc4c4ea3c75df";
+    sha256 = "d332bb65e154426cefdbe9897c0e7ce2eb8509b5d49e736b72a95c27862565b4";
   };
   asterisk-app-sendtext = {
     version = "23.1.0-r1";
@@ -525,7 +525,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-sendtext-any" ];
-    sha256 = "9eb4ef26c1a098c0d49a1b1e097266f5bb7739623bedfc7e8129185aeff387c7";
+    sha256 = "a34c3f5bc5e947c99a2e2988c7498c4261f7432ccfb12da89a1ec78ee1939195";
   };
   asterisk-app-sf = {
     version = "23.1.0-r1";
@@ -535,7 +535,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-sf-any" ];
-    sha256 = "6a271941b816fd5680eee447ad25aea91e72213f87ea1f3c6d502c42693f7a42";
+    sha256 = "f6e2e67f1dc990fed0d742a160c84968e552187c1bfffebd4f0f0d1bd6e172a6";
   };
   asterisk-app-signal = {
     version = "23.1.0-r1";
@@ -545,7 +545,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-signal-any" ];
-    sha256 = "6ef6bcedbd53c9b57c89f94838eaad6371bc36daeceb40556532d7a44fc96b57";
+    sha256 = "4a8e09c37554e4736e481d85d8c2709d103fb9b4f8f60cffe02a1aeb6a3a9e2f";
   };
   asterisk-app-skel = {
     version = "23.1.0-r1";
@@ -555,7 +555,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-skel-any" ];
-    sha256 = "abb2d31b90a83f761ae95b962a015c90b600fca1bbb6ca9822538f0cedd7b845";
+    sha256 = "3391ecd27be843cc42151debdd8f47ecf8992f1ee108c44ea40aa218ac7cc141";
   };
   asterisk-app-sms = {
     version = "23.1.0-r1";
@@ -565,7 +565,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-sms-any" ];
-    sha256 = "aefac0ef4bd1af48c61cfcf070d4974acd1fed1cc1fd9c193cdf360836a8d0a4";
+    sha256 = "fa5192b274431a9a70cff8388aefee154fe4afe6e7d4b9c01024571b6c941b45";
   };
   asterisk-app-softhangup = {
     version = "23.1.0-r1";
@@ -575,7 +575,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-softhangup-any" ];
-    sha256 = "9a814986e29dfb493f38e5210e282ee6fb51469a5a96ce9bd82eecc8795c7d6b";
+    sha256 = "e7075c84db6c3540a7ff372e2ecc13a79262caaa042ba0ab5b8e1d9c4d7c6ae4";
   };
   asterisk-app-speech = {
     version = "23.1.0-r1";
@@ -586,7 +586,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-speech-any" ];
-    sha256 = "905c5fd4a9a52cf3507d2a5c9dd13eabb1cd36a9b9a6aa12b82b9f085324af5a";
+    sha256 = "5be1b70d42206f9bd65ed5fbb33f4ee3cf2f9851ab5e02f5b81a2a91cf1b1718";
   };
   asterisk-app-stack = {
     version = "23.1.0-r1";
@@ -597,7 +597,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-stack-any" ];
-    sha256 = "c85ad264c399b0dc6050f752ec15d08b8d586861945ddc464483eb716a046c93";
+    sha256 = "915f5d8b4c97771f44aad1a7f27917fd5b708d84ecc9857b1492af024818fe4d";
   };
   asterisk-app-stasis = {
     version = "23.1.0-r1";
@@ -608,7 +608,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-stasis-any" ];
-    sha256 = "1b89441ca411086d420b36a3e61067310552d7d98ec18cff918578ad7b54bffb";
+    sha256 = "c754c6a4173804be78eac4fb1efee0c45c3d9d5724fe2fc526d3e599f7b1de14";
   };
   asterisk-app-statsd = {
     version = "23.1.0-r1";
@@ -619,7 +619,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-statsd-any" ];
-    sha256 = "1264d7de34d7c83b08d4b2a5dfa3f0cf94500ee11bfd245d37b0e62bb3aedc27";
+    sha256 = "8cb39729471c26a5bf423150acd9344202a6e957f3ca215ee9321ab022291d92";
   };
   asterisk-app-stream-echo = {
     version = "23.1.0-r1";
@@ -629,7 +629,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-stream-echo-any" ];
-    sha256 = "0a129c4df0579d485b32f0f4946575763ea9b36363815cb5265c5af76d449cf1";
+    sha256 = "54e42900ee7e2dde0a2b57c188c4035a27505808850e785f67921832e598b808";
   };
   asterisk-app-system = {
     version = "23.1.0-r1";
@@ -639,7 +639,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-system-any" ];
-    sha256 = "441bc3b258cb7f0175bee13c5134d1b2c3f98caa361ff440c5f4869fa710d96c";
+    sha256 = "053ecee66c52addc51354a00f9c5b0de9dd62ea1b3ef411a9d59599e4122a39c";
   };
   asterisk-app-talkdetect = {
     version = "23.1.0-r1";
@@ -649,7 +649,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-talkdetect-any" ];
-    sha256 = "1355fdceadf4860b50c792cc253f95597693aa9fe8a0536a35ae2dfae8d78d6b";
+    sha256 = "1a335cd6f271a6bd84eef58a57dafc945c089f8e77ac05afee19d0ebdfab067f";
   };
   asterisk-app-test = {
     version = "23.1.0-r1";
@@ -659,7 +659,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-test-any" ];
-    sha256 = "7e8542ac74e6cf5749ad697afead9ec4d847b243eccbe1cca058b45832a23570";
+    sha256 = "909215a7da4646c9cb7db581268a6c4f1bf47c843f908d306726b9e793e2c9ea";
   };
   asterisk-app-transfer = {
     version = "23.1.0-r1";
@@ -669,7 +669,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-transfer-any" ];
-    sha256 = "2f5561c72a202afa7039a086b319cc5eec21bb007046698fa6d7ec07c46c1bac";
+    sha256 = "b766471d54eefa61a2802ed93d9d7213e62f803d95335ee17fb9113111f12d35";
   };
   asterisk-app-userevent = {
     version = "23.1.0-r1";
@@ -679,7 +679,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-userevent-any" ];
-    sha256 = "e24754f44e955e70690608973f1781fedcfb5674e800d563689096b6b9f68fd8";
+    sha256 = "8c8fcbe71dc89728091f1c271570fa8511cd0fbea4f616a22418aac0c499cdc3";
   };
   asterisk-app-verbose = {
     version = "23.1.0-r1";
@@ -689,7 +689,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-verbose-any" ];
-    sha256 = "451b423af37e9bd120bb0ac8f1aba102c9248e8b686a6f170b7d46a08d996271";
+    sha256 = "ff96b9cba5e35c507bafd6f9663cff7c0551a98224eaa3b0d728eadf95f9e034";
   };
   asterisk-app-voicemail = {
     version = "23.1.0-r1";
@@ -699,7 +699,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-voicemail-any" ];
-    sha256 = "4d3ff4a6d1ae6abfc453ec43232be07224980c827e020f6a0afcebbad370c2f7";
+    sha256 = "7b9bce578a617df399e3ae56b7201ae27adee86a6363b79eb7abaadff1420aaf";
   };
   asterisk-app-voicemail-odbc = {
     version = "23.1.0-r1";
@@ -710,7 +710,7 @@
       "unixodbc"
     ];
     provides = [ "asterisk-app-voicemail-odbc-any" ];
-    sha256 = "31f28ee47608726fd1e6f35572f250b77cabbc78a9e009ba0e53c6ef68a2445b";
+    sha256 = "5709d57bcbf80e0327a9c613c8897c1204b139f660c60dfa8b2820547290b6af";
   };
   asterisk-app-waitforcond = {
     version = "23.1.0-r1";
@@ -720,7 +720,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-waitforcond-any" ];
-    sha256 = "73fedb1d9312225b061df53f44ae3f3feab51909230de93cb90391c6b9837432";
+    sha256 = "1a663cfa13fe0c52769993a43814478289aa6c31f7d9682fde6a7245e6b33841";
   };
   asterisk-app-waitforring = {
     version = "23.1.0-r1";
@@ -730,7 +730,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-waitforring-any" ];
-    sha256 = "260c390fcad49cbd38f13c8efabc67ce681d626b84e04d4b4553248b2f49bd95";
+    sha256 = "9ef9ec6a2c6509df3a26db0860c11d7c943a63a4d4f917c229c2df776958b38a";
   };
   asterisk-app-waitforsilence = {
     version = "23.1.0-r1";
@@ -740,7 +740,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-waitforsilence-any" ];
-    sha256 = "2b4a12a1aa1cd6f0bcd304c61ba62f17f46872ec134eadfa9eedf28b4b0e6292";
+    sha256 = "c8b9166a1b5601ce6d82092b37eea7532b219526c2a52f27300ad8d7602921a6";
   };
   asterisk-app-waituntil = {
     version = "23.1.0-r1";
@@ -750,7 +750,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-waituntil-any" ];
-    sha256 = "8f1b8e68c2dbc1f1ba9ff97df812471b20d3fce296c924cb380f90c7e331afca";
+    sha256 = "fb77f7ec8f68e4c5b915bff90e750df8c2c8baf842121bb67563c6b04232edfc";
   };
   asterisk-app-while = {
     version = "23.1.0-r1";
@@ -760,7 +760,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-while-any" ];
-    sha256 = "075955d9138fd05a212f6daa877828170cf4e122fafa2147851ac4e8f5fee515";
+    sha256 = "6d83f9d4670996b9305f36ac72588ad06d08cc47dd925c143db8800dc480f21a";
   };
   asterisk-app-zapateller = {
     version = "23.1.0-r1";
@@ -770,7 +770,7 @@
       "libc"
     ];
     provides = [ "asterisk-app-zapateller-any" ];
-    sha256 = "51e29ca2c3fed7c24e46feaf053955b7f76ea8e4137bf309f0af147642926713";
+    sha256 = "cbe39b51fd01f606f01c04f510d55c765765655f7bf02f1b89420991fc84be88";
   };
   asterisk-bridge-builtin-features = {
     version = "23.1.0-r1";
@@ -780,7 +780,7 @@
       "libc"
     ];
     provides = [ "asterisk-bridge-builtin-features-any" ];
-    sha256 = "392c30c5d02fee0d71213d8bd0e33ce69d8c416fa4796acc8da00d02e2ced6d6";
+    sha256 = "00192b650c944e50d9c5f24c658ae32a012286693e589f4ca3b5faf7f19de189";
   };
   asterisk-bridge-builtin-interval-features = {
     version = "23.1.0-r1";
@@ -790,7 +790,7 @@
       "libc"
     ];
     provides = [ "asterisk-bridge-builtin-interval-features-any" ];
-    sha256 = "cfc67af5548ba700ce40b32cdc3da0fce3439545671c2e98e12838f781a06c84";
+    sha256 = "5212e2924ce71a40e990aea7033b704b92d2dab810214932445c12fcafe54019";
   };
   asterisk-bridge-holding = {
     version = "23.1.0-r1";
@@ -800,7 +800,7 @@
       "libc"
     ];
     provides = [ "asterisk-bridge-holding-any" ];
-    sha256 = "a0c8ee92486caaa34b88afe8de64701bf3385ff2d781ab80a80f146c72ed1dfb";
+    sha256 = "9d794efc58ffa1f9b1013a0e1b1194a548c1dcfe109ea4fc6bdd1ad50375ddaf";
   };
   asterisk-bridge-native-rtp = {
     version = "23.1.0-r1";
@@ -810,7 +810,7 @@
       "libc"
     ];
     provides = [ "asterisk-bridge-native-rtp-any" ];
-    sha256 = "cc5ab057472198437ca3154f2bd838384cb2bd02faeb5c6ab6756e19f5e5672f";
+    sha256 = "d6d63116294a5ce324b5271f6455bafb50f498a8cd84a028021ac20ea534ad81";
   };
   asterisk-bridge-simple = {
     version = "23.1.0-r1";
@@ -820,7 +820,7 @@
       "libc"
     ];
     provides = [ "asterisk-bridge-simple-any" ];
-    sha256 = "ca57855b5a374168f211d5e0b8f40c322859c55708a06bd8bdff9895543841ff";
+    sha256 = "840c8d7cbd984cfcf985e6718f5f6bbf99cae9713ac39463b144505badca9ea5";
   };
   asterisk-bridge-softmix = {
     version = "23.1.0-r1";
@@ -830,7 +830,7 @@
       "libc"
     ];
     provides = [ "asterisk-bridge-softmix-any" ];
-    sha256 = "2f93476e7abf0089fdebaad21dae75a1b8fcd26f8d4821c32cf87c832ca6ff6d";
+    sha256 = "1f38962d6631362b31ecb730bd284d7310e6c16bf8f701eb7b512bb180736a1a";
   };
   asterisk-cdr = {
     version = "23.1.0-r1";
@@ -840,7 +840,7 @@
       "libc"
     ];
     provides = [ "asterisk-cdr-any" ];
-    sha256 = "86ec25e50739562bd579e5b3aec5559dc9a21751f6e050baaf9ce7765d47e5bc";
+    sha256 = "e9bccd83350e8524e2740fa03c1a2966eccf03f27c94212e98da1b55a4962087";
   };
   asterisk-cdr-csv = {
     version = "23.1.0-r1";
@@ -850,7 +850,7 @@
       "libc"
     ];
     provides = [ "asterisk-cdr-csv-any" ];
-    sha256 = "e75f229d25a7fd43297729064e3c6e61349cacc7a9f4095bbbf8e24993929de3";
+    sha256 = "8e4c443898b6701b22bbd2d562015471be14660c34b89210b0889ac969518268";
   };
   asterisk-cdr-sqlite3 = {
     version = "23.1.0-r1";
@@ -861,7 +861,7 @@
       "libsqlite3-0"
     ];
     provides = [ "asterisk-cdr-sqlite3-any" ];
-    sha256 = "d90f3f18b0a42b3c85acf074aed8d7155d7053614902fa01711c7f75d254f544";
+    sha256 = "d0ee2ca0344e80b0a8bcfd8687142f4634cf02fe7137b7d02f267abd0a3edb37";
   };
   asterisk-cel-custom = {
     version = "23.1.0-r1";
@@ -871,7 +871,7 @@
       "libc"
     ];
     provides = [ "asterisk-cel-custom-any" ];
-    sha256 = "d6997f4dd6a75538100ad6da3ccdf28d836e53a45990659a8794e20422b85150";
+    sha256 = "251934f165fe6a9a7721660f82aaa65ffed8304e8fd167fd20679679bfb2e2a5";
   };
   asterisk-cel-manager = {
     version = "23.1.0-r1";
@@ -881,7 +881,7 @@
       "libc"
     ];
     provides = [ "asterisk-cel-manager-any" ];
-    sha256 = "b3883e985af4023e6e7f8c2fd9095bceaea05211246d40e150f3b9dcd061d47b";
+    sha256 = "61939e12fdfdfeadec63da5b21587b5c82bfe0236882dfceb44f050b152f90e5";
   };
   asterisk-cel-sqlite3-custom = {
     version = "23.1.0-r1";
@@ -891,7 +891,7 @@
       "libc"
     ];
     provides = [ "asterisk-cel-sqlite3-custom-any" ];
-    sha256 = "236fa0ad6acfaa0e068a1be2c47510c598ab0ab8d408b384c4b1a8a039811522";
+    sha256 = "4c13db594705091a73b3e2793a8cc1f533ceb80346ef4fd557a45a0f87832da1";
   };
   asterisk-chan-audiosocket = {
     version = "23.1.0-r1";
@@ -902,7 +902,7 @@
       "libc"
     ];
     provides = [ "asterisk-chan-audiosocket-any" ];
-    sha256 = "8f8a30920b245b941e316dffed5632bb0276e6d6f138296d0584a974a39d33f2";
+    sha256 = "83cddfb27f1a7a8e4c77e4a852720a258280f7ec8e41df84d61d69616761c2ee";
   };
   asterisk-chan-bridge-media = {
     version = "23.1.0-r1";
@@ -912,7 +912,7 @@
       "libc"
     ];
     provides = [ "asterisk-chan-bridge-media-any" ];
-    sha256 = "aa27c90756da29251517e953ecc6c5fdda627c1ecccfb394a80e4d947796ad98";
+    sha256 = "534bb260a66ff242f800bebb695e727d7b02662c668efed8ee8dcbbad50d1496";
   };
   asterisk-chan-console = {
     version = "23.1.0-r1";
@@ -923,7 +923,7 @@
       "portaudio"
     ];
     provides = [ "asterisk-chan-console-any" ];
-    sha256 = "502caa5c50e5faceca5db6da465c1296ab279c988c62f94629cbfba554602a62";
+    sha256 = "e36a088d85205b6954e83702a247d40d90f9bccbf6f8f5902410dcfd063f24a7";
   };
   asterisk-chan-dahdi = {
     version = "23.1.0-r1";
@@ -936,7 +936,7 @@
       "libpri"
     ];
     provides = [ "asterisk-chan-dahdi-any" ];
-    sha256 = "72ad6d988f6d4155520f95158bd7331585967ee90a46498236cc2cd57c56f413";
+    sha256 = "280346e17f94d1ee4070d8463d60abe1643908cc2d8eff512207925a391b9bed";
   };
   asterisk-chan-dongle = {
     version = "2022.11.04~503dba87-r1";
@@ -947,7 +947,7 @@
       "libsqlite3-0"
     ];
     provides = [ "asterisk-chan-dongle-any" ];
-    sha256 = "127684ec62bfbb222debb1c8734dbdbdd3f09461343f7fda066ee78db249e67c";
+    sha256 = "e0fbb8082087b71be1bfaf9a37ea79d21acb2dac6d191f3e8fcb5a3aede379ee";
   };
   asterisk-chan-iax2 = {
     version = "23.1.0-r1";
@@ -957,7 +957,7 @@
       "libc"
     ];
     provides = [ "asterisk-chan-iax2-any" ];
-    sha256 = "0252b86a70e7449203c6c67a29654e6c0a756add97d400ccf2785fc60ac1d66c";
+    sha256 = "98c865c81dbd8466b0b59dc3bfec4829c3325259877756a5cab42765e75affb9";
   };
   asterisk-chan-mobile = {
     version = "23.1.0-r1";
@@ -968,7 +968,7 @@
       "libc"
     ];
     provides = [ "asterisk-chan-mobile-any" ];
-    sha256 = "caaf3e21328ef7235be38bfadfbbd543a3d67b696ab1d4f54cc1838fbfb1318f";
+    sha256 = "397020574f4849316ba42247100bc21c772d067ad80a343d2971702b81482b64";
   };
   asterisk-chan-motif = {
     version = "23.1.0-r1";
@@ -979,7 +979,7 @@
       "libc"
     ];
     provides = [ "asterisk-chan-motif-any" ];
-    sha256 = "39ad0251c43bfeb038de2fc1da548faabb2e7ea506988e2880eee92290df8244";
+    sha256 = "fc33ceffa83ca89d9332e95ffcf1ef0ace67b6c6a9b781e72381ab4939a071f5";
   };
   asterisk-chan-ooh323 = {
     version = "23.1.0-r1";
@@ -989,7 +989,7 @@
       "libc"
     ];
     provides = [ "asterisk-chan-ooh323-any" ];
-    sha256 = "a1ce02e96aac3853baa0ba8d976c45a17b17c19dbcda7e60ea5dc4141691de7b";
+    sha256 = "89412a5f07331171fd9ab74d45580a3c055c0eabd7f674fe4814bd85c0c266ab";
   };
   asterisk-chan-rtp = {
     version = "23.1.0-r1";
@@ -1000,7 +1000,7 @@
       "libc"
     ];
     provides = [ "asterisk-chan-rtp-any" ];
-    sha256 = "dc7dcce421a6d5189595065f896ae61ff3136344e878d24ac7a969a4bd67f080";
+    sha256 = "c02b70af1537f746c2cfc830dc3ddf07600a4d9732857c2049fc7afe106e9a6d";
   };
   asterisk-chan-unistim = {
     version = "23.1.0-r1";
@@ -1010,7 +1010,7 @@
       "libc"
     ];
     provides = [ "asterisk-chan-unistim-any" ];
-    sha256 = "f8dd42504d4106f195ea0e89840b67632f52b4c3cea855e775e59fff56ab1e4f";
+    sha256 = "7da4a858bc1c7985682db007c5d8e0639279102197f45b0758f336c2f247870f";
   };
   asterisk-codec-a-mu = {
     version = "23.1.0-r1";
@@ -1020,7 +1020,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-a-mu-any" ];
-    sha256 = "6d69059e793976c6265aeccf0d0fabd26bd4ca0db02759a50e9498eee9ab0550";
+    sha256 = "0dfa247ac0030f1d8b262ae45984f8ce9425ee65ca0fb46709fbc7343c4ae040";
   };
   asterisk-codec-adpcm = {
     version = "23.1.0-r1";
@@ -1030,7 +1030,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-adpcm-any" ];
-    sha256 = "2113991bbef0053e273a197ff46776ba55deea64b91f97267f63316f75268e42";
+    sha256 = "e93fd377865a2051c0de0a7799762f388736cb4c2b0ed9157b1e5178b754bef6";
   };
   asterisk-codec-alaw = {
     version = "23.1.0-r1";
@@ -1040,7 +1040,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-alaw-any" ];
-    sha256 = "a10966243ee633c308c2cea7324e2c48a714291267addc36b9c406cb564b5a8d";
+    sha256 = "c83416ee608c07c38bcf024cba40235e29a8a493fb99d560f4a021d667518028";
   };
   asterisk-codec-dahdi = {
     version = "23.1.0-r1";
@@ -1051,7 +1051,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-dahdi-any" ];
-    sha256 = "66917a904d54ffef42e9df8788b5ba093ab9d03a4b35ec95b4d35e7e890169f5";
+    sha256 = "47015abf7734205ac23e5e2fd1d8c48161274c42d1743cddfae3da3bf3c9048d";
   };
   asterisk-codec-g722 = {
     version = "23.1.0-r1";
@@ -1061,7 +1061,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-g722-any" ];
-    sha256 = "5bc8bbac21f1f3ed37330ca4436c6ec21df9b372e0fa33407aa02a9db4e09099";
+    sha256 = "a8c85942686f77c0b413175bc91b0712d1fd721c3af52bfd4ba080ce0960cb0c";
   };
   asterisk-codec-g726 = {
     version = "23.1.0-r1";
@@ -1071,7 +1071,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-g726-any" ];
-    sha256 = "aa974133b7a799cde125c54d8b7b34e31da7449816d2e6e8b1c14ee26c9277d9";
+    sha256 = "fa786279b91073efe1652f99307d7a31531c18abb6d203047e881041f2287044";
   };
   asterisk-codec-g729 = {
     version = "1.4.3-r1";
@@ -1082,7 +1082,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-g729-any" ];
-    sha256 = "0d62b6b30921f916ae826a43dfae1741a464cd0473c67822207e377ed169bb7d";
+    sha256 = "2d65e1bc6e6275f74d45be4add3b2a78cc58466b5216f080eafa275afe4dd629";
   };
   asterisk-codec-gsm = {
     version = "23.1.0-r1";
@@ -1092,7 +1092,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-gsm-any" ];
-    sha256 = "22d29b94da2b0c4643ab5c662319da93952c703eae899baa9e7494a9bdd99a7e";
+    sha256 = "be04884a0a2a66ca8cc0b5eb4094ccdda2bfa2378e2498d1657eac586346d282";
   };
   asterisk-codec-ilbc = {
     version = "23.1.0-r1";
@@ -1102,7 +1102,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-ilbc-any" ];
-    sha256 = "c9e8c3ba030fb18c866e43e73fc91afa6f634fe04728f31b1a7c249564bac8f3";
+    sha256 = "baf13b129552c27162f11994d2d4465ae48e0285564a9d3218eb37a7afc987ca";
   };
   asterisk-codec-lpc10 = {
     version = "23.1.0-r1";
@@ -1112,7 +1112,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-lpc10-any" ];
-    sha256 = "b2cfe1242e67562dd4efa4e68cdc77ffb2fac28255f77e9a88dc1c6457bbfeb6";
+    sha256 = "3360fe244ba5f05368ee83f6da292ae34d6dd58a3d03c1bcf92c143d448258d9";
   };
   asterisk-codec-opus = {
     version = "2021.11.01~20522fbc-r2";
@@ -1123,7 +1123,7 @@
       "libopus"
     ];
     provides = [ "asterisk-codec-opus-any" ];
-    sha256 = "06f6c18290d17f82f8b6252815e8377fb40cf11effd0efe967c9a258cd1799f1";
+    sha256 = "05d68c44c0d50024125acc53eec52d67c7b6eb6be9e1e1766e36f0055dbe8e57";
   };
   asterisk-codec-resample = {
     version = "23.1.0-r1";
@@ -1133,7 +1133,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-resample-any" ];
-    sha256 = "54be1b7edeefa6653e44faee6d1f97b830ffff367ce98e3408434bd31479a835";
+    sha256 = "5b62d779f58f23860b9775c1d7d837ba7c844e58322b8c5ef09ae4dd7d57f71a";
   };
   asterisk-codec-ulaw = {
     version = "23.1.0-r1";
@@ -1143,7 +1143,7 @@
       "libc"
     ];
     provides = [ "asterisk-codec-ulaw-any" ];
-    sha256 = "6f2963a68f23e4771ccccf46a62236dece205de36beb07b7c891a935564dbabb";
+    sha256 = "fbe22f772349c28562425b52b3fae3eca0107d9612b47628378a58115e76fee0";
   };
   asterisk-curl = {
     version = "23.1.0-r1";
@@ -1154,7 +1154,7 @@
       "libcurl4"
     ];
     provides = [ "asterisk-curl-any" ];
-    sha256 = "ca54b8d04792fb543f313d16d2d322e918656f45aab1165e19fe5be80c434c77";
+    sha256 = "806a2fef168f60b295fd05d9193332fd2d4d5309306c5bbe5aa16e582e54671f";
   };
   asterisk-format-g719 = {
     version = "23.1.0-r1";
@@ -1164,7 +1164,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-g719-any" ];
-    sha256 = "61dcf6a1fb244ed18aec5b2d27d836fba0ad9bf6ee38e2d1f526b9ea2190ca2b";
+    sha256 = "b4f8319a4bb41e3b12c9bdd44fa103a2ec55cb68bfbe36877522f219d76d7fa4";
   };
   asterisk-format-g723 = {
     version = "23.1.0-r1";
@@ -1174,7 +1174,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-g723-any" ];
-    sha256 = "aaa76fc54b639bf5d7e7dd4de10192f3cbfbac97e08adcff078d1e2a33f1044e";
+    sha256 = "2d71289f27de182e19ce20c3cbf0a74d9efdda3346f94f2b9d6fb0abc6972946";
   };
   asterisk-format-g726 = {
     version = "23.1.0-r1";
@@ -1184,7 +1184,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-g726-any" ];
-    sha256 = "4e1cbc0495438013e27f9c2e177ba2dd385e59b59b84e6026cd3fd149b0d0d52";
+    sha256 = "e91de2a2c4ec3cf1d016ec16ab63ee3a8dc0f9a64182d1377d29eb1c5f716a4e";
   };
   asterisk-format-g729 = {
     version = "23.1.0-r1";
@@ -1194,7 +1194,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-g729-any" ];
-    sha256 = "c21b5b5604f48a83ecfe91d07054dad600ba3c3aca9e9a18910e15178ab172d9";
+    sha256 = "d2f03e6f79121c2a80cf865fa5c1b7d9f76ac2317263dc9e886a4bedaf34b6eb";
   };
   asterisk-format-gsm = {
     version = "23.1.0-r1";
@@ -1204,7 +1204,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-gsm-any" ];
-    sha256 = "2d2149d2792f9d7246a2487e4313fba543e0c294dfb67756a322bf867f722a04";
+    sha256 = "04048d024bb4358e7336e04c1bac610d73434d5dd5ed16b803c9256925849950";
   };
   asterisk-format-h263 = {
     version = "23.1.0-r1";
@@ -1214,7 +1214,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-h263-any" ];
-    sha256 = "4d0f02b04b7112b6e40b9e33401b2c6d52c7efede1bd69162fede618d94f406c";
+    sha256 = "3ef0c4a749a1b676bac92fffe16c47137bda15f062768a39f7b269355ad373db";
   };
   asterisk-format-h264 = {
     version = "23.1.0-r1";
@@ -1224,7 +1224,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-h264-any" ];
-    sha256 = "4f7c4c7b277a363320cd8e1bc0f50274d6cf29e80900783227a47c442890989c";
+    sha256 = "ca4dece03c5a27d8b5ec47281a986905137a4d521fc42ec6ecbcbf1c4ae602e1";
   };
   asterisk-format-ilbc = {
     version = "23.1.0-r1";
@@ -1234,7 +1234,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-ilbc-any" ];
-    sha256 = "292e84e19421f37e266769b6ca653a12c258994d351cb36768aac655076fa1d7";
+    sha256 = "4a724ea7737dc751844f74a423ac7cf68e01c0714dce1e2da56a68b73ca6f92c";
   };
   asterisk-format-ogg-opus = {
     version = "2021.11.01~20522fbc-r2";
@@ -1247,7 +1247,7 @@
       "libopusfile"
     ];
     provides = [ "asterisk-format-ogg-opus-any" ];
-    sha256 = "b3fecf3a9f3d3403e6841e27e03bd2cbb61a0122066f99cc504fe6e28e064a30";
+    sha256 = "0353df9a9e1bd548679c573943bc81dd8072dec0a4cc63f6eebb95c28158b31a";
   };
   asterisk-format-ogg-vorbis = {
     version = "23.1.0-r1";
@@ -1258,7 +1258,7 @@
       "libvorbis"
     ];
     provides = [ "asterisk-format-ogg-vorbis-any" ];
-    sha256 = "ff3eec4ed3468476374ae4f3518ceadf8caa8df2965d33a2f572e7d85d6fa6f3";
+    sha256 = "18125126b22fc3052d50233384233b2f580acf1155288b828c3b83e740544146";
   };
   asterisk-format-pcm = {
     version = "23.1.0-r1";
@@ -1268,7 +1268,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-pcm-any" ];
-    sha256 = "604ab6b89cf66ebc2fc7b72786959aff4fa944cbb733a8889fecefde57958248";
+    sha256 = "9159ac0f61a499f89491dac16c992c1a2e7abb17f6d5405a6236f8952bab6bde";
   };
   asterisk-format-siren14 = {
     version = "23.1.0-r1";
@@ -1278,7 +1278,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-siren14-any" ];
-    sha256 = "7cd041903d54ecfe1fe621dcd268c2ff315db33bb08c16b3d6f09db032ab8f46";
+    sha256 = "e5d9e4a1fe263f9179edc07d188aa641b0abe82756075971faaebf4049e47536";
   };
   asterisk-format-siren7 = {
     version = "23.1.0-r1";
@@ -1288,7 +1288,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-siren7-any" ];
-    sha256 = "c7085938a036f634969230b22c2e68170a700d2cb43329cb022c341c4c8bdf8d";
+    sha256 = "9037fc81a0435ee6e4fc5bdb094f52136caca48962212d31724543a33375067b";
   };
   asterisk-format-sln = {
     version = "23.1.0-r1";
@@ -1298,7 +1298,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-sln-any" ];
-    sha256 = "430005c3173f2f2f41a210ff1686f9e694c58af0b5b9bb3d8c02685b231ca129";
+    sha256 = "6fcdd86639170099f147b3ba53ee04f760ce43921303e5c9355a1621f917aa95";
   };
   asterisk-format-vox = {
     version = "23.1.0-r1";
@@ -1308,7 +1308,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-vox-any" ];
-    sha256 = "1e8e5c0ed64c2dd4b086a9e7916f74e013462dae91ecce294b16c103c1b37e0b";
+    sha256 = "1ec8d70f14673be93b2f076c4cadef2227d750cbf04a1c9dbb0a4b7d26730549";
   };
   asterisk-format-wav = {
     version = "23.1.0-r1";
@@ -1318,7 +1318,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-wav-any" ];
-    sha256 = "9aba29fc2e57b8a8c8983a21ba59dfd49160a776f753a4598599c0d18d0b8e6a";
+    sha256 = "c769862033837f9bf69eb3363f1f048fbfe63792c2f49d0fe4e26bb5ba2a0a33";
   };
   asterisk-format-wav-gsm = {
     version = "23.1.0-r1";
@@ -1328,7 +1328,7 @@
       "libc"
     ];
     provides = [ "asterisk-format-wav-gsm-any" ];
-    sha256 = "f705cfe8762f672469d59c840cd5df574b79df788f5ede4665c71ffa987b8abb";
+    sha256 = "c4e20ae7afe685f167acb65c3cdc98d4969ae794f5c110155e389564f3eaffef";
   };
   asterisk-func-aes = {
     version = "23.1.0-r1";
@@ -1338,7 +1338,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-aes-any" ];
-    sha256 = "03dd1f8fc4bf927637d9b06a821e7a26a7caa6db5cac4a41b04995987b0a18b0";
+    sha256 = "cd9eb325033193b6b3fd0008ff192c8b0189bc58aff0d45151263792beae7d30";
   };
   asterisk-func-base64 = {
     version = "23.1.0-r1";
@@ -1348,7 +1348,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-base64-any" ];
-    sha256 = "5e8ebd14988ee175968bee2d5d3af4ef3c4f357e37becb78fa9eecf4742ac386";
+    sha256 = "46d5df51df5ebc4d20ef967c970f9b7db4f4bac2af06aae9ed6147457b3dbc69";
   };
   asterisk-func-blacklist = {
     version = "23.1.0-r1";
@@ -1358,7 +1358,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-blacklist-any" ];
-    sha256 = "46fb6dd4c83cd974fd9a08dfac3ba24a6bba503c28e3114339ad01e49ea243be";
+    sha256 = "26046450c247084171847cc78ea12278af52e8c2cec446cd5d964f73241145dc";
   };
   asterisk-func-callcompletion = {
     version = "23.1.0-r1";
@@ -1368,7 +1368,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-callcompletion-any" ];
-    sha256 = "f9d34da8358b49dd52aab48ad2feddcf800b843e71192680a13daa6ac92e4dc0";
+    sha256 = "25d03bc0dd1c604af083d702701d9931a153e69bb838f1f7e8c28d291c53168a";
   };
   asterisk-func-channel = {
     version = "23.1.0-r1";
@@ -1378,7 +1378,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-channel-any" ];
-    sha256 = "04865f96b1756524dcc485c13bd146718bbfd311e49b30044a2eeec0857eaa88";
+    sha256 = "4475bf308cc8f61d0f4d792361c21bffe9de3946a1bc2df9d22bd0c44ec3405a";
   };
   asterisk-func-config = {
     version = "23.1.0-r1";
@@ -1388,7 +1388,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-config-any" ];
-    sha256 = "2f484faccfe4bf11f2093b0e5162e6acdabb801b518b1bffca1219d2e10babae";
+    sha256 = "f6b744036d4f677338bceec58e3c47cfd735fa92d25f95cc9f804633f620861a";
   };
   asterisk-func-cut = {
     version = "23.1.0-r1";
@@ -1398,7 +1398,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-cut-any" ];
-    sha256 = "c1d7223672dfcfc27e98762817a349806336179d75cf10da829095fd792bbdd5";
+    sha256 = "a9ff8c134ce23705a5ac6c2ebe1af0da0976b4a801f723dae2ddecd765e66f8d";
   };
   asterisk-func-db = {
     version = "23.1.0-r1";
@@ -1408,7 +1408,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-db-any" ];
-    sha256 = "fb5628fe80b8a54f5709f671a328c759f2a8d4248fa1fa51b2abc3f2468b9e1d";
+    sha256 = "209017836ec58ee53192bdad68d152cef2bd9d40ffeb83cfe03857067d6af0d9";
   };
   asterisk-func-devstate = {
     version = "23.1.0-r1";
@@ -1418,7 +1418,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-devstate-any" ];
-    sha256 = "56485b064d830610884a04df48be97fc79c8f0e063227426fd4e537206ac7ad3";
+    sha256 = "e5027e3c6d6a533816e37518c077f2e58387c82ea21381da0f559b9f9529eeab";
   };
   asterisk-func-dialgroup = {
     version = "23.1.0-r1";
@@ -1428,7 +1428,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-dialgroup-any" ];
-    sha256 = "da7e53866c06d50296b2516dbef5cf5c248931a80d08f54f1323ab4e1a4afb99";
+    sha256 = "e58af34dd26fee803cd6ce8420ac56996b54e3d6a32b6630518a6f3764b1b419";
   };
   asterisk-func-dialplan = {
     version = "23.1.0-r1";
@@ -1438,7 +1438,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-dialplan-any" ];
-    sha256 = "c43070e144f5ea334a08454f3bd015e9f6b79aabcbab71b242dd34fa460d136e";
+    sha256 = "0815315e89b1c2b98f8635ef26bb6e577832fab05f23eb72c60f348ccb4872cb";
   };
   asterisk-func-enum = {
     version = "23.1.0-r1";
@@ -1448,7 +1448,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-enum-any" ];
-    sha256 = "100699d8856e2545feaeb03aee489f9e6d6d559649f258c6b1a81716a1b1cc42";
+    sha256 = "509fdf944b136b7c0d5cb0ba1d2dd92541e063c3d0ebef346fd137ee05311a4d";
   };
   asterisk-func-env = {
     version = "23.1.0-r1";
@@ -1458,7 +1458,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-env-any" ];
-    sha256 = "0791a2ba72b52e3317c896b06fe4189c8c24a8cc1f143f00a10ca96b7b626ac9";
+    sha256 = "410fc4383cb1769a0c82744ae4183b7d452991d7f53a74dbabe536754e4abe0a";
   };
   asterisk-func-evalexten = {
     version = "23.1.0-r1";
@@ -1468,7 +1468,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-evalexten-any" ];
-    sha256 = "07113f1194099d63e6baef510da2c90acf9eebc6bbf234737d4e350de79d0ed5";
+    sha256 = "46c9166c679a06ee8b0b038f181350f449e921768e3ee7b658868f3bb8a29529";
   };
   asterisk-func-export = {
     version = "23.1.0-r1";
@@ -1478,7 +1478,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-export-any" ];
-    sha256 = "2cafa2a137d5f4ce41ae264865fd5785afaa937205b96d5ce0ebfe33e6df375f";
+    sha256 = "5363928b875bd1cfc8fd72ba49fd5c6d56d8ef1bc6019c98e1f72100b97188df";
   };
   asterisk-func-extstate = {
     version = "23.1.0-r1";
@@ -1488,7 +1488,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-extstate-any" ];
-    sha256 = "7ba7f2258ce9e501ad7423b4c5bb4af388b8722ad57486a6445bf3cd4b133243";
+    sha256 = "1a99cf753f68a7cd2464a720ccbf65ec421e891ee1d2f89ef3d7b5a89f9e7d0a";
   };
   asterisk-func-frame-drop = {
     version = "23.1.0-r1";
@@ -1498,7 +1498,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-frame-drop-any" ];
-    sha256 = "3bfdfce28483812a33aa3ef7f6d68091fae37819d88d438f9c75e2898454ce39";
+    sha256 = "38bfbb5f5c1fe8832f1aebc67a83f0fc219118e2ee3633c2ad4406f1ee6ba5f6";
   };
   asterisk-func-frame-trace = {
     version = "23.1.0-r1";
@@ -1508,7 +1508,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-frame-trace-any" ];
-    sha256 = "1b201aa77158cd89209083cd8820ff4794efe5e3edc32601c56d2dea7ac2f63c";
+    sha256 = "c157736c37f6e8f3c1bdff2a2141cba0794539a46d048a2a29cc3c62112cef0b";
   };
   asterisk-func-global = {
     version = "23.1.0-r1";
@@ -1518,7 +1518,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-global-any" ];
-    sha256 = "e521f56f826e66c8497c9ed63aec70f31eab894f156559e635ee2b27f82d819b";
+    sha256 = "0c2056f362b6abfaa80550a1aac3e3ca74d795c06ad2f7f1630454cf51eea56b";
   };
   asterisk-func-groupcount = {
     version = "23.1.0-r1";
@@ -1528,7 +1528,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-groupcount-any" ];
-    sha256 = "bd77a8db0333779872573eedb8e6d042df0d583c30590f0fd9521b31759ee529";
+    sha256 = "e067f32260768e469c17b51b1ccbf26c84f25be84eca5d349553d33702917595";
   };
   asterisk-func-hangupcause = {
     version = "23.1.0-r1";
@@ -1538,7 +1538,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-hangupcause-any" ];
-    sha256 = "2310bfffa180043829ce40002c018561edf0cac5b0efa049bb166e387566585b";
+    sha256 = "3bbe394ab2cc15de2fe0e266bf931f99cf7b630b1511d1a28fa0492f47edc01b";
   };
   asterisk-func-holdintercept = {
     version = "23.1.0-r1";
@@ -1548,7 +1548,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-holdintercept-any" ];
-    sha256 = "de1957cf9f959d9d43a2d63ce28cbfad417af5d608f68d7e3166fce9d36d8266";
+    sha256 = "06a9346b0f7984e08065aee6ad80237d42d33fca880cbd2b259cf1cf84b95c82";
   };
   asterisk-func-iconv = {
     version = "23.1.0-r1";
@@ -1558,7 +1558,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-iconv-any" ];
-    sha256 = "48e94f7865b1db3b03d336b0e1a5c7f50a4934ecffe58e23d163b8a42398934c";
+    sha256 = "67c284c2f52c58fed3bbcc8e673a1ebaa65fc20b5752c1ee31657c6a5f5b098b";
   };
   asterisk-func-jitterbuffer = {
     version = "23.1.0-r1";
@@ -1568,7 +1568,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-jitterbuffer-any" ];
-    sha256 = "3e889678c5b816b4ce4c8a05080c3d5e89d3d6b956283652e1088b65674efc6a";
+    sha256 = "30a36ecc12d872a5fe9fee6ad92bffa2fda14e70df576ad8c9dd864ddd24cc8b";
   };
   asterisk-func-json = {
     version = "23.1.0-r1";
@@ -1578,7 +1578,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-json-any" ];
-    sha256 = "a67a17b1f5aa5a96d021a24b9178c4ce708c8ce253f8d4207b50c1ec02d604b0";
+    sha256 = "159cfa41a0baa4cfabfdb1882fc9ec5d47512739ae5b3a755d089b9ab11f5f0b";
   };
   asterisk-func-lock = {
     version = "23.1.0-r1";
@@ -1588,7 +1588,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-lock-any" ];
-    sha256 = "7397c0b72c3f527c3c2e44f976473701cee3b4d87063cc767c8e642e0a89f378";
+    sha256 = "1afcb6766c802be2f6d7ac2401b6c5e5243356fd77773ed023cc9a8b995b4f62";
   };
   asterisk-func-math = {
     version = "23.1.0-r1";
@@ -1598,7 +1598,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-math-any" ];
-    sha256 = "5be338717fbf590bc53e88670a82e0ba3799c674146b248d5a1fcdf051063eab";
+    sha256 = "e25329a1c102f6191686c97fb2e250408bacb4974ab05f7414633a01c3594fcf";
   };
   asterisk-func-md5 = {
     version = "23.1.0-r1";
@@ -1608,7 +1608,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-md5-any" ];
-    sha256 = "3593e9a03d4a27f1feadb86aa6d4f888a733d551a929ffd102938294ca210d30";
+    sha256 = "ef191b9cbe702ff095cd07759d99d597abcab20ccdf97e10ad45ac093f88dd18";
   };
   asterisk-func-module = {
     version = "23.1.0-r1";
@@ -1618,7 +1618,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-module-any" ];
-    sha256 = "eec2f7823cac8b3256fc281c7784b943f1ae24842a508682dac25d8e6c35e232";
+    sha256 = "eac06c1d2a1c8b255b933529eccc32e119d167a204eff2394bbbf8713a85db19";
   };
   asterisk-func-periodic-hook = {
     version = "23.1.0-r1";
@@ -1632,7 +1632,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-periodic-hook-any" ];
-    sha256 = "eb1dbce7048c77603e2d05ca17326ea2b5d20c6ef38f2141eaef787dd792a04a";
+    sha256 = "d0c0b83f515e9c24e716fdad85420f614dc0e17b9b356f86538900af6cff1f45";
   };
   asterisk-func-pitchshift = {
     version = "23.1.0-r1";
@@ -1642,7 +1642,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-pitchshift-any" ];
-    sha256 = "864a212ff6a562b23fb2d6aec0071ab9f13223f251ae1091ccec86ad1862d648";
+    sha256 = "f98bfc3d5f4e0b1b6653d53733dcfed8758964440523ba8a1215ba5e738cfa74";
   };
   asterisk-func-presencestate = {
     version = "23.1.0-r1";
@@ -1652,7 +1652,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-presencestate-any" ];
-    sha256 = "4cd3f00ce9cb3c32dbca3733215a0f2664fc1572f5b04670204617c599589ec5";
+    sha256 = "5a896fa4fc53b666b41a0c012342bb264629832142e1ee3ebb586de53382705c";
   };
   asterisk-func-rand = {
     version = "23.1.0-r1";
@@ -1662,7 +1662,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-rand-any" ];
-    sha256 = "5c7bd8835f4fd6dc7e5ca46af416353bec1ffa0175aae6aaae972f3f519b567e";
+    sha256 = "6151cd20202c88c906dcd3ef0c55cb75137a84bf5540b81a2b582f908093b683";
   };
   asterisk-func-realtime = {
     version = "23.1.0-r1";
@@ -1672,7 +1672,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-realtime-any" ];
-    sha256 = "7226f5bd1e07bd1de0dfc02f55aa6829ebb160491b64cc3770cb140877a8f84c";
+    sha256 = "213349f073c6856b5eac5ac71ff8a8559a0409bd7cbbae7eb4c28f1b3371d8a9";
   };
   asterisk-func-sayfiles = {
     version = "23.1.0-r1";
@@ -1682,7 +1682,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-sayfiles-any" ];
-    sha256 = "c39f3f222d888d470dac1302fe3574b9671ceb294eafd3cbcf9ae9e35c849f6b";
+    sha256 = "9be33aebc66f44fe2ccc94ddb66ef2e5bbe993b52a05f8c92032bee09524b771";
   };
   asterisk-func-scramble = {
     version = "23.1.0-r1";
@@ -1692,7 +1692,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-scramble-any" ];
-    sha256 = "527a53b73d56bc6c81784caf265a24624bfde58b2b768893812cd16dd1abba72";
+    sha256 = "14899220790d002c1fa5a4108c3dc99272c691b5025982fac4b099494669ec83";
   };
   asterisk-func-sha1 = {
     version = "23.1.0-r1";
@@ -1702,7 +1702,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-sha1-any" ];
-    sha256 = "f101006bf43809435dba24ab55c6d41f5537c3c205c5ee83291559bcb7898a8f";
+    sha256 = "1b0239174eaeecfb13a7cfaeedc33f213ec30240bc910e3ff6f6ad8d1a485e99";
   };
   asterisk-func-shell = {
     version = "23.1.0-r1";
@@ -1712,7 +1712,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-shell-any" ];
-    sha256 = "09f428d3ec2ad0ba6b8c5cac96c9eb645044aad915357decac08a996e7b1dea7";
+    sha256 = "eb2ddec7a49752ba17771a346763685dbdc8033ce77516655306bbe8d2d31e61";
   };
   asterisk-func-sorcery = {
     version = "23.1.0-r1";
@@ -1722,7 +1722,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-sorcery-any" ];
-    sha256 = "a531858c0aff3749dc8b409fe337b3cd898e93b5df9d91d5fde3a0e15ff257e6";
+    sha256 = "f5d84c92fb23b03556209914e72b850c61879e4e6a20ab9991ee64040c69fedb";
   };
   asterisk-func-sprintf = {
     version = "23.1.0-r1";
@@ -1732,7 +1732,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-sprintf-any" ];
-    sha256 = "3b8b0bf93cedab3f34186b1eb4f9b6e8ef3266f9f7e6a2045b1e8a06eaed4948";
+    sha256 = "b5a4937d0fb2ec79cd08c8a8d9b7255299caf6284c36e4cc360873cd7bd12580";
   };
   asterisk-func-srv = {
     version = "23.1.0-r1";
@@ -1742,7 +1742,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-srv-any" ];
-    sha256 = "3cb0837730fe603238af3116a4efceb362e553d6bcd048fb28e5ce45b2977b08";
+    sha256 = "9e89cb93b77159e184402d29a497fc92c20cdf61e01f6de0ca7c50d4d088f122";
   };
   asterisk-func-sysinfo = {
     version = "23.1.0-r1";
@@ -1752,7 +1752,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-sysinfo-any" ];
-    sha256 = "a892caa3b7c9e458aa6b4e5188c608ba7684dcbd86bddbebdecbfce420ed01f4";
+    sha256 = "47f1b359ce0699b0ff4a31a4cf96adfa1fa508488159ac5520642e2272198441";
   };
   asterisk-func-talkdetect = {
     version = "23.1.0-r1";
@@ -1762,7 +1762,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-talkdetect-any" ];
-    sha256 = "fcd542b1e8f998210a9137a3eb42787b25bc2b186f50557a6ab96782cf7f148d";
+    sha256 = "e432f14a924c0ca22e3324ee78ef4cc33bde014aa0ec14da21176ea37427fbbd";
   };
   asterisk-func-uri = {
     version = "23.1.0-r1";
@@ -1772,7 +1772,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-uri-any" ];
-    sha256 = "e2f3428b35b7ffc19d5ac80bae55c3efe674c0105e357a447e68a7837306b8c5";
+    sha256 = "6afc098f1b4859ca47737c808d088e466c8cb6c149686b45ff074d939b8cc00f";
   };
   asterisk-func-version = {
     version = "23.1.0-r1";
@@ -1782,7 +1782,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-version-any" ];
-    sha256 = "2de02e44afae067f0998e43b0c5729a5743538adacea4e22e0cf2b9be5a05358";
+    sha256 = "7b9fac7ee0cf1bc136dfeba7da73b1a7f1136d705ef9f43a11f8b7fee444351f";
   };
   asterisk-func-vmcount = {
     version = "23.1.0-r1";
@@ -1792,7 +1792,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-vmcount-any" ];
-    sha256 = "2fcbfe9a9a81f6592dac890334075b80423b074beacb40dd26a5bc894762c2dd";
+    sha256 = "65c1ad7985ce901934035d8670e0c09f71dc25de7ff4ce5fb6beb83e89429ce2";
   };
   asterisk-func-volume = {
     version = "23.1.0-r1";
@@ -1802,7 +1802,7 @@
       "libc"
     ];
     provides = [ "asterisk-func-volume-any" ];
-    sha256 = "a6375d6d9775d35f112f6575b85de994c6126a0a51b5eb85a9151396ba1d9723";
+    sha256 = "4b6f0d942a3a9f3dacc5f73b784d26f8f0e986946191e83ccf883b0909d92c5f";
   };
   asterisk-odbc = {
     version = "23.1.0-r1";
@@ -1814,7 +1814,7 @@
       "unixodbc"
     ];
     provides = [ "asterisk-odbc-any" ];
-    sha256 = "108a517252ed2347c5a5f56937587c6f567176e622e2817da6faf3daa8c49c20";
+    sha256 = "4e828f1367c5a27e6c0499841aea0a00545d23e14a28e1e76b9248b0d829ffbf";
   };
   asterisk-pbx-ael = {
     version = "23.1.0-r1";
@@ -1825,7 +1825,7 @@
       "libc"
     ];
     provides = [ "asterisk-pbx-ael-any" ];
-    sha256 = "d336b354a15cd3fe28aa9e3abd44c65e594736589d1a79d98aa4804d1aa78aed";
+    sha256 = "b3b3413c868765062c462253d40b8f24612ca38e9cb2a7845a26a1f06411473c";
   };
   asterisk-pbx-dundi = {
     version = "23.1.0-r1";
@@ -1835,7 +1835,7 @@
       "libc"
     ];
     provides = [ "asterisk-pbx-dundi-any" ];
-    sha256 = "d36a45924a5238e9319b514cb7e62b739d3d107941f7171db097b1826eadd0e6";
+    sha256 = "bfa3f2cb1b4cf94f805e772bbf0ef2a5879716a50661656cc6fb73aa624f6676";
   };
   asterisk-pbx-loopback = {
     version = "23.1.0-r1";
@@ -1845,7 +1845,7 @@
       "libc"
     ];
     provides = [ "asterisk-pbx-loopback-any" ];
-    sha256 = "2b0a9aadece0fa9468cb08f96c2e73d5e05c85b0db590d64c5991a6b0cdf5890";
+    sha256 = "ce64c81a4dcbae7e51f943557e2564c705aa45fff9141db4d8b53a1b622e21c2";
   };
   asterisk-pbx-lua = {
     version = "23.1.0-r1";
@@ -1856,7 +1856,7 @@
       "liblua5.1.5"
     ];
     provides = [ "asterisk-pbx-lua-any" ];
-    sha256 = "775cbb68dbf2d71eab76a971bcec9fa7e6dd17a939c7afdfe679c9555c1a0600";
+    sha256 = "fe10a464e6645af301a54b8ab0b30d390ed5879abdfbdb3e389a65dbf2b1be9a";
   };
   asterisk-pbx-realtime = {
     version = "23.1.0-r1";
@@ -1866,7 +1866,7 @@
       "libc"
     ];
     provides = [ "asterisk-pbx-realtime-any" ];
-    sha256 = "a5b6270aa9aaed5988119d4122538563846368c812b90bd594bb2c183058b920";
+    sha256 = "2aa04705490f1a7724109dfba3c7b5d49fa7aa53a6ea94d4e77fd8aaf9f0003a";
   };
   asterisk-pbx-spool = {
     version = "23.1.0-r1";
@@ -1876,7 +1876,7 @@
       "libc"
     ];
     provides = [ "asterisk-pbx-spool-any" ];
-    sha256 = "b7933e99c93d7985ed589baaa1cd06dc4cffaf38dcb92d6dd3a437b6ea8b14d1";
+    sha256 = "5b2e17f2f24a5e75ca956f40db4721c67927521034feb89da35e2ee3479a6d33";
   };
   asterisk-pgsql = {
     version = "23.1.0-r1";
@@ -1887,7 +1887,7 @@
       "libpq"
     ];
     provides = [ "asterisk-pgsql-any" ];
-    sha256 = "72eaa2fb7c68c3f7ff3cd67c6f1dcd96c6913fc1a5e58a9cf07409f7e8cfb29e";
+    sha256 = "80a813556279369e79a57dec6d2c33682d190d5179c1e14c066bb8a80234b899";
   };
   asterisk-pjsip = {
     version = "23.1.0-r1";
@@ -1907,7 +1907,7 @@
       "libpjsua2"
     ];
     provides = [ "asterisk-pjsip-any" ];
-    sha256 = "9826e2477131901b99f0294114af14115b8a3e43b2c64728127c6af06ede3f94";
+    sha256 = "0139607b2fcfb868b22e09ea67b24406aa5f34143e070bf8c2cf735c93a4d883";
   };
   asterisk-res-adsi = {
     version = "23.1.0-r1";
@@ -1917,7 +1917,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-adsi-any" ];
-    sha256 = "8e953bb6957ff1c0cf8755230fcfcce823ce9b3e5d1242f464b694f519c6af04";
+    sha256 = "ec7350903fea6099e12540e121f8b63ef90bed86eff9d0a1be61d73ac11e3e00";
   };
   asterisk-res-aeap = {
     version = "23.1.0-r1";
@@ -1928,7 +1928,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-aeap-any" ];
-    sha256 = "7cd69d7c8f5c314d22ab1b868d7a46ba8c1ecb26f1a7ae6226290f3190e1a791";
+    sha256 = "40429bbc31e502272c49fecd0d968358bd25ca63658112c4f5e04c6856942ac1";
   };
   asterisk-res-ael-share = {
     version = "23.1.0-r1";
@@ -1938,7 +1938,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ael-share-any" ];
-    sha256 = "31d50b94576ca8a90b4c20ac0c4f7114c70d57dbf46867efcd70807a86beb57c";
+    sha256 = "7fbda6c8bce9c11425ef9dfd2b435488a61fe548af2b7a7ce2eccb62130a35d7";
   };
   asterisk-res-agi = {
     version = "23.1.0-r1";
@@ -1949,7 +1949,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-agi-any" ];
-    sha256 = "f2e6f7b4707a117384d7af2248d3fbf70a22f7df0701950c9fcddb2f60abde80";
+    sha256 = "b0c7af6fde592a7427f1e9d56eb5fa15ad5faf57797f8886cbf8b6d330a0424d";
   };
   asterisk-res-ari = {
     version = "23.1.0-r1";
@@ -1960,7 +1960,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-any" ];
-    sha256 = "78f39c5370dc0ac18c209e73e46ddd8a16ba9c01bac58382be1e0f7d817223c0";
+    sha256 = "5afaeed014b3c6b7d761e2665ec9ae40370781f90665a6aaf12ed88b22487f69";
   };
   asterisk-res-ari-applications = {
     version = "23.1.0-r1";
@@ -1973,7 +1973,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-applications-any" ];
-    sha256 = "aaf41e94ad8bf47a2fad61506220fdf1f1d732d94a622371d667fd035c8722fa";
+    sha256 = "2d439b179a648dbd4d6f9d6a1aedec0f6d323b7493e2ec553ba44463fc8448b4";
   };
   asterisk-res-ari-asterisk = {
     version = "23.1.0-r1";
@@ -1986,7 +1986,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-asterisk-any" ];
-    sha256 = "a781a0a30d564bc008fff5ecb629aea2ed2405b149f8461b9e9d35f68794f7d4";
+    sha256 = "a2ac02f3f6d7fd4ed3bbdb192abba7f08163786ef634d473c9f0201dfaedceb6";
   };
   asterisk-res-ari-bridges = {
     version = "23.1.0-r1";
@@ -1999,7 +1999,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-bridges-any" ];
-    sha256 = "b506ad0aa48b48b8907c75a0db16051ad5896b019b975e383636cd3912437b1c";
+    sha256 = "7d215466082eba80885c2a90867c3b2bbb0bf1fad1657e9d48769f301bdab00e";
   };
   asterisk-res-ari-channels = {
     version = "23.1.0-r1";
@@ -2014,7 +2014,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-channels-any" ];
-    sha256 = "bb19a0c10e147f1f49980272a7d87bb0ad2389af6841431ffadc7598de800604";
+    sha256 = "c870ddcf48bb9d4e2391b4d0e657051c2cd5f1f4b3382e8509c8a5816f0609f2";
   };
   asterisk-res-ari-device-states = {
     version = "23.1.0-r1";
@@ -2027,7 +2027,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-device-states-any" ];
-    sha256 = "a1043e442840e479bb06331f0e8c16251f15ffb9fd80176b90ac7c49bf306ae7";
+    sha256 = "eaadaef519ee4e85ba2ca1791f3edd32386322bf544ced23e5dc8f75d36ab2cc";
   };
   asterisk-res-ari-endpoints = {
     version = "23.1.0-r1";
@@ -2040,7 +2040,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-endpoints-any" ];
-    sha256 = "690288f7a124ad5fe67596db077f046ab1c9ef0f47884cc2d39ed05e64cd9871";
+    sha256 = "24f68ef4a70bf984fcd0e0360d8598c031be23b0bbb1a4c85363fdb23bf70462";
   };
   asterisk-res-ari-events = {
     version = "23.1.0-r1";
@@ -2053,7 +2053,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-events-any" ];
-    sha256 = "490dfac754d2554f031b66ff7f30f1ff2675765381c1ba8b91ee5b6ba86c5914";
+    sha256 = "b74316c4c008e9f01c38fa5361adc1c819721bc52d2174fcef75cd79ba3895f0";
   };
   asterisk-res-ari-mailboxes = {
     version = "23.1.0-r1";
@@ -2066,7 +2066,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-mailboxes-any" ];
-    sha256 = "0635a6bfcbbace0dba7dede04d4868e0d57ed69165502f418f09ef17ec0011a1";
+    sha256 = "5cd9554a17e0bdd9e2914b6a6e422e8cda9c0d370c2fb0748fd44cf82a53ee6e";
   };
   asterisk-res-ari-model = {
     version = "23.1.0-r1";
@@ -2076,7 +2076,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-model-any" ];
-    sha256 = "12745cfa764bf7c774453749e0d26e48d4e7632bac53f059481375e32ff6501a";
+    sha256 = "239df48fa1c437665aeb52f617f7f921937956fe22b349a0b74cec2363d0d4c6";
   };
   asterisk-res-ari-playbacks = {
     version = "23.1.0-r1";
@@ -2089,7 +2089,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-playbacks-any" ];
-    sha256 = "c398b85c0e668a20b92066be2ab5b7a413e817cd8a27083c9665f127cd5eda55";
+    sha256 = "e20e7641aa3f48ebaec771c8adf382456396a28f2c35064856b3e971f61c7cfa";
   };
   asterisk-res-ari-recordings = {
     version = "23.1.0-r1";
@@ -2102,7 +2102,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-recordings-any" ];
-    sha256 = "357f6625d897bd8fa06d85609090b0f355052e5a31278a1cc9b120c8065513bc";
+    sha256 = "5831db98574ff40d09b1b06b8ba7dd56b4d02856760ea7df5d59ea365f6ff735";
   };
   asterisk-res-ari-sounds = {
     version = "23.1.0-r1";
@@ -2115,7 +2115,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-ari-sounds-any" ];
-    sha256 = "3bd1a14aefedb605da90ea1040e81d93ef57132f2ec009e4ffb417099d83c875";
+    sha256 = "a2e98b3655fc7234de3d9960d330ec970aa2184e4dc7357edaa18008de13dda6";
   };
   asterisk-res-audiosocket = {
     version = "23.1.0-r1";
@@ -2125,7 +2125,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-audiosocket-any" ];
-    sha256 = "29c3b9b4c9a38ba927fe5422aee75bcf5100aae0b56e4f9753c5f94e9a97d9e2";
+    sha256 = "5210ec4e13fe13a24ffac75f4420117b07071e80e83cdcbb54aa90e7a4aa26a4";
   };
   asterisk-res-calendar = {
     version = "23.1.0-r1";
@@ -2135,7 +2135,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-calendar-any" ];
-    sha256 = "a6c46fd4ee1d1287745952bcd0166c46fe0b6acdc0e53141d748390260e3e01c";
+    sha256 = "06dd0796c8460f035c1e6544e10cd3dee217b3e948043f4c83586814360a57a6";
   };
   asterisk-res-calendar-caldav = {
     version = "23.1.0-r1";
@@ -2148,7 +2148,7 @@
       "libneon"
     ];
     provides = [ "asterisk-res-calendar-caldav-any" ];
-    sha256 = "406a171678fe31a0486b21df4f7832ed0af9aefcf27ab7d271e4588052bc825f";
+    sha256 = "ba86bbf1fd05b88ab6942b1233909ab60495248572075464d67078902f98150c";
   };
   asterisk-res-calendar-ews = {
     version = "23.1.0-r1";
@@ -2160,7 +2160,7 @@
       "libneon"
     ];
     provides = [ "asterisk-res-calendar-ews-any" ];
-    sha256 = "46f6f9d61a58e6514d444b2a8a3a7464e0b2c76c12b79c70536d03baf26c3b60";
+    sha256 = "355980916c148d731b08b38b6e34d426d5ef37d023ae187ded0923ea777c677b";
   };
   asterisk-res-calendar-exchange = {
     version = "23.1.0-r1";
@@ -2174,7 +2174,7 @@
       "libneon"
     ];
     provides = [ "asterisk-res-calendar-exchange-any" ];
-    sha256 = "3b28636797ef18fc8606718615d97990ce071097df85575d34696c23668de0e0";
+    sha256 = "8d397b8834c46ccd11cbe45d259736e6dbc2e206fe66a811109679038d3a6186";
   };
   asterisk-res-calendar-icalendar = {
     version = "23.1.0-r1";
@@ -2187,7 +2187,7 @@
       "libneon"
     ];
     provides = [ "asterisk-res-calendar-icalendar-any" ];
-    sha256 = "34d621cd2f6d8a315ad6fadbdcc6e503f13e61c0c52f0d511b8c062ca6092703";
+    sha256 = "4945173267b04f1a88fc2b8569957c4077d07920d9d3d01aafe8ce04422e1b3a";
   };
   asterisk-res-chan-stats = {
     version = "23.1.0-r1";
@@ -2198,7 +2198,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-chan-stats-any" ];
-    sha256 = "fc8968d8df0fa269df55d3fbb987efed5ed841172e9bee0225d91d76867ccacb";
+    sha256 = "80df74f458be0152f95852d4643a7c68342e45b6c668a946876ed6a8de74a1b3";
   };
   asterisk-res-clialiases = {
     version = "23.1.0-r1";
@@ -2208,7 +2208,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-clialiases-any" ];
-    sha256 = "cdb906fa6f47a9720da921d75ecc925475857f6d293e97d3b87e64612d1cba05";
+    sha256 = "437ac8a98afdf824dafe9850035e71a29c00cfc2d6fd56fac4c36cbad8c8f1d0";
   };
   asterisk-res-cliexec = {
     version = "23.1.0-r1";
@@ -2218,7 +2218,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-cliexec-any" ];
-    sha256 = "6df092a1453183b25862d55500dda432082a1443a347aa52cf299245aa754fb1";
+    sha256 = "1050b0320b82b3fde6804b8eca2c3dbb7ea40f6a178edb67580a45fe46b9e546";
   };
   asterisk-res-clioriginate = {
     version = "23.1.0-r1";
@@ -2228,7 +2228,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-clioriginate-any" ];
-    sha256 = "ed11a6f3ab4e064d08d5dcd2f6541cd97f9f49fa5a0d7d03e73013793670f80a";
+    sha256 = "57c0332cbffb1e4a53c2c307c8bae373e734620bf4596055f1116f3000a152a2";
   };
   asterisk-res-config-ldap = {
     version = "23.1.0-r1";
@@ -2239,7 +2239,7 @@
       "libopenldap"
     ];
     provides = [ "asterisk-res-config-ldap-any" ];
-    sha256 = "f18ebdb7e28d8b9ccb56a120914a494b439fb1ffd6d7bb128c7b6d80118494be";
+    sha256 = "719a439f49f787db12c4fd853bfde7d9aa3c19812eb51a3fac70cc7dea19b274";
   };
   asterisk-res-config-mysql = {
     version = "23.1.0-r1";
@@ -2250,7 +2250,7 @@
       "libmysqlclient3"
     ];
     provides = [ "asterisk-res-config-mysql-any" ];
-    sha256 = "491238edd0775b931473232f75b7f241d888e2e2aa2717a1f19827601ec8a246";
+    sha256 = "ebfb5f2a7cb38620c5436875d690aa15ef5face61c27d38a768cc3a0c1446e7c";
   };
   asterisk-res-config-sqlite3 = {
     version = "23.1.0-r1";
@@ -2260,7 +2260,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-config-sqlite3-any" ];
-    sha256 = "081b9ee4068daabb2304dc2dd8ee9f8377c3ce5c30153c2958a7f868a665d9f9";
+    sha256 = "8e2de30e1b55673299649f831fcfcc1464e173263bc2c750557e5cdf2842b3c4";
   };
   asterisk-res-convert = {
     version = "23.1.0-r1";
@@ -2270,7 +2270,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-convert-any" ];
-    sha256 = "9ece200fe48e8c25209657986a3634a8ebcc04c44c64c0fd1929aa5776ba6dd6";
+    sha256 = "d085dad535e33f5bd2146b248f94782ad20e2e946194d254f0937d55daabeb06";
   };
   asterisk-res-endpoint-stats = {
     version = "23.1.0-r1";
@@ -2281,7 +2281,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-endpoint-stats-any" ];
-    sha256 = "1c3725688fa71cf41f9c04ee8c0e8002f956676d099475f790a5f7d5d504bc38";
+    sha256 = "13a884bddfb0b037c65277e5b927bbbf4ece0bda4dbed5f2f5b1c51b0d6a1093";
   };
   asterisk-res-fax = {
     version = "23.1.0-r1";
@@ -2291,7 +2291,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-fax-any" ];
-    sha256 = "402a55d580038b714a25054d4d2d493f9e5a98225506a5d561cd3299050541e3";
+    sha256 = "c71e2d3e30789d5afa7e29009cc1463f810ae89f0f050d86205a989b4b7317c8";
   };
   asterisk-res-fax-spandsp = {
     version = "23.1.0-r1";
@@ -2304,7 +2304,7 @@
       "libtiff6"
     ];
     provides = [ "asterisk-res-fax-spandsp-any" ];
-    sha256 = "fb3309b522c6183fda24581382fd2096a7d495a89096d6d76bd5e9978c735ed2";
+    sha256 = "c9b10f4138a1f76ed20c96a5ca61d17dbd99f4f76b17cea93105dbb0ed48bcf0";
   };
   asterisk-res-format-attr-celt = {
     version = "23.1.0-r1";
@@ -2314,7 +2314,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-celt-any" ];
-    sha256 = "fbc21b46c05a468ee570178f09f09bda4caa346f7f4cd1083ceee42f76e308ee";
+    sha256 = "b6ad14370a608a1032492473b7e461eb7fa91f38df381d7253e19082e9c601f6";
   };
   asterisk-res-format-attr-g729 = {
     version = "23.1.0-r1";
@@ -2324,7 +2324,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-g729-any" ];
-    sha256 = "158212f2d22d695bc443ead4e42212a9cf8b11b39cb271f9a4c10dcbc4847b3b";
+    sha256 = "c5d231c9df9cdf6cb10368fc4e3d9208349a8c0b23b065c29df425231da1daef";
   };
   asterisk-res-format-attr-h263 = {
     version = "23.1.0-r1";
@@ -2334,7 +2334,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-h263-any" ];
-    sha256 = "a08cc7731ec0ff909d353198071623268ada04429bf23a47183fe632594bf03c";
+    sha256 = "69e497b3ee5b854625dc5c916fa5d7669800a5ccccbc38ea9548ada6bc5572aa";
   };
   asterisk-res-format-attr-h264 = {
     version = "23.1.0-r1";
@@ -2344,7 +2344,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-h264-any" ];
-    sha256 = "69173972a97dce52aee7af97be885b27f36cf8d09dd3b5fb72bb84a28bba3eeb";
+    sha256 = "73dc08575ba173d52b4384f1fabdb14397c60e90f5a0c7650daacd84e0a507ef";
   };
   asterisk-res-format-attr-ilbc = {
     version = "23.1.0-r1";
@@ -2354,7 +2354,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-ilbc-any" ];
-    sha256 = "ff213c19bd58e1c60d310d66b97ccd71767f9ab29e2e4266db40fe8f39e9b970";
+    sha256 = "ef230d288a946452c3e63823ba4836dc3eaad3e9915e3bce135eb45f46d22830";
   };
   asterisk-res-format-attr-opus = {
     version = "23.1.0-r1";
@@ -2364,7 +2364,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-opus-any" ];
-    sha256 = "5751445a40af65020a1ec1ce17fe9cc1fe7ec85418778568fe3f563270714338";
+    sha256 = "8eaabc59407584e2cf865793151a7255f16640b5d9cbbc85e14a399f92da302d";
   };
   asterisk-res-format-attr-silk = {
     version = "23.1.0-r1";
@@ -2374,7 +2374,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-silk-any" ];
-    sha256 = "86bbd94eec91229f8c645d71ec167b213451b2cca2d79b5d671b90ba9162107e";
+    sha256 = "42138cad27cac5d06e25d094fe8fd7feec68d49305c793b61de29339d9ef9a1f";
   };
   asterisk-res-format-attr-siren14 = {
     version = "23.1.0-r1";
@@ -2384,7 +2384,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-siren14-any" ];
-    sha256 = "8279f061e60606f99c9ee96c8da23a0fea0697f4548e92f189eeb1f192ab4505";
+    sha256 = "53d6b4bde4e36ef9d6f65aae41da5f63bbe750b5c4f653c9cfe588c0af04ba17";
   };
   asterisk-res-format-attr-siren7 = {
     version = "23.1.0-r1";
@@ -2394,7 +2394,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-siren7-any" ];
-    sha256 = "9eb8254223f22c813d7152fce1e1679b3f59383f038a31860a57c6194a59e473";
+    sha256 = "89cb064aeac186802513f5728484985949ed7fa811a944475bfcfc61b5a2b878";
   };
   asterisk-res-format-attr-vp8 = {
     version = "23.1.0-r1";
@@ -2404,7 +2404,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-format-attr-vp8-any" ];
-    sha256 = "73ac592cf3097691d58d3fb6a957dc24c35a74e658f21b0a6027cdb481b6bb77";
+    sha256 = "aa7edd8d5b62bab4ddca56e12efcaf8584b985df09f06ec2c61d49d4314ff6d1";
   };
   asterisk-res-hep = {
     version = "23.1.0-r1";
@@ -2414,7 +2414,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-hep-any" ];
-    sha256 = "0fba55b619eda62e1165a44e655c525a2a214dd6c4620b34d49fa84bc7be7183";
+    sha256 = "d5f7bba47c14ebbecae4f53cca268125f0dc7135590d6fbd693301614ab49897";
   };
   asterisk-res-hep-pjsip = {
     version = "23.1.0-r1";
@@ -2426,7 +2426,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-hep-pjsip-any" ];
-    sha256 = "12f7657dbe12e381742d4eccf029c1f7a25d088b2038387d7665f7015142f42c";
+    sha256 = "211d8b9c1119ce23c077a8c5b72e88b98355529ff483b2b3adc2ef294792fc06";
   };
   asterisk-res-hep-rtcp = {
     version = "23.1.0-r1";
@@ -2437,7 +2437,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-hep-rtcp-any" ];
-    sha256 = "866e65fe786350389c0ddb13f5b5f01e95ecf3a351efababdf3df56ff7744b1b";
+    sha256 = "fd92e84a43f32ab4e1cf7167bbfe833bdab60d287836d7e18318e5b976cf4ef0";
   };
   asterisk-res-http-media-cache = {
     version = "23.1.0-r1";
@@ -2448,7 +2448,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-http-media-cache-any" ];
-    sha256 = "5d83d215504cbdcab367196777f97ab0cde9140c4655073109cecd047144eaeb";
+    sha256 = "d7fa4e2db0f143d3ee8ff410588c327d00bf5396590f72379b1cef27ff2e47e3";
   };
   asterisk-res-http-websocket = {
     version = "23.1.0-r1";
@@ -2458,7 +2458,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-http-websocket-any" ];
-    sha256 = "a352b318e0fa67878a69194c7dea44a70bbbb3ed9b2b0b0b4dabeb4e00fb4e83";
+    sha256 = "603390826d25d74dff3e621d8871ae44a99e7c61f1074eaac326e2ecb059621c";
   };
   asterisk-res-limit = {
     version = "23.1.0-r1";
@@ -2468,7 +2468,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-limit-any" ];
-    sha256 = "e311dab2e26d280db99af2f8271d269e3777f512df6f8d414ffdcc4c7d961814";
+    sha256 = "840773680695c1fc865eba7e83f9818378773b02d27ab659d5ee228805908707";
   };
   asterisk-res-manager-devicestate = {
     version = "23.1.0-r1";
@@ -2478,7 +2478,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-manager-devicestate-any" ];
-    sha256 = "316cb8ace22bea91e19b0e2a457c8e5182e0110fa71af6b97d5e100d1f1aec1b";
+    sha256 = "5a2711a26f6c236075cb24d658af0ed031cff1f28c1a9bb6f78970503b5cdb00";
   };
   asterisk-res-manager-presencestate = {
     version = "23.1.0-r1";
@@ -2488,7 +2488,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-manager-presencestate-any" ];
-    sha256 = "eaa1fb18d4d35d8e93f3bad797682fc161179bbe6a2e57c3f4af72c0c55d26d0";
+    sha256 = "39c24640761ec4b25146859c25d404bf92a485d1909c3cd54df435cc4e73f696";
   };
   asterisk-res-musiconhold = {
     version = "23.1.0-r1";
@@ -2498,7 +2498,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-musiconhold-any" ];
-    sha256 = "46e66a91bc290fd32163aeea37333e2511c977a2b6a113d30d65be97e8864740";
+    sha256 = "dc87f2fd6e9f24968e2584c668545995d7912c61a9d43f840764520eaad57b23";
   };
   asterisk-res-mutestream = {
     version = "23.1.0-r1";
@@ -2508,7 +2508,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-mutestream-any" ];
-    sha256 = "febdd3a2f06cb5adc9e1f7174a3c2f0e1212a3b334c590fc1c8ba57cdc0e5251";
+    sha256 = "9962805035471e163a5fd481b3228636f7496360b8d8b4ff0d18ec7ba43ed4c2";
   };
   asterisk-res-mwi-devstate = {
     version = "23.1.0-r1";
@@ -2518,7 +2518,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-mwi-devstate-any" ];
-    sha256 = "b8851b739b5d59b0ce3588d91a17979ac3b62c80c1b219d2071e17e6bcb35a3b";
+    sha256 = "97293f73fc5f4b300327cc0223045c81416749a5413ec0a5c7341e65f1348cc4";
   };
   asterisk-res-mwi-external = {
     version = "23.1.0-r1";
@@ -2528,7 +2528,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-mwi-external-any" ];
-    sha256 = "f913cdba569d1c140cc6a2c1b73c5c0c6c5ba22c6fd1a07d5604805d6a498ced";
+    sha256 = "b0918e11f26f5617a6a42ebe53f8b4c5c93bbbc476448b091cdc74f823977bec";
   };
   asterisk-res-mwi-external-ami = {
     version = "23.1.0-r1";
@@ -2539,7 +2539,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-mwi-external-ami-any" ];
-    sha256 = "0727757fe0e1c437828479c932ee6bff0820887ebfcba83f2ccf7127b4d8c1d3";
+    sha256 = "a2bb6c2a7a9c1e68cc67c51d48a0d3b76b493f57fdb7081e65863ae1a068033c";
   };
   asterisk-res-parking = {
     version = "23.1.0-r1";
@@ -2550,7 +2550,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-parking-any" ];
-    sha256 = "ab9a0b9fecd832bee239af330ebe41e6d0a467dd6445a4f12ae77bf8b9bb60f3";
+    sha256 = "a791841fbf821c30cf22dec5dcadeba2184908c94c1fbaa5bbed47a9bc12feee";
   };
   asterisk-res-phoneprov = {
     version = "23.1.0-r1";
@@ -2560,7 +2560,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-phoneprov-any" ];
-    sha256 = "c92946e6a5b09907e3844370f9edd0e70e85c6e1782714c4bf05aa6df27c0e15";
+    sha256 = "4163689732705209e842d6de3266dd367c7c532d6c13c5c8ab80ae2e99cf9700";
   };
   asterisk-res-pjproject = {
     version = "23.1.0-r1";
@@ -2580,7 +2580,7 @@
       "libpjsua2"
     ];
     provides = [ "asterisk-res-pjproject-any" ];
-    sha256 = "bd3b37e51373093cd72bf54a800967b8169873cecfd092d34ba82f1632bc7f40";
+    sha256 = "0a6652af80f59222c937d1112150a4513c9ff238f23fb01c96de9e8b4154ea08";
   };
   asterisk-res-pjsip-aoc = {
     version = "23.1.0-r1";
@@ -2592,7 +2592,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-pjsip-aoc-any" ];
-    sha256 = "b85f157d200b0045739203bfc6d38b0312dc881ddd19fcd8cb14ea019fba7ff5";
+    sha256 = "1e7599626f502360fa26d7ced9dc8e9f1960223c60c7c63d955e307771c8d8d5";
   };
   asterisk-res-pjsip-phoneprov = {
     version = "23.1.0-r1";
@@ -2604,7 +2604,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-pjsip-phoneprov-any" ];
-    sha256 = "85b8488fd9493b646b3b2681eb11152bbee307b1d726837681d816eb0de8f8e2";
+    sha256 = "24f46f06adc9d61126851851ac4e6cd909ef8d7886bf17d2ad079c71d1b13384";
   };
   asterisk-res-pjsip-rfc3329 = {
     version = "23.1.0-r1";
@@ -2616,7 +2616,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-pjsip-rfc3329-any" ];
-    sha256 = "52c2efa4848c7e1fc2f778016301abcd08e3e971a6855641139666a5f1cf7be7";
+    sha256 = "8cf30113025c0eeb7450f21b04884eb821fc183bce6300181a519ac138d488a8";
   };
   asterisk-res-pjsip-stir-shaken = {
     version = "23.1.0-r1";
@@ -2628,7 +2628,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-pjsip-stir-shaken-any" ];
-    sha256 = "a5437f397849d16706812b1a0597ac83b0e261385d096bdc0de98b4d649115ad";
+    sha256 = "36483cd6c25c6053ce815010e77f625fd53941d55da3a021cf180d1abaadf7db";
   };
   asterisk-res-prometheus = {
     version = "23.1.0-r1";
@@ -2645,7 +2645,7 @@
       "libpjsua2"
     ];
     provides = [ "asterisk-res-prometheus-any" ];
-    sha256 = "2f2819cd6f2cb1df1ef0ba5c36e5c4c4e1d0b8b3ed45148c3941d9ba18b10adc";
+    sha256 = "86488b9cb2a5cf7bdac946588cded2e78e4ea60fa188ae5645db4a903cb689e9";
   };
   asterisk-res-realtime = {
     version = "23.1.0-r1";
@@ -2655,7 +2655,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-realtime-any" ];
-    sha256 = "88f01ed7ea35b90196f7c7699c889f30d4cd033cbf43ef0275adce4ea20ad497";
+    sha256 = "21224bb226c230cc05806c025e382a26c07657bf97c58fda132e004149131f9b";
   };
   asterisk-res-remb-modifier = {
     version = "23.1.0-r1";
@@ -2665,7 +2665,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-remb-modifier-any" ];
-    sha256 = "28eb98da1da2cef25fb12b8fb777f3626ddba59cf1c52a0900839631a254cf1e";
+    sha256 = "cff9645833f8d1b0afb6ab9c4e43a0ce14e8c6ca7b68662814648eda49667973";
   };
   asterisk-res-resolver-unbound = {
     version = "23.1.0-r1";
@@ -2676,7 +2676,7 @@
       "libunbound"
     ];
     provides = [ "asterisk-res-resolver-unbound-any" ];
-    sha256 = "2e4dd699c836d75acca7281aa3dc1780b63925656ce50a66ca7acc839e700bbb";
+    sha256 = "c7a03919538325a822055836cca4ca17e811a024d81ca0c6434ee9e6ff52d472";
   };
   asterisk-res-rtp-asterisk = {
     version = "23.1.0-r1";
@@ -2693,7 +2693,7 @@
       "libpjsua2"
     ];
     provides = [ "asterisk-res-rtp-asterisk-any" ];
-    sha256 = "c3d241819dd3c085543bde85c2b72f374368ed64045fb4a58744f3229f28d043";
+    sha256 = "e607453d442c362f3dc5b633deb9898713c07d389f5f82196fd8d65baa08d4f0";
   };
   asterisk-res-rtp-multicast = {
     version = "23.1.0-r1";
@@ -2703,7 +2703,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-rtp-multicast-any" ];
-    sha256 = "ec73bcdcf5d5d5402693e2146da8ea50199c6b075d571a3180ed53865df29a1f";
+    sha256 = "4c9f0a643535af5661138fa32c534b2167891a3af9e26b8fd2e313946c7ce987";
   };
   asterisk-res-security-log = {
     version = "23.1.0-r1";
@@ -2713,7 +2713,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-security-log-any" ];
-    sha256 = "13ae0760947ad5a85abf634ac4d27d07bcf98c33bf449a76087f9fc18a40b5b3";
+    sha256 = "d72ea7de7fddbb5ac77c905d1164491373a33715436fb44bc49fbb506a2a5c01";
   };
   asterisk-res-smdi = {
     version = "23.1.0-r1";
@@ -2723,7 +2723,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-smdi-any" ];
-    sha256 = "cfb34b5c718415ddfcd830ce8668b784d933193bd3f99be5a5c741c494aa2aad";
+    sha256 = "55a46e168b7befce469ba6739265fef76f4765c889f61e9471c1b41c7747c7ae";
   };
   asterisk-res-snmp = {
     version = "23.1.0-r1";
@@ -2734,7 +2734,7 @@
       "libnetsnmp"
     ];
     provides = [ "asterisk-res-snmp-any" ];
-    sha256 = "0ddd0d4b9f7e7e2be9617cbaae6dd38185b2517b3358259f914a608011426f47";
+    sha256 = "0bf7acac80a7c46358777405e5b414cb1cd02ecab8d9de4510c88e297c63c8c2";
   };
   asterisk-res-sorcery = {
     version = "23.1.0-r1";
@@ -2744,7 +2744,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-sorcery-any" ];
-    sha256 = "4055d0e0a3d88b4718cc28d02d966d99b5917f8cd867be9f3a0666eeed2a5e4f";
+    sha256 = "46369b08036fd1a25cc8fa8f9a54c06782fb0ac3b620cace643f250641d26c90";
   };
   asterisk-res-sorcery-memory-cache = {
     version = "23.1.0-r1";
@@ -2754,7 +2754,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-sorcery-memory-cache-any" ];
-    sha256 = "407bf71a1efa354e163cc1b76ef1abb8b306f11f067032e5c07a9f8cbb29a247";
+    sha256 = "7e0943da964162e29a59a6053505959f90abb85e350f5a5da0856308b8a148b9";
   };
   asterisk-res-speech = {
     version = "23.1.0-r1";
@@ -2764,7 +2764,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-speech-any" ];
-    sha256 = "62e58f943c8ba7b86d901cbb3bc96795440cff222ed4baeb995b61b0bd636e1c";
+    sha256 = "527c97edc30d62dc7672e40878d99c8ced78c69487542802213e72bb492eae4b";
   };
   asterisk-res-speech-aeap = {
     version = "23.1.0-r1";
@@ -2776,7 +2776,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-speech-aeap-any" ];
-    sha256 = "5ce50c726e777730e0f65a41a8b3d6d6526dd28ac53b5212a2926d2fbff10c31";
+    sha256 = "2a8dbe059fd62eb57ee82dff269141b33bd8e2355f463cd682df5e2837e66afe";
   };
   asterisk-res-srtp = {
     version = "23.1.0-r1";
@@ -2787,7 +2787,7 @@
       "libsrtp2-1"
     ];
     provides = [ "asterisk-res-srtp-any" ];
-    sha256 = "6e6beb315cd495ed9ced781e72f432526c1a2a3c07abcdc3ade9ff1f8a3ad9f2";
+    sha256 = "c95af52e40dc34b106d90fd069cea2ae876534fffe3eb0b7933fb7dac3e1f374";
   };
   asterisk-res-stasis = {
     version = "23.1.0-r1";
@@ -2797,7 +2797,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-stasis-any" ];
-    sha256 = "4ebf479ef8de2b4b97c002a753a0986638aa869e4268a5978f96da9e74124045";
+    sha256 = "2e243c0a7f03ffe35eb274f2676de3cb5f555d564edb7d55e2c65ed9def6c2f2";
   };
   asterisk-res-stasis-answer = {
     version = "23.1.0-r1";
@@ -2808,7 +2808,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-stasis-answer-any" ];
-    sha256 = "58fd4fe94b9a9854a8a5331d4d7b65817de699024cb71e6a979ef8bd0c147550";
+    sha256 = "189ad238e201c917fc4c87653a7a1ad4a3ec760a75b53108e3ec4dd6e830b18d";
   };
   asterisk-res-stasis-device-state = {
     version = "23.1.0-r1";
@@ -2819,7 +2819,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-stasis-device-state-any" ];
-    sha256 = "a629887eaf69901d7a92819c05f2e948de1e92addf0bc03d26fb24bf28518868";
+    sha256 = "119ce3ed7c1e74e811e2c8412fc46038a4294be4d9f9aa5797d0e328b6675714";
   };
   asterisk-res-stasis-mailbox = {
     version = "23.1.0-r1";
@@ -2831,7 +2831,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-stasis-mailbox-any" ];
-    sha256 = "047347c5d7179987fd0e99ee75d3a19bed553284383a738601359ffbba61b688";
+    sha256 = "6ac31d4ea6384b913c5c1ff97643e6c3345de3f894779ad1003aa0214b794280";
   };
   asterisk-res-stasis-playback = {
     version = "23.1.0-r1";
@@ -2842,7 +2842,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-stasis-playback-any" ];
-    sha256 = "16b2e4ff9c9457c57208302029a061eb319a74ba9fedf18e2cb798fdc95dcdc3";
+    sha256 = "3489fc5613d80b17ee6d59707568919bb99f128f9ad69abcf3d94605661e8a04";
   };
   asterisk-res-stasis-recording = {
     version = "23.1.0-r1";
@@ -2853,7 +2853,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-stasis-recording-any" ];
-    sha256 = "c0c6aa334bd126a934c324f3274bcb04c0a3df1a69439c95f41393e303adc183";
+    sha256 = "d6246ea68c574beb9fa299bf4b2d02b82ab99b062600b89b01be8139c51840d9";
   };
   asterisk-res-stasis-snoop = {
     version = "23.1.0-r1";
@@ -2864,7 +2864,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-stasis-snoop-any" ];
-    sha256 = "2928ad124d210515ba8ca0357a9d2890ead3eb26d2e57bf865bb467d1411c30a";
+    sha256 = "1fedd7737465b139cd248015c47a36d83b77cf807e41eaa5b4296f0c26e3915f";
   };
   asterisk-res-statsd = {
     version = "23.1.0-r1";
@@ -2874,7 +2874,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-statsd-any" ];
-    sha256 = "7153ac3f4ede8d566d5e208dfbd361fab21f0941a581088774873b91795acbe3";
+    sha256 = "786bee0cc66425de5684c18803122f060644dfc11da743fe5b72dd7909a542fa";
   };
   asterisk-res-stir-shaken = {
     version = "23.1.0-r1";
@@ -2886,7 +2886,7 @@
       "libjwt0"
     ];
     provides = [ "asterisk-res-stir-shaken-any" ];
-    sha256 = "52b17791800e143a0c85607c090a080f254ddb64c3f26b546f712f6787ea956b";
+    sha256 = "918c880e05ea0dd789f83a80d51feec162cc22e08a3e2ddb70110ad388d519ab";
   };
   asterisk-res-stun-monitor = {
     version = "23.1.0-r1";
@@ -2896,7 +2896,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-stun-monitor-any" ];
-    sha256 = "73823a70ad27573e7a1bedddbc5cb838719ff46f9f3b4fe1365641c86e28a67c";
+    sha256 = "4b8fc94c4c0a0dbab0b762f76f6c94cb6839ac51c88280b62448b84a3908ed43";
   };
   asterisk-res-timing-dahdi = {
     version = "23.1.0-r1";
@@ -2907,7 +2907,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-timing-dahdi-any" ];
-    sha256 = "9809ec53871183415e3884346f293f573acfad1aece39c9c281727b4e46e7a17";
+    sha256 = "70fd850fc3b6c86c51d3a0a56f8e052d7fd1216f27650bba13d5cbc3b982f854";
   };
   asterisk-res-timing-pthread = {
     version = "23.1.0-r1";
@@ -2917,7 +2917,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-timing-pthread-any" ];
-    sha256 = "fdb15a496ffe6d8b62203b6c2b00c42ebeae1a827fd161976eaec3301eb195b4";
+    sha256 = "2a4af6b47e8aa179e29e583f22bf3f988853b191f64c69b88d4569856643d62d";
   };
   asterisk-res-timing-timerfd = {
     version = "23.1.0-r1";
@@ -2927,7 +2927,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-timing-timerfd-any" ];
-    sha256 = "21f8caa23db54187b2e3045126be8a6242b6661d0640dc9f18c487267b19523c";
+    sha256 = "d1575f4db2267044146ce4ef9d5e690a544c1951a5f5dbb959d6bc73f744f1e0";
   };
   asterisk-res-tonedetect = {
     version = "23.1.0-r1";
@@ -2937,7 +2937,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-tonedetect-any" ];
-    sha256 = "a349b17a3b7560e5dd1cd00496cda0c105a4f82c67ebd8ee16195de91e408ffd";
+    sha256 = "9ca24d99c07582bd4ef46ac9367c4075b1ef395e5c6524202562f7a5c136a872";
   };
   asterisk-res-websocket-client = {
     version = "23.1.0-r1";
@@ -2947,7 +2947,7 @@
       "libc"
     ];
     provides = [ "asterisk-res-websocket-client-any" ];
-    sha256 = "af5ec346fa49e4c749577f1e0e203742b00aba726d0281ca0327cd4e014e3239";
+    sha256 = "cfe6fb3a6191b570ee46fe06006ef12f9926163292c8bc12e97590b8dd64885e";
   };
   asterisk-res-xmpp = {
     version = "23.1.0-r1";
@@ -2959,7 +2959,7 @@
       "libopenssl3"
     ];
     provides = [ "asterisk-res-xmpp-any" ];
-    sha256 = "08c3f304b444c3110ced67d2ddfaf9bf4fb25138a7ee3b471303411ae17ee283";
+    sha256 = "b21f0819571eaef94c9712810e6967d344bbc8d0e41afa7364678658f91b911e";
   };
   asterisk-sounds = {
     version = "23.1.0-r1";
@@ -2969,7 +2969,7 @@
       "libc"
     ];
     provides = [ "asterisk-sounds-any" ];
-    sha256 = "dc0b0dcc106f55ae3e02a4dc53726ce6a9d579fc3f10cf710566b883c1374c80";
+    sha256 = "540c5696bc1ed950c7a6c8cb09364714298c91e82c2a311b0b9df8e0abbbcdd7";
   };
   asterisk-util-aelparse = {
     version = "23.1.0-r1";
@@ -2980,7 +2980,7 @@
       "libc"
     ];
     provides = [ "asterisk-util-aelparse-any" ];
-    sha256 = "51a8f6a077dde6c91f0a7b7a9756023052e619a0472bc31e856f5a2ea62fcd46";
+    sha256 = "7e7929791d06cdb6ccdd0f60b5ba7626cf4a50b1e55ba9fdf865609514669701";
   };
   asterisk-util-astcanary = {
     version = "23.1.0-r1";
@@ -2990,7 +2990,7 @@
       "libc"
     ];
     provides = [ "asterisk-util-astcanary-any" ];
-    sha256 = "4a0a799cee2e6227841977cda49983c0921e646fb462f31f08202615c93e37d5";
+    sha256 = "2b0ab0e71d8d483b1dfae720ede4da65fbda7927e62a853df0b439fa3331e25f";
   };
   asterisk-util-check-expr = {
     version = "23.1.0-r1";
@@ -3000,7 +3000,7 @@
       "libc"
     ];
     provides = [ "asterisk-util-check-expr-any" ];
-    sha256 = "b4a6202adb9cc89844c7037f4e061344d3e8f5b74e82d9b6abdc19e657136067";
+    sha256 = "ba71c927cdfefe3837b60e03028ef77eee4882a3a7fd9c8a4ef2c94471eeab53";
   };
   asterisk-util-check-expr2 = {
     version = "23.1.0-r1";
@@ -3010,7 +3010,7 @@
       "libc"
     ];
     provides = [ "asterisk-util-check-expr2-any" ];
-    sha256 = "65024e4bfb3882ed04d6be85db3c00ead292c73f70d04fd48d7073285eb4feb8";
+    sha256 = "aa49a25f235c21bcf460812d3cc76fc0a0f366ad7dbdf6fdb30dbd83fba6cd49";
   };
   asterisk-util-smsq = {
     version = "23.1.0-r1";
@@ -3021,7 +3021,7 @@
       "libpopt0"
     ];
     provides = [ "asterisk-util-smsq-any" ];
-    sha256 = "bce8439e93dfaa8fe5f2947cc789347a084a8a34b8f74a471b8635ddcbcfc63c";
+    sha256 = "093ccc3284df840031b9e5edb63177b3822a092d00c191cb2dc47dac9d1f8236";
   };
   asterisk-util-stereorize = {
     version = "23.1.0-r1";
@@ -3031,7 +3031,7 @@
       "libc"
     ];
     provides = [ "asterisk-util-stereorize-any" ];
-    sha256 = "fb1a73e91de34879d92d63618fedf1319d722f8411f6ab6011ce68f0f4f19682";
+    sha256 = "56624cc08e9a80166e97d61a427a870d1ffb5d53c65155f64a908461c0ea62ba";
   };
   asterisk-util-streamplayer = {
     version = "23.1.0-r1";
@@ -3041,7 +3041,7 @@
       "libc"
     ];
     provides = [ "asterisk-util-streamplayer-any" ];
-    sha256 = "aebaccc41a3b3bae9e8d06eee8795bddaed398ed1a322fcbebf121cab0ea6011";
+    sha256 = "7ae35f2634b3bb86525edc88484e8639e9ae7c5f133d9bada3026e8c0119aaa0";
   };
   baresip = {
     version = "3.16.0-r3";
@@ -3051,7 +3051,7 @@
       "libre2"
     ];
     provides = [ "baresip-any" ];
-    sha256 = "ffa3c479967860a46aaf93ef97bd7a3eb7838e25b64b58ade1763b1da70ff526";
+    sha256 = "575f5a3ee03feb379f2f10ad4396318aea00d360ab817c7c480fd6bb613f866b";
   };
   baresip-app-auloop = {
     version = "0~0b25d612-r1";
@@ -3061,7 +3061,7 @@
       "libc"
     ];
     provides = [ "baresip-app-auloop-any" ];
-    sha256 = "efbe2936d3e76642d544a4058c7e1c95492db4f97fd6d96fc9de63be47dabc44";
+    sha256 = "9586840bee08eff8f80bcdf7cfaab7e04531a9078f133907fc50eeb031688af0";
   };
   baresip-app-autotest = {
     version = "0~0b25d612-r1";
@@ -3071,7 +3071,7 @@
       "libc"
     ];
     provides = [ "baresip-app-autotest-any" ];
-    sha256 = "160b86c0ffcb2d63c71664d256f2ca1f9c0da96ef37b6bad252281f6ab211461";
+    sha256 = "dd9ffca611da67fa7b7f815373116051b7693b9e707c579f002440a62238c830";
   };
   baresip-app-b2bua = {
     version = "0~0b25d612-r1";
@@ -3081,7 +3081,7 @@
       "libc"
     ];
     provides = [ "baresip-app-b2bua-any" ];
-    sha256 = "463d1f0fd9729a9840169c980a45cdd34fa4b73d9f310bb0d80fff4c070ffcd8";
+    sha256 = "d8fc831419488579e85c277a4831412a32520f0c88e54ca0fd6fcb436bbb5b84";
   };
   baresip-app-intercom = {
     version = "0~0b25d612-r1";
@@ -3091,7 +3091,7 @@
       "libc"
     ];
     provides = [ "baresip-app-intercom-any" ];
-    sha256 = "3260e3d0a6656bdef8877d6d5feece6a6668d7964cc8c510fe3ec3a3835ffcff";
+    sha256 = "ecaf383f6f865a2923200512fcaa1d03db672c0ce24774f5d61e443100a8fdde";
   };
   baresip-app-kaoptions = {
     version = "0~0b25d612-r1";
@@ -3101,7 +3101,7 @@
       "libc"
     ];
     provides = [ "baresip-app-kaoptions-any" ];
-    sha256 = "8791412e3d7ad14ae11047a2e80617793fafc9b3c4ec8c8330a9611f7000dab4";
+    sha256 = "fe5f56b57e67c9f9c4dd3f6135140f922c2d1e5c376558c72ac779e7a5ca4cf0";
   };
   baresip-app-multicast = {
     version = "0~0b25d612-r1";
@@ -3111,7 +3111,7 @@
       "libc"
     ];
     provides = [ "baresip-app-multicast-any" ];
-    sha256 = "41540d768308fbaf398508da8b2f1c70c2a192bcdfad5d8b3f19eb07318a296e";
+    sha256 = "7b6fe25dcda5316f6a8db20a96c0729785b248aa7157eb8c15c1cff7e0b3fe07";
   };
   baresip-app-parcall = {
     version = "0~0b25d612-r1";
@@ -3121,7 +3121,7 @@
       "libc"
     ];
     provides = [ "baresip-app-parcall-any" ];
-    sha256 = "1acdbca7c36df9de7f63f97bea7d021a184514b2f560e7c70a0ae390636ab11e";
+    sha256 = "0135d85052bbaa1beca9cc68ba9bd811f8424776ea3027855c71abcb211c4a05";
   };
   baresip-app-qualify = {
     version = "0~0b25d612-r1";
@@ -3131,7 +3131,7 @@
       "libc"
     ];
     provides = [ "baresip-app-qualify-any" ];
-    sha256 = "3a12a9a704acb7cc83f335d31b74024437f2bce7ddad1d1e4f64396f6b51db6a";
+    sha256 = "52725101a102d3a33ad6a4d5d79acb6f8e94c1b3379096453caec904fc1d2254";
   };
   baresip-app-vidloop = {
     version = "0~0b25d612-r1";
@@ -3141,7 +3141,7 @@
       "libc"
     ];
     provides = [ "baresip-app-vidloop-any" ];
-    sha256 = "e76e7f5f8040f2f88840f2e7ce9fc0f9a085a9d58a9a0b60818ac5e465494512";
+    sha256 = "5ee35191b1f47c92ffeb30d20a2f36d822e26808063b8fd8a6fd0e6d9ebed43b";
   };
   baresip-mod-aac = {
     version = "3.16.0-r3";
@@ -3152,7 +3152,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-aac-any" ];
-    sha256 = "8416c22c1d331adaa12d2764b95096dbacf7f848c6663fc5f223640424a2eb89";
+    sha256 = "ef94df29a559fe5965acacd4de097dc74910ccef02f2270905aae5213fbc8503";
   };
   baresip-mod-alsa = {
     version = "3.16.0-r3";
@@ -3163,7 +3163,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-alsa-any" ];
-    sha256 = "87cd2a9b6a8552c2e2a4aa8d027399170b019f9596524af2723fdfbde7295c49";
+    sha256 = "2e21199e84e939712c497509aa58a8b28ac1c41a5e41808113f6cd666314942c";
   };
   baresip-mod-aubridge = {
     version = "3.16.0-r3";
@@ -3173,7 +3173,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-aubridge-any" ];
-    sha256 = "7534939a4a28fd9d41fb8f7b2b6ac20adf37e94d07387280b51c7f08373c79b9";
+    sha256 = "ce98f724eaaf162a52627447073c455b702b07c32a627f3d3608d02ec8991521";
   };
   baresip-mod-auconv = {
     version = "3.16.0-r3";
@@ -3183,7 +3183,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-auconv-any" ];
-    sha256 = "cadfb7109eb56617a7b26bee0f98de144ccfd6ab88fa5e4a6aefac4c89eabe57";
+    sha256 = "4059b230cf01be3be401e3a52a4ad5ef18892ada71638d74c1fcca56c9186147";
   };
   baresip-mod-aufile = {
     version = "3.16.0-r3";
@@ -3193,7 +3193,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-aufile-any" ];
-    sha256 = "1e6f27c11d7853e1cdcc57a743b000fc9f99e7127b468a69d7ed0937259e0e66";
+    sha256 = "13f7bbe3623fca993dc87eab06969ea5411bf3daf99ebebcfe133de38a4134fe";
   };
   baresip-mod-auresamp = {
     version = "3.16.0-r3";
@@ -3203,7 +3203,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-auresamp-any" ];
-    sha256 = "8bd67b7d9a6b8582d54e766847a9ec78167f788389ced8535435e983bdadf560";
+    sha256 = "b25110c3121db21fbbc331b4a2b8fef271b3ec877180c1daf45dcc5ece286db0";
   };
   baresip-mod-ausine = {
     version = "3.16.0-r3";
@@ -3213,7 +3213,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-ausine-any" ];
-    sha256 = "fe8d92bf400c73ac7ddcabe027abf6fd9849c60148c4250047b3abef57dd18cc";
+    sha256 = "491ce20b6b4a22918150a01adf533eb15dcd4358f5930c57bdcd81eb51f79250";
   };
   baresip-mod-avcodec = {
     version = "3.16.0-r3";
@@ -3224,7 +3224,7 @@
       "libffmpeg-full"
     ];
     provides = [ "baresip-mod-avcodec-any" ];
-    sha256 = "5156a903912e1099ff71e2db1dad3bcaf6f98588a8d5226de6b370e9425326b3";
+    sha256 = "c4822a63fa54f696e3978597791c9613b2ef725521a20048d36bac4d8821b497";
   };
   baresip-mod-avfilter = {
     version = "3.16.0-r3";
@@ -3235,7 +3235,7 @@
       "libffmpeg-full"
     ];
     provides = [ "baresip-mod-avfilter-any" ];
-    sha256 = "5f87ea5c49f4b199606af5391c949b39dd0def42c550e1ddc58b0570e0228c16";
+    sha256 = "2899b4511c30ca58d14e95d39acc30cd23e19881e828d5164b1cdc6e67cb7ea5";
   };
   baresip-mod-avformat = {
     version = "3.16.0-r3";
@@ -3246,7 +3246,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-avformat-any" ];
-    sha256 = "f577f35d48e2e25e99bc2d2229e5dd55a16116ad79aee2139af121209c1b691d";
+    sha256 = "e91aed8d652ce02f83413b5d5c7f19ef813b6fd18ca9324e5103addff0530cff";
   };
   baresip-mod-cons = {
     version = "3.16.0-r3";
@@ -3256,7 +3256,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-cons-any" ];
-    sha256 = "a469aed6e39a8d6b4a7df0f329225bd426817e51c0a879cdd54c3b8827b59900";
+    sha256 = "f0543c64feab3ccc7ba672ddd3baab7deb6e602e8c1252a44cbe922f03d86032";
   };
   baresip-mod-ctrl_dbus = {
     version = "3.16.0-r3";
@@ -3267,7 +3267,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-ctrl_dbus-any" ];
-    sha256 = "53493cd999ef5acfc760651d472224297e892e8d66a0eaeb32b3652c9feec023";
+    sha256 = "f551881c0979dab83d36eac43342bc4303c10d0ae3c3042134227d86dd473c46";
   };
   baresip-mod-ctrl_tcp = {
     version = "3.16.0-r3";
@@ -3277,7 +3277,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-ctrl_tcp-any" ];
-    sha256 = "1950661ae986bf14097ec65d64dd9fb11dd709dbb6d03e266891d43b82048106";
+    sha256 = "1ad31c39993bd5d51d9f7a93ecf251537305d82b024359981effef8b5ee61789";
   };
   baresip-mod-debug_cmd = {
     version = "3.16.0-r3";
@@ -3287,7 +3287,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-debug_cmd-any" ];
-    sha256 = "f97696ab2768386bd83c0591900132c68a2406f977091e52bb0033e450152c2b";
+    sha256 = "7c9807ac05a22aef8548a218e78f4223de092a53a44a3d2ff083a1627179a737";
   };
   baresip-mod-dtls_srtp = {
     version = "3.16.0-r3";
@@ -3297,7 +3297,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-dtls_srtp-any" ];
-    sha256 = "3e1bf6e47e3ef8c61c7672edd8bb48624af70f5825fc2d4a8433f2d5e99570a0";
+    sha256 = "bc598e9c6c15acf976e14208c9f79f1ebce481e835d8eacf62a611f4e2b2a460";
   };
   baresip-mod-ebuacip = {
     version = "3.16.0-r3";
@@ -3307,7 +3307,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-ebuacip-any" ];
-    sha256 = "34957376d207daf055141d4e20305a33bb30d0930e005fe94a01e728b93ec22e";
+    sha256 = "a8fc18051b5024175569dba62de09cb10da1a8fa122265d5aecbfb0bb64b0d8b";
   };
   baresip-mod-echo = {
     version = "3.16.0-r3";
@@ -3317,7 +3317,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-echo-any" ];
-    sha256 = "e9daef5af47d0735546347cddf2fffef6ef6e3841fa43be1ef27856c936ca9ef";
+    sha256 = "6817ffaeea58cc6a3b96af6d47355d845227135750861b2fe261b0569168cc12";
   };
   baresip-mod-evdev = {
     version = "3.16.0-r3";
@@ -3327,7 +3327,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-evdev-any" ];
-    sha256 = "a5c8c026ad452d274f886203bc8a38cb77e9de3fad28fc0ff059c51320364bbc";
+    sha256 = "4a81b8c64217fcd1ef1bacd3d08f735340a3bc6233b28cd72315f21802510889";
   };
   baresip-mod-fakevideo = {
     version = "3.16.0-r3";
@@ -3337,7 +3337,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-fakevideo-any" ];
-    sha256 = "9088e25fcdd87df4b846013d489dcb54f668752f1adf3e7619fd01a6c6d5b01f";
+    sha256 = "e2b5f9c32c7fb8877d698ecd9b2ea98ea655d5b3fc2adaaf71e72161954b6b42";
   };
   baresip-mod-g711 = {
     version = "3.16.0-r3";
@@ -3347,7 +3347,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-g711-any" ];
-    sha256 = "f4bdfd06c1127483a476ddd5c161e3a402e2185476948b5a8993ada54bc78510";
+    sha256 = "d57961b9bb983495762a487589cdb18ef034883b948cde04dffc8bb2b37cbe08";
   };
   baresip-mod-g722 = {
     version = "3.16.0-r3";
@@ -3358,7 +3358,7 @@
       "libspandsp"
     ];
     provides = [ "baresip-mod-g722-any" ];
-    sha256 = "3f01d102bc0e7a298514eace31766f0f8116147195bca7546db57d192fa6c25b";
+    sha256 = "64bd6b209af8efad0fa395aa5e631c4af3879ffb656436bb2b2ccfaec82d94fd";
   };
   baresip-mod-g726 = {
     version = "3.16.0-r3";
@@ -3369,7 +3369,7 @@
       "libspandsp"
     ];
     provides = [ "baresip-mod-g726-any" ];
-    sha256 = "7e914ac122f2e0da1e72ff937508e3616631d8670eecc9315be41f23bca961ce";
+    sha256 = "32662c54c7972cebf1cedd1fc1955b66df1a0dbc20f05778810a8248ee7967a4";
   };
   baresip-mod-gst = {
     version = "3.16.0-r3";
@@ -3381,7 +3381,7 @@
       "libgstreamer1"
     ];
     provides = [ "baresip-mod-gst-any" ];
-    sha256 = "5262635bac83ab334d9ab11c535e1469249eedc895a5b5afec3900a9cc6edbce";
+    sha256 = "f81063642460446892f66d6327b340087a63b1ea600c02b941446e81430081c2";
   };
   baresip-mod-httpd = {
     version = "3.16.0-r3";
@@ -3391,7 +3391,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-httpd-any" ];
-    sha256 = "ee04e6c244536ec53a90bdf4779d666c97c3f21cd00541ea82ab46b44df654cc";
+    sha256 = "61841e79a890bdca07e7c4ec3f0cf3f16960ca464a6ec05d9a8d8689578ff1f3";
   };
   baresip-mod-httpreq = {
     version = "3.16.0-r3";
@@ -3401,7 +3401,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-httpreq-any" ];
-    sha256 = "af99048f5df93d8d83c6799c4e0bd93551316d18f1040040a68b6ae1b9182a22";
+    sha256 = "5cb42d22822d99c5572b177b13fc68629ab05071d7adf7b00910ae022de92463";
   };
   baresip-mod-l16 = {
     version = "3.16.0-r3";
@@ -3411,7 +3411,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-l16-any" ];
-    sha256 = "a772cc71306a4a45ac8e88a7be6ee1a7074a8f3fe25dd3e1047dcd7d7ba36ebf";
+    sha256 = "5706f032f614b79d74bee36043e2ab0b33712e467a6107ddb79737784b9dfc67";
   };
   baresip-mod-mixausrc = {
     version = "3.16.0-r3";
@@ -3421,7 +3421,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-mixausrc-any" ];
-    sha256 = "15c9b4b084ae7e6b1c1a1b05643173d485931619e28246686b02a1ecc4bd834e";
+    sha256 = "0482ee4bd4188c5bce7b10faadd6b95689b46e5ab67e6d06804bc5e01ab81b49";
   };
   baresip-mod-mixminus = {
     version = "3.16.0-r3";
@@ -3431,7 +3431,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-mixminus-any" ];
-    sha256 = "cf9a8f75f81d9725f3c048b1b93c3a41c299c4977e1a227a8863a6f8831aa929";
+    sha256 = "df0b07d64248db76fbbf2f351334effc054e683f95a42d94e5efd01f8abfe882";
   };
   baresip-mod-mqtt = {
     version = "3.16.0-r3";
@@ -3442,7 +3442,7 @@
       "libmosquitto"
     ];
     provides = [ "baresip-mod-mqtt-any" ];
-    sha256 = "9fc11376e3579a9fa4d34d202c8f77a9eba4606487989f54800965f116bbd97f";
+    sha256 = "71e3c4e35a5d59a7db5ad2185c7ccf80a3d0cd06768e6188f1de2473997730cf";
   };
   baresip-mod-mwi = {
     version = "3.16.0-r3";
@@ -3452,7 +3452,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-mwi-any" ];
-    sha256 = "64c8e7d729aa93a3f2b720c24c11cb51a397ad836040ffc99d6b574f113424bf";
+    sha256 = "dc1c6fb39c9600efbef8b839c70fd1ff005e460c3c2e5a7a04249dc57a473244";
   };
   baresip-mod-natpmp = {
     version = "3.16.0-r3";
@@ -3462,7 +3462,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-natpmp-any" ];
-    sha256 = "c2975e9cdcb558f8dc11d4186ab576b29d355d1fd1de3da6debb236c3d173199";
+    sha256 = "2392ffcbeb9034dd1c08a2c5412cf413dd52f31df4536c8e3b92355f7fdd0964";
   };
   baresip-mod-netroam = {
     version = "3.16.0-r3";
@@ -3472,7 +3472,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-netroam-any" ];
-    sha256 = "e00a873f2547e6444931472b7441d54a0913a44c22bc2109d2187d8d43a914c3";
+    sha256 = "fc2941a47ceae3257b82a9d9a2985104a668bc5171333575d9bdcbb82d874742";
   };
   baresip-mod-opus = {
     version = "3.16.0-r3";
@@ -3483,7 +3483,7 @@
       "libopus"
     ];
     provides = [ "baresip-mod-opus-any" ];
-    sha256 = "3f7cc4cc57d8e0f2a20bcef8c5dc2e3cc88f7ff12bf14eec58c79a373c224abe";
+    sha256 = "b64e539c0134e60b1ba9031a8762e59e98989313f6be9d7029a13ea9a15636ac";
   };
   baresip-mod-opus_multistream = {
     version = "3.16.0-r3";
@@ -3494,7 +3494,7 @@
       "libopus"
     ];
     provides = [ "baresip-mod-opus_multistream-any" ];
-    sha256 = "74a360e41c2662928af5fef6c80965334b6d3f22ef7b940f513df875affeae88";
+    sha256 = "fb2203659af1a13c0eb7b628cf4729a370dc0ee73dacd8d726beac9cea565a45";
   };
   baresip-mod-pcp = {
     version = "3.16.0-r3";
@@ -3504,7 +3504,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-pcp-any" ];
-    sha256 = "4cc0378b8f915a4e05769ba6196e0f0cec2cf347420313823a33c2b99bd8c853";
+    sha256 = "7538fd86682a46bd7bb0b9c3d2a8631317096ddea78347965a9d7ee641f56d53";
   };
   baresip-mod-plc = {
     version = "3.16.0-r3";
@@ -3515,7 +3515,7 @@
       "libspandsp"
     ];
     provides = [ "baresip-mod-plc-any" ];
-    sha256 = "5915be243139b4c8d4dd9190c939b2a767ef8042c7bf8d1a446ac7183d342a69";
+    sha256 = "3138edf52e5d591c770f51c30b6cd28268cfc965b4726316994e13de1dff27ec";
   };
   baresip-mod-portaudio = {
     version = "3.16.0-r3";
@@ -3526,7 +3526,7 @@
       "portaudio"
     ];
     provides = [ "baresip-mod-portaudio-any" ];
-    sha256 = "6aa375cd0fb16a81e78b778cf13a7e10e882c99be9efe486c64e050ab897a347";
+    sha256 = "eac472fbb489d9c2914c7957be1522fc3925d17694c4e9926d843c575fd96aa3";
   };
   baresip-mod-presence = {
     version = "3.16.0-r3";
@@ -3536,7 +3536,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-presence-any" ];
-    sha256 = "8233d5991f680eaa9da4f5a3af1f1e554f1883e1ad15d8383a7535dfbd9a8c39";
+    sha256 = "bdd545915d9c1e9c648dc22387291ae1c94c490ccbb7f461f974b436f4b318bd";
   };
   baresip-mod-pulse = {
     version = "3.16.0-r3";
@@ -3547,7 +3547,7 @@
       "pulseaudio"
     ];
     provides = [ "baresip-mod-pulse-any" ];
-    sha256 = "f82b102bf889c044a2b76b66503f764f5cb172786c44d4b5ee8668f7f6bf0bba";
+    sha256 = "990615d53aea62baae72a7899f1b2a8e21f568f317c421e1882f99f551b4a092";
   };
   baresip-mod-rtcpsummary = {
     version = "3.16.0-r3";
@@ -3557,7 +3557,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-rtcpsummary-any" ];
-    sha256 = "8692374417fcb3fee92611bf45b039d1bc8290f0cd136d4faa6ffa0c7f43f704";
+    sha256 = "5e652f39f89a179ca779894776f5466c3d9f8eae3dd4ed88697151907d4ab139";
   };
   baresip-mod-selfview = {
     version = "3.16.0-r3";
@@ -3567,7 +3567,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-selfview-any" ];
-    sha256 = "4a22d8e54f6355f4c585afed1f99a100db663ee5186185405e3041289585fd2f";
+    sha256 = "fd0f78ef58e2a845dc6c3aab5e5da28cca2c7e987087d43ce628280975bf5226";
   };
   baresip-mod-serreg = {
     version = "3.16.0-r3";
@@ -3577,7 +3577,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-serreg-any" ];
-    sha256 = "bd58149579724cc5194eec5393737e4f1d8c2aaf9ae103f2e01b2601dd46daed";
+    sha256 = "57c06d3694432d0626829d644a8c01c85f4de2379f0f85005eeef702d347b7bb";
   };
   baresip-mod-snapshot = {
     version = "3.16.0-r3";
@@ -3588,7 +3588,7 @@
       "libpng"
     ];
     provides = [ "baresip-mod-snapshot-any" ];
-    sha256 = "ce6e4a12ea0aeb55863cfa4c562a145151aa93ca94be366e708e5cd0dfb3e189";
+    sha256 = "eacdb8b3fc09d8e0dbf3fdbe7598ce5240072a00f4abba947ce1fad2db3eed88";
   };
   baresip-mod-sndfile = {
     version = "3.16.0-r3";
@@ -3599,7 +3599,7 @@
       "libsndfile"
     ];
     provides = [ "baresip-mod-sndfile-any" ];
-    sha256 = "326be957a35fee52110b57cc0d3cf589dd6c8e548eb404f3cee1a7999ec7c3a2";
+    sha256 = "e079962f1bc76866f873a8b804edade99fa36219901ceb5a940d353ecbb12606";
   };
   baresip-mod-srtp = {
     version = "3.16.0-r3";
@@ -3609,7 +3609,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-srtp-any" ];
-    sha256 = "6d9309f8bf471eacff69842c55df3f60ae66c3203ddb0bd677796040a1965399";
+    sha256 = "d0a70959ebbc5eda9adb579a50f65906117cd7dcaf8943d20ac8fb1f2ccf5310";
   };
   baresip-mod-stdio = {
     version = "3.16.0-r3";
@@ -3619,7 +3619,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-stdio-any" ];
-    sha256 = "aba1d643224d0136f6be3b947899f34e2bbb8afca7a2e0f634026f5d195add7a";
+    sha256 = "b99e8b3c7ee046798aa265662246d43260f693e3ff75d3c1e8290ff7032c325b";
   };
   baresip-mod-swscale = {
     version = "3.16.0-r3";
@@ -3630,7 +3630,7 @@
       "libffmpeg-full"
     ];
     provides = [ "baresip-mod-swscale-any" ];
-    sha256 = "379f1e2e7b9259246f52bdef6842e37509b6cbab72846e273cc046daf638a996";
+    sha256 = "d5a9ab066d7b70be1dc2ac460db51c6f5705d1fbff627d8ac5d038f47e6b05ba";
   };
   baresip-mod-syslog = {
     version = "3.16.0-r3";
@@ -3640,7 +3640,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-syslog-any" ];
-    sha256 = "f1519bac7cbcea913be340381d2de1798bec44db111c052708abe6bd6c57d21b";
+    sha256 = "211051c164b353545b88d8d6b07c77ba242fceddce1e5bdaa0658f01865d8705";
   };
   baresip-mod-uuid = {
     version = "3.16.0-r3";
@@ -3650,7 +3650,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-uuid-any" ];
-    sha256 = "95cfc1be73a3583c2c9548ae3ff814856e4f0eb5e91b40bdf4fe3de45a77e91d";
+    sha256 = "0d50785dbcc9c3c5ea0abc6ac7699080d9c6967d872b91f6ae17c53b8584c59d";
   };
   baresip-mod-v4l2 = {
     version = "3.16.0-r3";
@@ -3661,7 +3661,7 @@
       "libv4l"
     ];
     provides = [ "baresip-mod-v4l2-any" ];
-    sha256 = "c7b2e208748c4e450d12475c181fb3deede991b7306b0cee96c6de16bc0db4f2";
+    sha256 = "0caec0e774aeb477a2b61aca218a3e9fde5426077885f8970241f9d0c3aa2475";
   };
   baresip-mod-vidbridge = {
     version = "3.16.0-r3";
@@ -3671,7 +3671,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-vidbridge-any" ];
-    sha256 = "7b80f1069b766c482af8f3d67415961c70502d0752090238a7b9171714a3498e";
+    sha256 = "5d114490e423d4723c61d3182515a82be6f5a087e70028287aaffeb928ddec2b";
   };
   baresip-mod-vidinfo = {
     version = "3.16.0-r3";
@@ -3681,7 +3681,7 @@
       "libc"
     ];
     provides = [ "baresip-mod-vidinfo-any" ];
-    sha256 = "03f415df829903e34c0fc1183f844efde7994a54ee7adab58715b2b0eee1da31";
+    sha256 = "199dedbea8d834d04a189dcf3dbfa5da4c80ed31413b4db088a62c16a73d7e8e";
   };
   baresip-mod-vp8 = {
     version = "3.16.0-r3";
@@ -3692,7 +3692,7 @@
       "libvpx1.14"
     ];
     provides = [ "baresip-mod-vp8-any" ];
-    sha256 = "b548089dcf693a4daaefa492e3d59747d466dccde9ede6a44c97a39a3f8e655f";
+    sha256 = "1b232847edcb8cf979277b41c0a7a1c14ca0f7330fa975005752f8b829e49fd8";
   };
   baresip-mod-vp9 = {
     version = "3.16.0-r3";
@@ -3703,7 +3703,7 @@
       "libvpx1.14"
     ];
     provides = [ "baresip-mod-vp9-any" ];
-    sha256 = "84433a1619676f68ecd9184599478c6128dbe3435e9bbb954308f213a7fd334c";
+    sha256 = "ec96df939de309b1afe257d40dc6bc89766c7a87aa19aa6c0f2a1463c86677e8";
   };
   baresip-mod-vumeter = {
     version = "3.16.0-r3";
@@ -3713,14 +3713,14 @@
       "libc"
     ];
     provides = [ "baresip-mod-vumeter-any" ];
-    sha256 = "dc8d4727a2d6ed260b4f1682cc1c3ac14b9a72e78beb9cf42a9537ac11e337bc";
+    sha256 = "c5b80163c149357148ebd17bbc089fd40436da6e75fb0f042722dc60ee2da007";
   };
   bcg729 = {
     version = "1.1.1-r1";
     filename = "bcg729-1.1.1-r1.apk";
     depends = [ "libc" ];
     provides = [ "bcg729-any" ];
-    sha256 = "6aca4e45955c489315c996c5a0d40aebef67ff789b3dd8e1094a797cf0c7813c";
+    sha256 = "bd1f0cdeed8a299ace110f1e1898552ec8fbf6f98f44b6491e494b8470be1634";
   };
   coturn = {
     version = "4.6.2-r1";
@@ -3735,7 +3735,7 @@
       "libsqlite3-0"
     ];
     provides = [ "coturn-any" ];
-    sha256 = "591a74d2dca81e5c72b7019f0bf6cf393dbf376f582b404183ea8e89be013e92";
+    sha256 = "f4c4c6ef3823110769a2244400490d88640bb16e98f1bee91a3a7244a3f26502";
   };
   dahdi-cfg = {
     version = "3.4.0-r3";
@@ -3747,7 +3747,7 @@
       "libpthread"
     ];
     provides = [ "dahdi-cfg-any" ];
-    sha256 = "7cbf1969e0281d413d8ca6369a24d5992e311b7e7a3a8a424b6c9c2e5b0d5e12";
+    sha256 = "824068e36091439b019feabfe7499d21ba068a40d65e5ddc350a709f72faa52b";
   };
   dahdi-monitor = {
     version = "3.4.0-r3";
@@ -3757,7 +3757,7 @@
       "libc"
     ];
     provides = [ "dahdi-monitor-any" ];
-    sha256 = "fb352e06c9f0f6530009c49b75ef5d1c5beedadb7cd2712c2030e1d66083132e";
+    sha256 = "5ad52a2d643acf1a3f26f432a8a92b66b9f65b6f6608ce69f8c6061ff25a7727";
   };
   dahdi-tools-libtonezone = {
     version = "3.4.0-r3";
@@ -3767,7 +3767,7 @@
       "libc"
     ];
     provides = [ "dahdi-tools-libtonezone-any" ];
-    sha256 = "a750acb8456ba9e332600fece02508526f3eb83b877137b678d77e8027b2a039";
+    sha256 = "efb40815cbb74debe8bd7630ba3316e171b89e13e3ab406ef6e6443f50f2ee70";
   };
   freeswitch = {
     version = "1.10.12-r3";
@@ -3792,7 +3792,7 @@
       "zlib"
     ];
     provides = [ "freeswitch-any" ];
-    sha256 = "03999ca1e73084590f6755d6ddc108eba65346091e599b764197e7728f0d4204";
+    sha256 = "48a99e5c696f4a0d2ad5089275d22e7904ecf29199c7f58281024df9df589032";
   };
   freeswitch-example-curl = {
     version = "1.10.12-r3";
@@ -3802,7 +3802,7 @@
       "libc"
     ];
     provides = [ "freeswitch-example-curl-any" ];
-    sha256 = "20aad537bbae5a244a84b49bca54fa886dd6556887e80481fef4ae8e33cbd5a8";
+    sha256 = "a69508ecccc5ababa3cb9f93a691ec60518f7671103cc2fc9de7432d60a5dc22";
   };
   freeswitch-example-insideout = {
     version = "1.10.12-r3";
@@ -3812,7 +3812,7 @@
       "libc"
     ];
     provides = [ "freeswitch-example-insideout-any" ];
-    sha256 = "55b0a5776b692d50ea1d155c05579519857a0f038b6201dd68aa73baf370ac0e";
+    sha256 = "edaf07a83903a165bea86a1759d952606b47826b9419de4cc20e6186f5ab7b96";
   };
   freeswitch-example-minimal = {
     version = "1.10.12-r3";
@@ -3822,7 +3822,7 @@
       "libc"
     ];
     provides = [ "freeswitch-example-minimal-any" ];
-    sha256 = "08a2a112ffa2d6efec441265f1d83464c949cb24f5fd8d811f46d18848c1ab1d";
+    sha256 = "35ef20472d49ee003469ad770d744e5f59b1dbc0b818e33f5b39b456ea30a01f";
   };
   freeswitch-example-rayo = {
     version = "1.10.12-r3";
@@ -3832,7 +3832,7 @@
       "libc"
     ];
     provides = [ "freeswitch-example-rayo-any" ];
-    sha256 = "69fe29819eb7dc749e073dbf4d152a1be3860a1d4fed869c9687544f2e922e35";
+    sha256 = "811b13b90732010126a951e2ffacb3bd3ab25dc6b5f2f57f49b137e5478faceb";
   };
   freeswitch-example-sbc = {
     version = "1.10.12-r3";
@@ -3842,7 +3842,7 @@
       "libc"
     ];
     provides = [ "freeswitch-example-sbc-any" ];
-    sha256 = "3ab0746837d98f2f00a6ecfbc1ba8d795f99371b833f79703f485730d945c85a";
+    sha256 = "3b7cbdde3fccf9aad4af8ffce521a3a00c92511fd488aa26a53804c69a90e5a0";
   };
   freeswitch-example-softphone = {
     version = "1.10.12-r3";
@@ -3852,7 +3852,7 @@
       "libc"
     ];
     provides = [ "freeswitch-example-softphone-any" ];
-    sha256 = "030a95b555dfd046467199ffa6b5dd94d114be6224fe63594beb9e3ca8e7bdf6";
+    sha256 = "1e934c33f0a882c294f81d0cf9849419a2d5a604aeaab00f473e914f7784e8f6";
   };
   freeswitch-example-testing = {
     version = "1.10.12-r3";
@@ -3862,7 +3862,7 @@
       "libc"
     ];
     provides = [ "freeswitch-example-testing-any" ];
-    sha256 = "3897e5379cec475da9b4e9b21508d4db0f5aef5ba3d6c8ae174930ec8efd7d0f";
+    sha256 = "3451efcc14ffa8f23fa57883dcf84e54bf39a203cdb6954196e0ca7e555aabb2";
   };
   freeswitch-example-vanilla = {
     version = "1.10.12-r3";
@@ -3872,7 +3872,7 @@
       "libc"
     ];
     provides = [ "freeswitch-example-vanilla-any" ];
-    sha256 = "5f57bf30afc4a77cc6c9d263214d3640af2bd65f3d9fa6de458aef832b7183ad";
+    sha256 = "6e435722d854b14f9afdd22bb149ad9689b3103ece6c0291248ec0d8bfa1f95d";
   };
   freeswitch-lang-de = {
     version = "1.10.12-r3";
@@ -3882,7 +3882,7 @@
       "libc"
     ];
     provides = [ "freeswitch-lang-de-any" ];
-    sha256 = "6951df065b1d6b6006240458c068d90624aad8afe696044ea653adeba7cd1149";
+    sha256 = "55f036bd02c4ff1444863556ac01d48de365e02772a22f26a25b63bc13a5f79a";
   };
   freeswitch-lang-en = {
     version = "1.10.12-r3";
@@ -3892,7 +3892,7 @@
       "libc"
     ];
     provides = [ "freeswitch-lang-en-any" ];
-    sha256 = "80b5d19837ffbd5f239a45bbd3c5f968fd5da4a77bd2100e5c296711cbda8d4a";
+    sha256 = "228ec22cc9ddb748dd3961ca08d691ebb1451f1a4978db49ad1b187f2c46e990";
   };
   freeswitch-lang-es = {
     version = "1.10.12-r3";
@@ -3902,7 +3902,7 @@
       "libc"
     ];
     provides = [ "freeswitch-lang-es-any" ];
-    sha256 = "b48409d2ba35e1e3ae4eae195e328adadbc5bcd382600b8ab80a536f7c7a183d";
+    sha256 = "4de58cb8c708db6bc255d668ae37e0488cbe09bc475f7acdcc20a39a1e6d6e11";
   };
   freeswitch-lang-fr = {
     version = "1.10.12-r3";
@@ -3912,7 +3912,7 @@
       "libc"
     ];
     provides = [ "freeswitch-lang-fr-any" ];
-    sha256 = "eed773a485fa4597b84dc28cd9ddfe3fa804303889e0d937d493a016a2a07d93";
+    sha256 = "fecf22ec772b3ccfa0e28198f19f194bb3e7b31f79d0da632340328f19718098";
   };
   freeswitch-lang-he = {
     version = "1.10.12-r3";
@@ -3922,7 +3922,7 @@
       "libc"
     ];
     provides = [ "freeswitch-lang-he-any" ];
-    sha256 = "d9cf8cf5a787c44279cc0e7a819096fa7cbbcf82ec3a9d9b691e181d26aa35fc";
+    sha256 = "0f16e657a83848b5143c8cb2338a78cf6aa8dda35e5826160ddd6c062831ca28";
   };
   freeswitch-lang-pt = {
     version = "1.10.12-r3";
@@ -3932,7 +3932,7 @@
       "libc"
     ];
     provides = [ "freeswitch-lang-pt-any" ];
-    sha256 = "1933c88ab03046b65702afddcf83c6d03d4bdf945f371da3fbb49b5713f14454";
+    sha256 = "626d7d357038201e22fc486e39415c617346f3bb6574ee13e259e18d2f290ffd";
   };
   freeswitch-lang-ru = {
     version = "1.10.12-r3";
@@ -3942,7 +3942,7 @@
       "libc"
     ];
     provides = [ "freeswitch-lang-ru-any" ];
-    sha256 = "351e0581a1f6f9f702473a9661e6edc08470ec11dbf372dc92594edf4ab6a896";
+    sha256 = "b22f70347572ad80f3faf01585704978ab2407c2e7ba758a531e0524c40938c7";
   };
   freeswitch-lang-sv = {
     version = "1.10.12-r3";
@@ -3952,7 +3952,7 @@
       "libc"
     ];
     provides = [ "freeswitch-lang-sv-any" ];
-    sha256 = "d2882de274d00abef6422d6d4dc02ef77fcfef7733a04bd96e46a540e2240716";
+    sha256 = "8fa74dfaef20c8998bd5d2c1393c101f3f5df7569080a4036a177b2685e7e369";
   };
   freeswitch-misc-fonts = {
     version = "1.10.12-r3";
@@ -3962,7 +3962,7 @@
       "libc"
     ];
     provides = [ "freeswitch-misc-fonts-any" ];
-    sha256 = "e85f1e59543ff93810170ed4629a221b66efa99e5ec3c12d4522aa00991a07de";
+    sha256 = "f1d6a6098a1afad8eafdc73259d637dfa04fed4b38e11f0e17ac4f9ee84b1768";
   };
   freeswitch-misc-grammar = {
     version = "1.10.12-r3";
@@ -3972,7 +3972,7 @@
       "libc"
     ];
     provides = [ "freeswitch-misc-grammar-any" ];
-    sha256 = "b9b17e2b83d4bec034c3f5e3db9a1108252f5a19c2f162f7e0bce16db887fb22";
+    sha256 = "6a17b54be71b33a547432405d94fca10f848bb00ff608586b1b59f0f701a8056";
   };
   freeswitch-misc-images = {
     version = "1.10.12-r3";
@@ -3982,7 +3982,7 @@
       "libc"
     ];
     provides = [ "freeswitch-misc-images-any" ];
-    sha256 = "6c1a221c141c6ce7b30b99df9c3a9204ae9a7b903701f8396a335ca7467192f8";
+    sha256 = "f62b8cef883bfb83be43166ce74c464a0296810cf26543f69695d476969ab1b6";
   };
   freeswitch-misc-perl-esl = {
     version = "1.10.12-r3";
@@ -3995,7 +3995,7 @@
       "perlbase-dynaloader"
     ];
     provides = [ "freeswitch-misc-perl-esl-any" ];
-    sha256 = "1385417d30d8c2cee1d287a3204036a16cebcc0f3b78a9ed096196b4202e6098";
+    sha256 = "5176433adf22269cdf32616d79110e96984adc9c932d3252ce3619b1634d2d87";
   };
   freeswitch-misc-python3-esl = {
     version = "1.10.12-r3";
@@ -4006,7 +4006,7 @@
       "python3-light"
     ];
     provides = [ "freeswitch-misc-python3-esl-any" ];
-    sha256 = "711868a41c877537aff53d837e787e6adbd1da99247b275d99a3130ba5cedab2";
+    sha256 = "9fa139a4c564672a3e8f3ddb7ce800f5bf25af466f3677ec53ea40ac0cd575f5";
   };
   freeswitch-misc-timezones = {
     version = "1.10.12-r3";
@@ -4016,7 +4016,7 @@
       "libc"
     ];
     provides = [ "freeswitch-misc-timezones-any" ];
-    sha256 = "19b6c8a0ef5efc9370f89ac73c4aa4bd63e9445fabd417262560e7fcde37a017";
+    sha256 = "4142b731c06b9dcdd8969bc103f10e5028a675ea4cb57145f0eb5dcedace4d86";
   };
   freeswitch-mod-abstraction = {
     version = "1.10.12-r3";
@@ -4026,7 +4026,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-abstraction-any" ];
-    sha256 = "24419dc18523035d5029c8767e659bb1242fe4d5b84591fd88a71145455cb38b";
+    sha256 = "a5bd99fe54ccbc3693be0e901e4ae28d0338c9a428c7cbaae589b542715142bd";
   };
   freeswitch-mod-alsa = {
     version = "1.10.12-r3";
@@ -4037,7 +4037,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-alsa-any" ];
-    sha256 = "ee559025e4c02b6e3fe6ec8dc2314a6d554325d2a74a05c82508e8cc90bcf503";
+    sha256 = "179329fb5f5d6001a7926e4add6f9a91544f566d52a67d870601aff59f2ac292";
   };
   freeswitch-mod-amr = {
     version = "1.10.12-r3";
@@ -4047,7 +4047,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-amr-any" ];
-    sha256 = "97744fe23b45934bfdfeb19ad246a00d777829522d0f3578a2f801c154d10d7a";
+    sha256 = "3b9a884f478c6465c2330eaf86f8a6ed3f7ef4db17173a6f0c819c5769d21175";
   };
   freeswitch-mod-amrwb = {
     version = "1.10.12-r3";
@@ -4057,7 +4057,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-amrwb-any" ];
-    sha256 = "f9e3f7998aa43cb50586083e0d5d5cd752ac31700488cc90367f8dbcb4e8fbde";
+    sha256 = "0824fa15ebe965952379d52ccbf50126b44cbc0e59a17c490393d1fa959a02ed";
   };
   freeswitch-mod-avmd = {
     version = "1.10.12-r3";
@@ -4067,7 +4067,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-avmd-any" ];
-    sha256 = "ad0f1ec8ea9af68b72203c25289167ee6c23b4c53f67ff41a96ebc01f7c30879";
+    sha256 = "19cb1baf337bcadae55d6481d4788407f2f640ee7e8ce1bbc184a687b766e07e";
   };
   freeswitch-mod-b64 = {
     version = "1.10.12-r3";
@@ -4077,7 +4077,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-b64-any" ];
-    sha256 = "67975d93472f5b08aa81146dcd3b91cbe5cbf982c2622368f105ff85869e1f8d";
+    sha256 = "52662be3f34b2bbea4c715526540946a5441e5f76d461980b09702f5f9df0b5a";
   };
   freeswitch-mod-basic = {
     version = "1.10.12-r3";
@@ -4087,7 +4087,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-basic-any" ];
-    sha256 = "45feb3ef3fa65274e6ad86c96318bb9ff19636d16fd9f7a9af0d6a3f029697c8";
+    sha256 = "5d7d24b086980ced55de5a5822dca2a235620bbe878264a0ccb920ec8cd9e048";
   };
   freeswitch-mod-bcg729 = {
     version = "2017.06.29~686eb06d-r1";
@@ -4098,7 +4098,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-bcg729-any" ];
-    sha256 = "d000a430def033d7b8ebdb712c9da768250ecc2b27232f497959ac409921fc5e";
+    sha256 = "e48040b21a04380d837b59d5396518ac447d8d8d50ddd96d0ffd058fa7bd1453";
   };
   freeswitch-mod-bert = {
     version = "1.10.12-r3";
@@ -4108,7 +4108,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-bert-any" ];
-    sha256 = "7f68f21ba3c36576f9b83b911876a3c6d0cb946dc8d1dd0a00d1b3ee652cbbcc";
+    sha256 = "d8ead53b19b31995d9fb4d7826d5b83842ca9cb428d7a93a95a12585dc40bfdb";
   };
   freeswitch-mod-blacklist = {
     version = "1.10.12-r3";
@@ -4118,7 +4118,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-blacklist-any" ];
-    sha256 = "98f2b00de5b20c9048aa49c013fbd4b1ec8c491287e2b2f65860e142f6da8b84";
+    sha256 = "8430fa679c408241a76525dde04842c9780037024bac6523b8a36d8bd0cf14fa";
   };
   freeswitch-mod-callcenter = {
     version = "1.10.12-r3";
@@ -4128,7 +4128,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-callcenter-any" ];
-    sha256 = "39ae41e5ca5a8cdd44ee4775533a0c5acb833600141ef5550107a3958392eeac";
+    sha256 = "45b5bcc297d104a401304180eae223ff66cd853d02bb0e2dc415420b77e3a6b3";
   };
   freeswitch-mod-cdr-csv = {
     version = "1.10.12-r3";
@@ -4138,7 +4138,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-cdr-csv-any" ];
-    sha256 = "d3cd7a983194e094e1940a9fac355064bd46bcb29d2c00750a311329c83a2c17";
+    sha256 = "3448772c69d1bf2362129aa29ec8c100270cf548ae95884d45390227b7991edc";
   };
   freeswitch-mod-cdr-mongodb = {
     version = "1.10.12-r3";
@@ -4148,7 +4148,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-cdr-mongodb-any" ];
-    sha256 = "3163f68919b8f9a52d5071493b43a2baee0251e6a8679e98ff6e40a3cd1d62d8";
+    sha256 = "6c61b4b62083f5fe259db0e2e21efa6a6e6e70fb16a5de0f625ded4b7001a3a4";
   };
   freeswitch-mod-cdr-pg-csv = {
     version = "1.10.12-r3";
@@ -4159,7 +4159,7 @@
       "libpq"
     ];
     provides = [ "freeswitch-mod-cdr-pg-csv-any" ];
-    sha256 = "ed89c321a892435e632db6deddbf6453109dfc08ce31c81735aa968d17702097";
+    sha256 = "19041ee17bb435b8291a9bf983ba60b54f27bd1db8f444d17ca0dc8744496812";
   };
   freeswitch-mod-cdr-sqlite = {
     version = "1.10.12-r3";
@@ -4169,7 +4169,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-cdr-sqlite-any" ];
-    sha256 = "6ff65c0032fd946285494dfb8fb1fd7b0fa835ed9ec4efa4ac45819017d312cc";
+    sha256 = "dcd9bf04f59e27623d9bdf65aad08532495795acf73a0c339a4934f7d3d9d5a5";
   };
   freeswitch-mod-cidlookup = {
     version = "1.10.12-r3";
@@ -4179,7 +4179,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-cidlookup-any" ];
-    sha256 = "6c06f583ace43ff999d494bdebbef357dd8c265f805100654eeaee3598655bbd";
+    sha256 = "d09524b623f9f51d11afa92f2d5cae77e864cd3213c15ec7d78637045ff6e93b";
   };
   freeswitch-mod-clearmode = {
     version = "1.10.12-r3";
@@ -4189,7 +4189,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-clearmode-any" ];
-    sha256 = "68599a1fdda600efaed792cf2f6f33570f6fd1343b3eddbe38d8a40c381fdc8e";
+    sha256 = "c3076b5b7601de8c673d1aec31bf8c1c5484dfca073270cd6433c7ae19d78f6b";
   };
   freeswitch-mod-cluechoo = {
     version = "1.10.12-r3";
@@ -4200,7 +4200,7 @@
       "libncurses6"
     ];
     provides = [ "freeswitch-mod-cluechoo-any" ];
-    sha256 = "7c995fb119171737ba609c26ca66180400864990993e2f442b6bc04329fd5677";
+    sha256 = "d67779f6b5239543e71ac6e8326273e02d8667a0ca8a2b0c52befb2ae6f41bd3";
   };
   freeswitch-mod-commands = {
     version = "1.10.12-r3";
@@ -4210,7 +4210,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-commands-any" ];
-    sha256 = "88ea205a5277be1ca891e1f7897967e7584cb186483a13fc69f3f6f64ed0f48f";
+    sha256 = "152f8d6bc9952eac76d73870cab4f7c421ec125c87c7335016f87875c05d8916";
   };
   freeswitch-mod-conference = {
     version = "1.10.12-r3";
@@ -4221,7 +4221,7 @@
       "openal-soft"
     ];
     provides = [ "freeswitch-mod-conference-any" ];
-    sha256 = "2379567320c54e4a0d75693c411860ebef376894c571227b07b004d97664dd61";
+    sha256 = "99d319e88b1c0085c55e8a04e373afe23582b7f5563c3a0619ea1dac82fdcfce";
   };
   freeswitch-mod-console = {
     version = "1.10.12-r3";
@@ -4231,7 +4231,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-console-any" ];
-    sha256 = "6ee8aff107fb13f84b4708589a6cfe6d1e1ef5ef9bff47a1b27fd372dca5e96c";
+    sha256 = "76a407590591820218e64f614a2c464805b7ffebd2e766e66a3598f2db71a42f";
   };
   freeswitch-mod-curl = {
     version = "1.10.12-r3";
@@ -4241,7 +4241,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-curl-any" ];
-    sha256 = "7601fe4c7326a59a855186dd62ebcf859ee1cd3479feb0c990e290d47b27b295";
+    sha256 = "89713e5b0aa0b0fafcebf8541397967e82d3b5d494d1cbca4a0da29679f05772";
   };
   freeswitch-mod-dahdi-codec = {
     version = "1.10.12-r3";
@@ -4251,7 +4251,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-dahdi-codec-any" ];
-    sha256 = "eba2b2a3b0b9ee998540d485e0e20396d1be25d0564cd5ad262815860634636f";
+    sha256 = "5f6724f284166f8610c8f588e1ef7901b30d892ac0d01540071cc5cbe230ae0d";
   };
   freeswitch-mod-db = {
     version = "1.10.12-r3";
@@ -4261,7 +4261,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-db-any" ];
-    sha256 = "91aaa61c1e7e74bd620c012ae59a62d0c51b0a1d2fd3d376d23e49b7688b0772";
+    sha256 = "712cab0773f492e827516ab38de7716762091a26b161070fa7bca9c2639cf0b1";
   };
   freeswitch-mod-dialplan-asterisk = {
     version = "1.10.12-r3";
@@ -4271,7 +4271,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-dialplan-asterisk-any" ];
-    sha256 = "39b096e09031a270757b99624035cb3a8b3a606a151c9742a08eebff2132e0ff";
+    sha256 = "0581d96f7afa7c3053e8f6c7e9d20356d9c5753d8f059eee6f859885cb2823e3";
   };
   freeswitch-mod-dialplan-directory = {
     version = "1.10.12-r3";
@@ -4281,7 +4281,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-dialplan-directory-any" ];
-    sha256 = "7b563c58447477a6eaf796b792687e617ec55b00a13aaa9c5718fcb3e4c2702c";
+    sha256 = "c9c4a3ba4dcbc1b8fd6d9f5015126c5221eef9e0cb2406a87c5b91d85bfbe462";
   };
   freeswitch-mod-dialplan-xml = {
     version = "1.10.12-r3";
@@ -4291,7 +4291,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-dialplan-xml-any" ];
-    sha256 = "9156a4326b5266a8f36779139397e23a1c2a89e56865b7d5e1ba88ff9b55974e";
+    sha256 = "eb06503881b46c0d15cbcee06e8832bb50b76075ad99246eab385a5e60cf36ba";
   };
   freeswitch-mod-directory = {
     version = "1.10.12-r3";
@@ -4301,7 +4301,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-directory-any" ];
-    sha256 = "5d3fc1b74b8ecdbd2b0478506850fa9428e41ecd5c38c6d388e7d9c890b2b857";
+    sha256 = "db5dedf04c9bbb846d3c8ced7cbace0836199b622b66666e2c5906119d4365e3";
   };
   freeswitch-mod-distributor = {
     version = "1.10.12-r3";
@@ -4311,7 +4311,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-distributor-any" ];
-    sha256 = "0447058b841babb8816d6a2f95af511f552c1570eb2ddbdb16385fedcbeeb0a6";
+    sha256 = "a5d134265235d7840a9b11a55ae1ea4dfb17de5ebded3ec2de555442c596f8b4";
   };
   freeswitch-mod-dptools = {
     version = "1.10.12-r3";
@@ -4321,7 +4321,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-dptools-any" ];
-    sha256 = "c72fbdd6de06810c9c3a3f8667988d390b420f7e0752ca28c4e16a297c84a114";
+    sha256 = "be91fbeb984ad0044a553eb5abdcbb7d65a32049a6830a99dd96ef65fbe9608d";
   };
   freeswitch-mod-easyroute = {
     version = "1.10.12-r3";
@@ -4331,7 +4331,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-easyroute-any" ];
-    sha256 = "d4b1c21b0241ec9773d391cc9ba969af84c4d9ae7a3b343b039c06aa110fbe56";
+    sha256 = "fd0ab41f167d3b4c91ebb512ba353be44647e0d5c0aa709676a43680c4833e23";
   };
   freeswitch-mod-enum = {
     version = "1.10.12-r3";
@@ -4342,7 +4342,7 @@
       "libldns"
     ];
     provides = [ "freeswitch-mod-enum-any" ];
-    sha256 = "f6b6dc65a908591dd7adf0e073aa97d8e4aa866399b0c301ee7d368f145d8718";
+    sha256 = "2f3311b220e8b5e52baec06843807d7993bc970d92e9b4287d6656ffab2ab867";
   };
   freeswitch-mod-erlang-event = {
     version = "1.10.12-r3";
@@ -4353,7 +4353,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-erlang-event-any" ];
-    sha256 = "6b2572d487d5f5f466558f6d3aa6581b4cbef207f375be517a4cd3d97f69b747";
+    sha256 = "3e9406944600360ceca565f4e8fa5949c466cbe94ffc0ed3ba3dea3eceba8371";
   };
   freeswitch-mod-esf = {
     version = "1.10.12-r3";
@@ -4363,7 +4363,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-esf-any" ];
-    sha256 = "944a054f787950d8063e76e6f67f0b6fa9da4d0ca7b92e9a7d18760c8dabfd5c";
+    sha256 = "70169ab31dcb66bcecf5b16b4355f516f6a5a639e1f59eeb2aad35e3e6e4b8a2";
   };
   freeswitch-mod-esl = {
     version = "1.10.12-r3";
@@ -4373,7 +4373,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-esl-any" ];
-    sha256 = "40ba19b805904f8493bcc7877f7f7ce0c400f2e8e52f2d06fbd73b3a6d9c9c2b";
+    sha256 = "bb329715524996a15a43c9d54a223a33a97389c1c1349daa4f6b25d9f40966d4";
   };
   freeswitch-mod-event-multicast = {
     version = "1.10.12-r3";
@@ -4383,7 +4383,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-event-multicast-any" ];
-    sha256 = "d7953f06c42968587d7e3cd33eba56d853932a721a4a0b7e87643623568d2159";
+    sha256 = "3035982af5c7db202e27d1125758e2c9cd3ce5c6b952d256af691595b853e548";
   };
   freeswitch-mod-event-socket = {
     version = "1.10.12-r3";
@@ -4393,7 +4393,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-event-socket-any" ];
-    sha256 = "2cf49ec9533c9af6cce14f45165ed4095bca50ce0d5b2dc7e9ae76ff2df39f9c";
+    sha256 = "dd399a4177cb106c076a4efc43fe56d777b5bc589962de8b183ccc0963e9724e";
   };
   freeswitch-mod-event-test = {
     version = "1.10.12-r3";
@@ -4403,7 +4403,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-event-test-any" ];
-    sha256 = "97d3a9f2d97362f799757d5b5a2ffc6f226cdf8a5f91e78dd3dd24f496ce6f41";
+    sha256 = "050a3538cc15cca7858bdd0250fd1e8c457725ef69e1de51e001b243be40358d";
   };
   freeswitch-mod-event-zmq = {
     version = "1.10.12-r3";
@@ -4413,7 +4413,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-event-zmq-any" ];
-    sha256 = "12945298440584c05fd20493a9b2f857fe5745547358aca49da3b2b0d4edfee7";
+    sha256 = "d090734a7b36bec17aaf967930de7cb10f09679539f01cb8b314e7f083680c3a";
   };
   freeswitch-mod-expr = {
     version = "1.10.12-r3";
@@ -4423,7 +4423,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-expr-any" ];
-    sha256 = "db146b200766121e6d9ecbdc4f659b40bba4e08efc32abca6d4f4dd919f3c5a6";
+    sha256 = "b6a4c389c7ff6b668c2cd534be9c84f179777c19836d59cc93372cd64fc6c0c7";
   };
   freeswitch-mod-fail2ban = {
     version = "1.10.12-r3";
@@ -4433,7 +4433,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-fail2ban-any" ];
-    sha256 = "fcd78f4c92904c4c5b691a3c0cde7afed51c6270dc06350f7118e366e4812595";
+    sha256 = "f881b9725cdbcaaf88dc0e4637f2689fe94b9326ca04b8992ee0172afe6c7aba";
   };
   freeswitch-mod-fifo = {
     version = "1.10.12-r3";
@@ -4443,7 +4443,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-fifo-any" ];
-    sha256 = "4a40bec7444b9283002650accd903bcbd9fea0f16d5dbe55983449f58b2bea14";
+    sha256 = "f350f6d0b9940e12755bd9e5c8b7af7d963662e479436ecdd5368cd58f03e53e";
   };
   freeswitch-mod-format-cdr = {
     version = "1.10.12-r3";
@@ -4453,7 +4453,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-format-cdr-any" ];
-    sha256 = "faf8c4425af7d994c62f47c02f56dbbb140b036dbaef932b252c687b08962b86";
+    sha256 = "12644ab5847f43b3a4e9715177b91847f3bd7dd83253029a1c8918836a12c55b";
   };
   freeswitch-mod-freetdm = {
     version = "2021.08.30~8918ee1c-r3";
@@ -4464,7 +4464,7 @@
       "libfreetdm"
     ];
     provides = [ "freeswitch-mod-freetdm-any" ];
-    sha256 = "23ed38ca72830448d2912d98dd2b130ecbc1916bc9ee75411cbaf5c953e7380e";
+    sha256 = "514b6144565555fb279ce631b68d97f329f27725d5123e3f658df221c6990cb0";
   };
   freeswitch-mod-fsk = {
     version = "1.10.12-r3";
@@ -4474,7 +4474,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-fsk-any" ];
-    sha256 = "eaf3a580424d6112b3ac09559bda0ef8eb74a0fd86918c89e6a2d5c153535fee";
+    sha256 = "1c433e95313a379d5db2128956029c44618eb8a8f65caf0718c2c907fd83d700";
   };
   freeswitch-mod-fsv = {
     version = "1.10.12-r3";
@@ -4484,7 +4484,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-fsv-any" ];
-    sha256 = "15af62248c0aa018340ab2efee11b96001bc62523adf1bb559834a85df2892b7";
+    sha256 = "469863935595b441b933f5bd8b8619612b438a896c44b1264d9cb1ab96c9ced0";
   };
   freeswitch-mod-g723-1 = {
     version = "1.10.12-r3";
@@ -4494,7 +4494,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-g723-1-any" ];
-    sha256 = "afae575c7a3f264811221280dac7d4474f4dc17743597556eeb1c942faf36cdc";
+    sha256 = "43c4b284d9072c2210d61d3aea4ccd7c238fa774b9d3940efc04cf543c0aef52";
   };
   freeswitch-mod-g729 = {
     version = "1.10.12-r3";
@@ -4504,7 +4504,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-g729-any" ];
-    sha256 = "a79615f321d26adff09216aaff9f6d3652d9d440ba262663f6759e4690fa4bfd";
+    sha256 = "317ef589c2792d2510afe65c6165496700e67f4d81e040b823f257ae76876fe7";
   };
   freeswitch-mod-graylog2 = {
     version = "1.10.12-r3";
@@ -4514,7 +4514,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-graylog2-any" ];
-    sha256 = "364d2fff39dc6ddd65b711d53d27b628bb42336c688969853767906e20302cfe";
+    sha256 = "a0ec01b3998580a21365735677c3c05b0e40656a0b7435de01c06333608d65b4";
   };
   freeswitch-mod-gsmopen = {
     version = "1.10.12-r3";
@@ -4528,7 +4528,7 @@
       "libtiff6"
     ];
     provides = [ "freeswitch-mod-gsmopen-any" ];
-    sha256 = "c4d8bfea8f2b3b244a779ff1ace511d5bcf3705521bcfc51360427756bf8c188";
+    sha256 = "f2a297eb5ed4ad7c349e103f0864634fb9f6f0a45c84db71fffab9759eb91a0d";
   };
   freeswitch-mod-h26x = {
     version = "1.10.12-r3";
@@ -4538,7 +4538,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-h26x-any" ];
-    sha256 = "920007f3cb2ca0237c771f812f535a154d5158873e1cb5873f32eefadf804892";
+    sha256 = "b2e0b0676a681e84f3de058e41525de48c13482a03694f94d690ddecce32e12d";
   };
   freeswitch-mod-hash = {
     version = "1.10.12-r3";
@@ -4548,7 +4548,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-hash-any" ];
-    sha256 = "935fcbe368090bc69f76c94171a6d38a312b32c6b97da0b79e01c474008ec5b2";
+    sha256 = "47d70757152601e828e999aeb3f12dd197df65e3a502f7f39ad9441635b2f0c9";
   };
   freeswitch-mod-hiredis = {
     version = "1.10.12-r3";
@@ -4559,7 +4559,7 @@
       "libhiredis"
     ];
     provides = [ "freeswitch-mod-hiredis-any" ];
-    sha256 = "4c2e824f5a98f7ded1fdb0882386c2b90bafe43cd4fd0fc9aedd54841370ca58";
+    sha256 = "67b961cb5b72b5e57972686d0e614e768b9d566285294f97d4e6a66831c3f7aa";
   };
   freeswitch-mod-httapi = {
     version = "1.10.12-r3";
@@ -4569,7 +4569,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-httapi-any" ];
-    sha256 = "af95a0d278fb56bb9ac06a960878b48e51553245c74b7fc1828d96f4ff9a7021";
+    sha256 = "bffc36cc1e03a78267fe2e851abcd4a3dd8fd36fb2fb8db7175873329d85a257";
   };
   freeswitch-mod-http-cache = {
     version = "1.10.12-r3";
@@ -4579,7 +4579,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-http-cache-any" ];
-    sha256 = "9ee1481eb7a4859c7e6ac1b0bc850c08c21de725e1a2593da87bd58acc174289";
+    sha256 = "b3b0ad078f685a9f77fda84fdc8b3595bf2ce8897440608ed7e7a0519e5b9bc4";
   };
   freeswitch-mod-isac = {
     version = "1.10.12-r3";
@@ -4589,7 +4589,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-isac-any" ];
-    sha256 = "3832889c408813cf8ef1ed8e65df887d92144c0afb4256cfb1ef5ca4a036748f";
+    sha256 = "e3b4c7b0fda736dac9698bfa2e7a1ff67f7cec0165640dbbb1daa49d500e8d7d";
   };
   freeswitch-mod-json-cdr = {
     version = "1.10.12-r3";
@@ -4599,7 +4599,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-json-cdr-any" ];
-    sha256 = "6f84b1aae927f6fecdbf645e3b5122426552695eec91467872ab8bc1840318fb";
+    sha256 = "15bd4b2827c6301662728a3e8c12ec03a3b6e8a60371a6152e7b0e07cafa99cb";
   };
   freeswitch-mod-lcr = {
     version = "1.10.12-r3";
@@ -4609,7 +4609,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-lcr-any" ];
-    sha256 = "7f56b67da4031eaaf7c3296e94bbc546fd21064db359a0492a0c6bbc86aaaacb";
+    sha256 = "bdba547ce61e5015a49b3a52fd62500125a680544b7c06f0cc550813b46c80e6";
   };
   freeswitch-mod-ldap = {
     version = "1.10.12-r3";
@@ -4620,7 +4620,7 @@
       "libopenldap"
     ];
     provides = [ "freeswitch-mod-ldap-any" ];
-    sha256 = "03a1ef901ff6dccdb030d221494ab5ca603a95c0ff3ad9a7a01051bc06c30fe1";
+    sha256 = "b69881722ca74daf487eeba6aff54ff7b8d7cbd6ca0ca70a934aa86fa68bcd18";
   };
   freeswitch-mod-local-stream = {
     version = "1.10.12-r3";
@@ -4630,7 +4630,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-local-stream-any" ];
-    sha256 = "7af07eff2b5b68f509f898db2c158a7a8ddd26660f759d9107f2f201c6714ed1";
+    sha256 = "00913e5386886899a7dbc862b23ac0f6329db7ef28aaf9b16de7c20e89a0cdd4";
   };
   freeswitch-mod-logfile = {
     version = "1.10.12-r3";
@@ -4640,7 +4640,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-logfile-any" ];
-    sha256 = "b62f8d4454a7d9a4da7a6b0fd18da9da0d8d811855b77e3b40356c92b1a17e4d";
+    sha256 = "411d7f3841f9d90045b289327df6baaeebb6cf3e62a6bd89840b5afae9358f78";
   };
   freeswitch-mod-loopback = {
     version = "1.10.12-r3";
@@ -4650,7 +4650,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-loopback-any" ];
-    sha256 = "272be11260bf81c88aa27a787c9037c1a0abe5f636d825a7f57b1436eda52477";
+    sha256 = "73a31bf7bb68dedb8ac56a4bad304db195cb8b8f68f1b4033771e2f3be94bf89";
   };
   freeswitch-mod-lua = {
     version = "1.10.12-r3";
@@ -4661,7 +4661,7 @@
       "liblua5.1.5"
     ];
     provides = [ "freeswitch-mod-lua-any" ];
-    sha256 = "5cfb930208ed8ec61e3fe331d1fa46bca5bb95ba408b00ec847c38b7a94aabca";
+    sha256 = "6a84cbc048ae27774a99bba4fce1e0057c7a5086d38166ac851ccb37a1e8a7d5";
   };
   freeswitch-mod-mariadb = {
     version = "1.10.12-r3";
@@ -4672,7 +4672,7 @@
       "libmariadb3"
     ];
     provides = [ "freeswitch-mod-mariadb-any" ];
-    sha256 = "7d5429d051ab4b43011a2ac5229cf478fb70fcd88c54053af3cc59d087d11544";
+    sha256 = "b4e8b651c8ee7b6fbf41497a0486f06526070e139d5f345206d7f8ee3b06d089";
   };
   freeswitch-mod-mp4v = {
     version = "1.10.12-r3";
@@ -4682,7 +4682,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-mp4v-any" ];
-    sha256 = "0735121d3757e759df4ca062f91fd518a505c053c4b0b272d3030a48dbac91b0";
+    sha256 = "24bb75eab551f947cc93ea950492168fd36ec9d26577a42ed2abe2a9739d28f2";
   };
   freeswitch-mod-native-file = {
     version = "1.10.12-r3";
@@ -4692,7 +4692,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-native-file-any" ];
-    sha256 = "033a87caaf785ae369417237baa8aff723442e5956f5962a28df06d33d2b4b15";
+    sha256 = "6921033d343615217a736734ec5c2c0389942501bdeee84ea5821169565cf411";
   };
   freeswitch-mod-nibblebill = {
     version = "1.10.12-r3";
@@ -4702,7 +4702,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-nibblebill-any" ];
-    sha256 = "e85dea1dad03cbd4a18a123d16068d121cf42ba9c977f6ec267bb5f1de55271f";
+    sha256 = "0d389389ce2246491eed9c148d5a6d6482812ac06d017f3d295565607926a5e9";
   };
   freeswitch-mod-odbc-cdr = {
     version = "1.10.12-r3";
@@ -4712,7 +4712,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-odbc-cdr-any" ];
-    sha256 = "fcfcbd222c855866a1e8a15adc41e6b6a339bc72af5e1ef34b180baf10f6116f";
+    sha256 = "2a45d5e404f22ccd47bc2a4118c75cd5d4a2353cd944b5e581edae62366caa1b";
   };
   freeswitch-mod-opus = {
     version = "1.10.12-r3";
@@ -4723,7 +4723,7 @@
       "libopus"
     ];
     provides = [ "freeswitch-mod-opus-any" ];
-    sha256 = "404bc797ba6a23290cacdb0093761cbccc4d370b86aadc86c7a8b7cab2c4fc88";
+    sha256 = "903c402639b5adb85de49a1d2e27d070313e5dc1e77d659f3fbd53eef2ac77a5";
   };
   freeswitch-mod-opusfile = {
     version = "1.10.12-r3";
@@ -4735,7 +4735,7 @@
       "libopusfile"
     ];
     provides = [ "freeswitch-mod-opusfile-any" ];
-    sha256 = "64a0bc4b7e99226e53a7f72e4b57e4ebbc3434911dd75f87292dce96aff40cf8";
+    sha256 = "ccf4b4646b6a9522740ef9116117d79626a9bb1fa8ae1bac09d17512e8a54e44";
   };
   freeswitch-mod-oreka = {
     version = "1.10.12-r3";
@@ -4745,7 +4745,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-oreka-any" ];
-    sha256 = "e1175d7a5570778bc7d94a70c3b0c1051665cbbd454f6304aadec36ad94dc7f0";
+    sha256 = "2985c31e14bb5518e2249c16e2ff1196816abd0e3d4eeff0db31bd509f7e8d16";
   };
   freeswitch-mod-perl = {
     version = "1.10.12-r3";
@@ -4758,7 +4758,7 @@
       "perlbase-essential"
     ];
     provides = [ "freeswitch-mod-perl-any" ];
-    sha256 = "5516cd85d5bbe30a16bbe007963c0e85ddf56e8db0f19cb55a6b79fd8160e0b4";
+    sha256 = "452b26adff44120936921cce4f703f11ff88c5a3edaf5120622079789c4b9b5d";
   };
   freeswitch-mod-pgsql = {
     version = "1.10.12-r3";
@@ -4769,7 +4769,7 @@
       "libpq"
     ];
     provides = [ "freeswitch-mod-pgsql-any" ];
-    sha256 = "7402c987570eb88dfcdb55b4d033bb8d851ef079fe62e441116692c2bdae0dfa";
+    sha256 = "5f90c0bae71a38cab85a88feac17f29b915e26329898787130108b8ea1c903ce";
   };
   freeswitch-mod-pocketsphinx = {
     version = "1.10.12-r3";
@@ -4780,7 +4780,7 @@
       "libsamplerate"
     ];
     provides = [ "freeswitch-mod-pocketsphinx-any" ];
-    sha256 = "a885e1bf7ddaee7f1f3329629cc37f17ab51d30571cd7780c8edf065506e9274";
+    sha256 = "050d6923f7d5f5dcf03d8c57add4409e98dc01adce4ebe048dc85c2fc70711fa";
   };
   freeswitch-mod-portaudio = {
     version = "1.10.12-r3";
@@ -4791,7 +4791,7 @@
       "portaudio"
     ];
     provides = [ "freeswitch-mod-portaudio-any" ];
-    sha256 = "2295f64b31b7a96e42962f4930d1a73d4e1af71d567ca81adade41782b8ae851";
+    sha256 = "8c9a3dd344e571379e3ada6b21926e1881c58d92cb261a35025e4a1dbcc1f03f";
   };
   freeswitch-mod-portaudio-stream = {
     version = "1.10.12-r3";
@@ -4802,7 +4802,7 @@
       "portaudio"
     ];
     provides = [ "freeswitch-mod-portaudio-stream-any" ];
-    sha256 = "2c5ccde70b32902c5484a588ec6114c34ca91111a34efbaec3dec766744bcb08";
+    sha256 = "0b5d009ccd7993ba73a2fef28ab4ee77ed719e348d7d111cc0840fd0f69ae621";
   };
   freeswitch-mod-posix-timer = {
     version = "1.10.12-r3";
@@ -4812,7 +4812,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-posix-timer-any" ];
-    sha256 = "5f64ee0e992c6599e598a92db5fb2a74a476446162860ed26b5eec710a31439a";
+    sha256 = "0a8a91ad48daf52ebbe069fd551c2e39ecc84daa5fadb280040c8480b427092d";
   };
   freeswitch-mod-prefix = {
     version = "1.10.12-r3";
@@ -4822,7 +4822,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-prefix-any" ];
-    sha256 = "9cb1620e148f79aafecaac271021c734315bcc8875bdda753a32460d2885a670";
+    sha256 = "ebd112d53af25f0aea67947226499d9ef5f1e30e2385ff8ab3fb9404735c44df";
   };
   freeswitch-mod-python3 = {
     version = "1.10.12-r3";
@@ -4833,7 +4833,7 @@
       "python3-light"
     ];
     provides = [ "freeswitch-mod-python3-any" ];
-    sha256 = "20a6b5af53d79331fe877a3b2d54ada07074877f08ff91cb2a3abf0f42d969be";
+    sha256 = "814ff2de14145f598210e64d2800b09e5160533f5677765d43ff762d7e3f7dca";
   };
   freeswitch-mod-radius-cdr = {
     version = "1.10.12-r3";
@@ -4843,7 +4843,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-radius-cdr-any" ];
-    sha256 = "ac9011ecd6cac0e2db54bc1f7c2791a6a3a9a82764847552ec79ebcd31bb3a87";
+    sha256 = "bcd1204b99323ccfd19eddbcf889ed49e57926a4960c7be9c9acc74916d57c53";
   };
   freeswitch-mod-random = {
     version = "1.10.12-r3";
@@ -4853,7 +4853,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-random-any" ];
-    sha256 = "96d95626caa8959b47423604257b38e69d0b1e0134482a3720a09a608eefcb8b";
+    sha256 = "2bc451ce58e782e06654cf1ecc6aa198fe4af8a80235709a8912326f4285437e";
   };
   freeswitch-mod-raven = {
     version = "1.10.12-r3";
@@ -4863,7 +4863,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-raven-any" ];
-    sha256 = "06cfa7a932eaae1a780cd7db63c6ef24512cd30dd5b96eaf6f723bec6a71ccb8";
+    sha256 = "62e4a310a27d9eaac77e66e20b7ce8f05aaf05f11677ae03b0171cc5b9a221a2";
   };
   freeswitch-mod-rayo = {
     version = "1.10.12-r3";
@@ -4874,7 +4874,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-rayo-any" ];
-    sha256 = "0a60f198a7d8c2b7dfd52cdc4c326f272080488ba3131fb8f4f729da354b1f1e";
+    sha256 = "e9f683fcc64638e4853cb50f129e0a1b248f7dbc38a485a73ca9c4a1b1e7d91b";
   };
   freeswitch-mod-redis = {
     version = "1.10.12-r3";
@@ -4884,7 +4884,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-redis-any" ];
-    sha256 = "ac7278989ec3d4248ded3a1f1b79d73f75c80e0ef80410a371c18259815804b0";
+    sha256 = "7ec14a504935e100ae1638234bf09d71fe4ad360debf9e6e0d1caf15c5e63910";
   };
   freeswitch-mod-rss = {
     version = "1.10.12-r3";
@@ -4894,7 +4894,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-rss-any" ];
-    sha256 = "02c91c3a9edf4e8ee090d1a4d3730158ff9e1075560158b93c4bb97f45639f6b";
+    sha256 = "39cbd5bd7c601fef780b1ae26a443568141107e253523148561ea67a8adb4914";
   };
   freeswitch-mod-rtc = {
     version = "1.10.12-r3";
@@ -4904,7 +4904,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-rtc-any" ];
-    sha256 = "e918bc80c77faa633bdee2d42d803ff0e4dff97cdfded72309d3be69ac1db97e";
+    sha256 = "d9b2fd2af5ddeac513905a39aadf41ea3c47155eaa493d1e9966a3554390078d";
   };
   freeswitch-mod-rtmp = {
     version = "1.10.12-r3";
@@ -4914,7 +4914,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-rtmp-any" ];
-    sha256 = "70f1db4f02d17d6f28ad2408201fae6001cd91b1236eaa2bef33d4a37c6e32db";
+    sha256 = "66812cf62753d84faa7a6b2da54c22abd171996bd42bb5e512c36a65b847a8a2";
   };
   freeswitch-mod-say-de = {
     version = "1.10.12-r3";
@@ -4924,7 +4924,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-de-any" ];
-    sha256 = "9c31e0aaf4c254b9990e1ab7c6aac34fb25f0c5d8436673e837b66870424e200";
+    sha256 = "f0fe85bc56b6a744b3050e8bab269db88050a49d9063987bf6d58131d21ab128";
   };
   freeswitch-mod-say-en = {
     version = "1.10.12-r3";
@@ -4934,7 +4934,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-en-any" ];
-    sha256 = "c848c6151b7c90be6350a423995a7f792c9dc76bb591bd3a8479d24ae0d339db";
+    sha256 = "c3f30e83d1010f234673394dbf53380c2bb1a95cdc919170721c5ae2d408f597";
   };
   freeswitch-mod-say-es = {
     version = "1.10.12-r3";
@@ -4944,7 +4944,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-es-any" ];
-    sha256 = "cc52769d55ddc9e633ad901127e4a332993b0287eb12e384b051017c2e9c2c53";
+    sha256 = "dd6a3a3093cef0c5b982e0ad7beee07ad38dba8e4e9f2a2e38ed94fd78fd43f9";
   };
   freeswitch-mod-say-es-ar = {
     version = "1.10.12-r3";
@@ -4954,7 +4954,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-es-ar-any" ];
-    sha256 = "d36dc496bacdbcdfe0ab988c777eef42f4395c7c3f229ffff956e1f8f6f39201";
+    sha256 = "a6ddbe6af68a81898ac9f05ffd2108e6eef858848a8ccab4687b8649e32192dd";
   };
   freeswitch-mod-say-fa = {
     version = "1.10.12-r3";
@@ -4964,7 +4964,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-fa-any" ];
-    sha256 = "064d08484d8ea653625cee136f844e01aa90181e24dd132b9269de57f9404377";
+    sha256 = "949e44b28565387d68c4d28604a01d6dded9b94b64353d29c075ab4cbfb3c17a";
   };
   freeswitch-mod-say-fr = {
     version = "1.10.12-r3";
@@ -4974,7 +4974,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-fr-any" ];
-    sha256 = "2b8f428d8f0109dc616905c72becba31f323efa6d12304218e83abae26dfaa4b";
+    sha256 = "dc8ae764cecd0a276a2c8723b4e1cdae4be1122cc24187021db22ac5edac48dd";
   };
   freeswitch-mod-say-he = {
     version = "1.10.12-r3";
@@ -4984,7 +4984,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-he-any" ];
-    sha256 = "a4341c4704ade6108ca5aa8c3c19d639a70914947c3ca948e39a2c6c69f2de9c";
+    sha256 = "c28106e98b49ecd8e92ea54c38f9dac3b49718f2f30d7e1adccf9852551ece69";
   };
   freeswitch-mod-say-hr = {
     version = "1.10.12-r3";
@@ -4994,7 +4994,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-hr-any" ];
-    sha256 = "89bec33564119c8dc853bcbce435cfaa0de9648280bdda560307fc52ca242704";
+    sha256 = "d2b9b2f442ff55874e3cb1479c4108105ed781f7d8082b13d6c649ccdaf65ba3";
   };
   freeswitch-mod-say-hu = {
     version = "1.10.12-r3";
@@ -5004,7 +5004,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-hu-any" ];
-    sha256 = "92a7df61dbc086a34190538ed22e55702b296a5b8359fb7e87b00964a74f3927";
+    sha256 = "65c8bfbc2d3cd8fcb4b6587a25a6771a13ea4f67e2c075ed4029bbaf85b7ac44";
   };
   freeswitch-mod-say-it = {
     version = "1.10.12-r3";
@@ -5014,7 +5014,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-it-any" ];
-    sha256 = "c73ce47c13869f2c5a9ad9494a2595c8e0d7abb449a4f338da76f66d99793658";
+    sha256 = "4c2b5a6e9d6e7d4514415b6bd2fd92e91da66f996cbcd0ec605cbac1aa468e1e";
   };
   freeswitch-mod-say-ja = {
     version = "1.10.12-r3";
@@ -5024,7 +5024,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-ja-any" ];
-    sha256 = "f6c43cdb2cfb0a2efe1b2fb308d2267c98df838fda8ef1409187cf87e9728c27";
+    sha256 = "2f8e52089633e803146f4dce323233eee901575343e0d0e02fc86cbf10440f55";
   };
   freeswitch-mod-say-nl = {
     version = "1.10.12-r3";
@@ -5034,7 +5034,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-nl-any" ];
-    sha256 = "bd2989b031cfbbd47c5bcf5d54d51424f3d47257c4831040eae8f1ed6d811a5a";
+    sha256 = "3bbd53da8061ade9cb98e37237cc7d5760ed5c3f5ca242235bd7b501da891793";
   };
   freeswitch-mod-say-pl = {
     version = "1.10.12-r3";
@@ -5044,7 +5044,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-pl-any" ];
-    sha256 = "fd364f63ce7f0e9b5e203bc85664f861515e6be2d51f88024c9171cb6bb49bcb";
+    sha256 = "cbdbc521954196252f5b1359d7d88a53830e28b189f5e943bf5eb264aa6c107d";
   };
   freeswitch-mod-say-pt = {
     version = "1.10.12-r3";
@@ -5054,7 +5054,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-pt-any" ];
-    sha256 = "5859a6130ec0c8c6753a14c053cced8f90d2fdd49535cae9c56a94cddf0a79e4";
+    sha256 = "ef4400e02d126d58e5ad9a36b3ca80796ccd57a6c4da41c5ae2e0fa053062ad9";
   };
   freeswitch-mod-say-ru = {
     version = "1.10.12-r3";
@@ -5064,7 +5064,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-ru-any" ];
-    sha256 = "931f29bda01aaa324f810bb09256bc90a11fbfd8e104dc5b1782866adb21d0b1";
+    sha256 = "68c7f71e330a863d27565172e72f8c95a947873fa46bf3a9bf168fdf44ea214d";
   };
   freeswitch-mod-say-sv = {
     version = "1.10.12-r3";
@@ -5074,7 +5074,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-sv-any" ];
-    sha256 = "81b2f4886efd8813e5d1439e1f59364b2b25fa8c1f01763279f850a2fb2506d5";
+    sha256 = "90dd18b4ea47ba3425cd7e0998ca665299370c31d67682576792452791b43f50";
   };
   freeswitch-mod-say-th = {
     version = "1.10.12-r3";
@@ -5084,7 +5084,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-th-any" ];
-    sha256 = "4ab3afa07785d4b651065860f4d7adf195994b6d2b41fd71b7076ad7613512dd";
+    sha256 = "ffb988f15649c58671cf65f254becd87aa262df33d8daf78f4604efa7902b01a";
   };
   freeswitch-mod-say-zh = {
     version = "1.10.12-r3";
@@ -5094,7 +5094,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-say-zh-any" ];
-    sha256 = "bac58f5c78424fbf0e880555fb7892013699642e477899ed27bcda5f68706083";
+    sha256 = "ad72febe6757184c165cc40dd78c7096ca2082e371b6bee6084feac305f984c3";
   };
   freeswitch-mod-shell-stream = {
     version = "1.10.12-r3";
@@ -5104,7 +5104,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-shell-stream-any" ];
-    sha256 = "8aad465dce61000cbecd77a2bacd3d4ecff2f5caec0cb02f48e1723d020de534";
+    sha256 = "b619335417b175477ab32f29a01184d7c1b274a1b3fe0afdff8adadbb4f45b3d";
   };
   freeswitch-mod-shout = {
     version = "1.10.12-r3";
@@ -5117,7 +5117,7 @@
       "libshout"
     ];
     provides = [ "freeswitch-mod-shout-any" ];
-    sha256 = "07dce085ed3423e5ba31f742ed6b45450dbce37148dc35d882f790085aa60b29";
+    sha256 = "5179ee0eac68c82e623a63d4ff0174a72fd0804b8dd74a4aa80738a88a78b374";
   };
   freeswitch-mod-signalwire = {
     version = "1.10.12-r3";
@@ -5128,7 +5128,7 @@
       "signalwire-client-c2"
     ];
     provides = [ "freeswitch-mod-signalwire-any" ];
-    sha256 = "e10ef8aec55696de3283a4a9c12013f488948c2dcd9c4484075749f728aaeb8f";
+    sha256 = "435e16eedcdab5c0a6860c4cc68eb7657d413f2f05cd567f460719da4e837ee4";
   };
   freeswitch-mod-skinny = {
     version = "1.10.12-r3";
@@ -5138,7 +5138,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-skinny-any" ];
-    sha256 = "40dc5846fa1f91bfe6f4d7653a6c94eafc83dd4f41b5dde2180716398586df7b";
+    sha256 = "f01022b2e44c61ae0ac4a0864c07f84a9af673cd9cd0921f430642e9dea2cae1";
   };
   freeswitch-mod-sms = {
     version = "1.10.12-r3";
@@ -5148,7 +5148,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-sms-any" ];
-    sha256 = "70b56b24ce5cf25e35abc94b8ad39d58fa968ae52780da7e1162f5f92837febf";
+    sha256 = "ffbccfaee987f0b8346e8ae08d362b097d034d1d966f4a8b1e2d44f9d074f996";
   };
   freeswitch-mod-snapshot = {
     version = "1.10.12-r3";
@@ -5158,7 +5158,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-snapshot-any" ];
-    sha256 = "c85dbe4b0f96110b160775a48fe6c24745c6534dcda9c249d2422b8145d784f1";
+    sha256 = "67d6af899352b1aaeac883fdde1237489c52d4b0b2b1114dbfbd6456c0af545a";
   };
   freeswitch-mod-sndfile = {
     version = "1.10.12-r3";
@@ -5169,7 +5169,7 @@
       "libsndfile"
     ];
     provides = [ "freeswitch-mod-sndfile-any" ];
-    sha256 = "52fe771934994f6fed6968c6d2f3b8ff36343c001c3e167cf53728dc6975b5af";
+    sha256 = "8b51775319c1cbe44385e1d467e2804a8457c7714ff9bd19842a4bc3c862ab7e";
   };
   freeswitch-mod-snmp = {
     version = "1.10.12-r3";
@@ -5180,7 +5180,7 @@
       "libnetsnmp"
     ];
     provides = [ "freeswitch-mod-snmp-any" ];
-    sha256 = "0919e9402035ad3b214899a95afd6f243c704102369b7d09c4565fea7b984bc5";
+    sha256 = "20817c119ee6c1be35638419ce4233d8af7b8653025e141d3d1e08061afcaa9b";
   };
   freeswitch-mod-snom = {
     version = "1.10.12-r3";
@@ -5190,7 +5190,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-snom-any" ];
-    sha256 = "35ee1c6e81bf045cce6017d679b040415ca194c862bf8f71eaeddeceece99287";
+    sha256 = "14f43ba6f6afba974a8a550eb1717283e0ea6acf0fda4f4d51bcec5a50927d40";
   };
   freeswitch-mod-sofia = {
     version = "1.10.12-r3";
@@ -5200,7 +5200,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-sofia-any" ];
-    sha256 = "aa26f88604e7f2ece28c033f0165483e246a5210f398c722d50a5e5a06d5b473";
+    sha256 = "3bc2a6f14368950dbb103e06bf6fd00394529e6cdc98b1b92223258c1a54f977";
   };
   freeswitch-mod-sonar = {
     version = "1.10.12-r3";
@@ -5210,7 +5210,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-sonar-any" ];
-    sha256 = "28597ecfc053fffe0b835027ec58d92143efb880601cba7ecb68501dfc0464c0";
+    sha256 = "303e384e54173797e9f012d6b8993eaf28b3bb6d66339707254232f8cce5132e";
   };
   freeswitch-mod-spandsp = {
     version = "1.10.12-r3";
@@ -5223,7 +5223,7 @@
       "libtiff6"
     ];
     provides = [ "freeswitch-mod-spandsp-any" ];
-    sha256 = "db98540ab5460e488fa2ead6be84914c4f6e07d0af299dd10d77f0b2429417fd";
+    sha256 = "f338bee4146e9ea58f2eb2aa17c76155e4cc1c48f68437f571c1c914cd1a69c0";
   };
   freeswitch-mod-spy = {
     version = "1.10.12-r3";
@@ -5233,7 +5233,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-spy-any" ];
-    sha256 = "6655ad6de4db1ec7fcbbfc3aae846c375797a0942180f5198daae36739415926";
+    sha256 = "8f3ab03ad34545ac155fddb3c8bc76f6d04b1f30ac0e3456664a377b8628c769";
   };
   freeswitch-mod-ssml = {
     version = "1.10.12-r3";
@@ -5243,7 +5243,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-ssml-any" ];
-    sha256 = "fd59cba09434521e5bfd80536b60cbdf4c959c6b73a9c1b6f844a4c8f324b031";
+    sha256 = "7c2614218da8fb9076c38026eb68976512ddd8babe16812df95be9a9fe6a13d6";
   };
   freeswitch-mod-stress = {
     version = "1.10.12-r3";
@@ -5253,7 +5253,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-stress-any" ];
-    sha256 = "1faea6c80fdd371b6b4e7ec12ddcd34fd449256f158dc0b1fc5b74719814a992";
+    sha256 = "b8dd60b736457de164042a2823cd5d772372c00c7f4f2d6fab36c39c12aedef3";
   };
   freeswitch-mod-syslog = {
     version = "1.10.12-r3";
@@ -5263,7 +5263,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-syslog-any" ];
-    sha256 = "44f8e048b59f554a432753e5ab91c5cc24d71681749b1e9423ee40d657df6add";
+    sha256 = "0da114dff5753653c2f9128413cb97aa730fa1061be873b1444f4045c092d36a";
   };
   freeswitch-mod-theora = {
     version = "1.10.12-r3";
@@ -5273,7 +5273,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-theora-any" ];
-    sha256 = "cbd1c5f17b1c00f2ef1cbba442d994ace01482b020d75856174c83f9969c1e23";
+    sha256 = "d168f44c1acf7376ce22a22ae36e918f00a31a56b7e3b7a9e85c1c603cf5a61c";
   };
   freeswitch-mod-tone-stream = {
     version = "1.10.12-r3";
@@ -5283,7 +5283,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-tone-stream-any" ];
-    sha256 = "151e738f38c631f22d8080f3a86da5fe4b874ae45d3e20b75356068fcecf5063";
+    sha256 = "024b8fc9312e512b5cf8191045979a4d0304f3e49ac8bfc2c67ee4ddc87d7ffc";
   };
   freeswitch-mod-translate = {
     version = "1.10.12-r3";
@@ -5293,7 +5293,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-translate-any" ];
-    sha256 = "d268bddf474a534b4824918053f61eed9566914d3267132cd551821c2604e7ee";
+    sha256 = "b77b76674342f2155feecaf129b83430aaa582ef44a654ce9714c7dcf5ceac91";
   };
   freeswitch-mod-tts-commandline = {
     version = "1.10.12-r3";
@@ -5303,7 +5303,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-tts-commandline-any" ];
-    sha256 = "cbb980ed16b886c46befeab01f865b32b146c673b137f7b1da5f2da4d2c22ef0";
+    sha256 = "0a47492db1d7cc70c03567bc60d439198bf752121734f69ac56c0a7d8162b2ee";
   };
   freeswitch-mod-valet-parking = {
     version = "1.10.12-r3";
@@ -5313,7 +5313,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-valet-parking-any" ];
-    sha256 = "b42546b7525671ad683e27d5edc81ce7ee24d5fdbcf42a969ff90d1c2097ab95";
+    sha256 = "f39eb70164dd45261922f32d526fc2ded8459969c00f4c90f8e57ff5b9deee5a";
   };
   freeswitch-mod-verto = {
     version = "1.10.12-r3";
@@ -5324,7 +5324,7 @@
       "libks2"
     ];
     provides = [ "freeswitch-mod-verto-any" ];
-    sha256 = "c612dec3c521e891a8a2966a4bee4db498682285372d7af4b5f7b4e48a2ac090";
+    sha256 = "451b0120187705fc5d1f2898cc330f4ccc5a2fa69d3eaaea533a6e8a46411eb6";
   };
   freeswitch-mod-video-filter = {
     version = "1.10.12-r3";
@@ -5334,7 +5334,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-video-filter-any" ];
-    sha256 = "efb1cdf073a60dc81d0d1caff979683bccb1ef572b81832538f7aa118612523c";
+    sha256 = "332ff9aac8096bcee1cd6fbd9a8e18aa7eeae0d7c4de0ab78aae222f81e2c77a";
   };
   freeswitch-mod-vmd = {
     version = "1.10.12-r3";
@@ -5344,7 +5344,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-vmd-any" ];
-    sha256 = "6032074934953a2ba36abb9b11b15f215ceb3c52df8e10341a9e0e4e7506ba11";
+    sha256 = "18d3a59af6d984331ef0a9619a8a9092e6cf1d1fc3eda3ae30a0628f4bd4be5d";
   };
   freeswitch-mod-voicemail = {
     version = "1.10.12-r3";
@@ -5354,7 +5354,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-voicemail-any" ];
-    sha256 = "68edc567b4057b6b04907849cc47c6d5825cbd5769dda3c545b07a3437382865";
+    sha256 = "81fd9c4c1ed24836d29678bda477850f7a7c1a3e60f331c93667945321fe660e";
   };
   freeswitch-mod-voicemail-ivr = {
     version = "1.10.12-r3";
@@ -5364,7 +5364,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-voicemail-ivr-any" ];
-    sha256 = "f67ca7bb4b432b36286b0532f71fb40f3b4535f9a80cb5bb9e4e4efbba30b5a3";
+    sha256 = "58b4986ce69ae94c6bf00596e10fd480f24384cd92348d61feb32b694c70a3d4";
   };
   freeswitch-mod-xml-cdr = {
     version = "1.10.12-r3";
@@ -5374,7 +5374,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-xml-cdr-any" ];
-    sha256 = "bd20af4dd6a41a450b89d98a7537eb55d89690fb4ef2839b436b29f075fa6ffe";
+    sha256 = "7bdd476c86d9edce9d6b38acbb811af4f544fdf46c50c3b5f47cf1222f0b85bb";
   };
   freeswitch-mod-xml-curl = {
     version = "1.10.12-r3";
@@ -5384,7 +5384,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-xml-curl-any" ];
-    sha256 = "6c5e525953b02195c0b408f2af0603589fa983a9a7c50ba29c89712ea3a0f08a";
+    sha256 = "55a612df630bcd7d0d8374bb817a8787656749423f61cd6ed7ca548dcb57e981";
   };
   freeswitch-mod-xml-ldap = {
     version = "1.10.12-r3";
@@ -5395,7 +5395,7 @@
       "libopenldap"
     ];
     provides = [ "freeswitch-mod-xml-ldap-any" ];
-    sha256 = "04bd89fae306fd431b1e619960f8a81ec3c214da7dbceaa6dfc1358b9ee14d65";
+    sha256 = "8ee37f1ea481280b6525a20770ddb1015f88628952d16671de465e99900d77ef";
   };
   freeswitch-mod-xml-rpc = {
     version = "1.10.12-r3";
@@ -5405,7 +5405,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-xml-rpc-any" ];
-    sha256 = "79c5f8d9e80da3a8e08afec46218059b4abb84df197e6126dfe5d6aa38a154b6";
+    sha256 = "dbf0683625d17852bbf19b0f42ac33b095904fdb778d691054180dbac7d784f8";
   };
   freeswitch-mod-xml-scgi = {
     version = "1.10.12-r3";
@@ -5415,7 +5415,7 @@
       "libc"
     ];
     provides = [ "freeswitch-mod-xml-scgi-any" ];
-    sha256 = "5adccf0b9c306be7d395bcdc82f8483e00c4cb6af6e144592cf76a0305384627";
+    sha256 = "a20bedaedd16f860affd907abc0b5c4235f62ce15e6e19053634371ed16d9e73";
   };
   freeswitch-mod-yaml = {
     version = "1.10.12-r3";
@@ -5426,7 +5426,7 @@
       "libyaml"
     ];
     provides = [ "freeswitch-mod-yaml-any" ];
-    sha256 = "a422f503950369f913f6cba16329c50957b3542a19f5e43833aebb686b329c6d";
+    sha256 = "60656669abd92f129742573fbb253b9326fed3b404f01dfbb60bf0d493f30088";
   };
   freeswitch-util-fs-cli = {
     version = "1.10.12-r3";
@@ -5436,7 +5436,7 @@
       "libc"
     ];
     provides = [ "freeswitch-util-fs-cli-any" ];
-    sha256 = "175f0ca4a71c63cadf3ba6b349ae5e9ae77c6255736fde8690d5f552215d55ee";
+    sha256 = "315185efed65072c16ee3ba54a2a11b56e3dd8c8353f81f67eb4d66ed64f23c3";
   };
   freeswitch-util-fs-encode = {
     version = "1.10.12-r3";
@@ -5449,7 +5449,7 @@
       "libc"
     ];
     provides = [ "freeswitch-util-fs-encode-any" ];
-    sha256 = "3aaa7b6e10b8b6b1e3c98b1674bd0a2800bcb90d6f635fe3464973e25ae93822";
+    sha256 = "b9534c2060dbbcc9fc50b009c1b417d0feb9e7928f425bd97415df59ac6062e7";
   };
   freeswitch-util-fs-ivrd = {
     version = "1.10.12-r3";
@@ -5459,7 +5459,7 @@
       "libc"
     ];
     provides = [ "freeswitch-util-fs-ivrd-any" ];
-    sha256 = "55a367a7e6620a5d28a7aaec381a6ad7d58e7870b41347a016471a3c4a0f4e8d";
+    sha256 = "249c252ca44433cdaf2e910c4213523c764abe0ee2d94f9476f263e45c15eabe";
   };
   freeswitch-util-fs-tts = {
     version = "1.10.12-r3";
@@ -5469,7 +5469,7 @@
       "libc"
     ];
     provides = [ "freeswitch-util-fs-tts-any" ];
-    sha256 = "c634c6cb12401ad9229eacccf474ac8af089c9284eab4a388e6595643a7568bc";
+    sha256 = "da4cb853216d266e949d12040dfe61f76f58cdddfaf905cc7c15db8cd98203f6";
   };
   freeswitch-util-gentls-cert = {
     version = "1.10.12-r3";
@@ -5480,7 +5480,7 @@
       "openssl-util"
     ];
     provides = [ "freeswitch-util-gentls-cert-any" ];
-    sha256 = "a2bac483d1ca0cf719dcd3580521431ecd7356e549e3dcc9f4a630bdc9469e0f";
+    sha256 = "3ee3a9eb16d63004a2cc69afacf005e89881891b895ade7e7351fd7bf82a360b";
   };
   freeswitch-util-tone2wav = {
     version = "1.10.12-r3";
@@ -5491,7 +5491,7 @@
       "libc"
     ];
     provides = [ "freeswitch-util-tone2wav-any" ];
-    sha256 = "35e324c7c929360a810da9aee9062166754e8897eafcf2bb575901eca620f823";
+    sha256 = "34de567a77fb0b07cc2d144d995d5f4212615632fb19d769a69415fc7e445eee";
   };
   gsm-utils = {
     version = "1.10.20140304-r6";
@@ -5501,7 +5501,7 @@
       "libc"
     ];
     provides = [ "gsm-utils-any" ];
-    sha256 = "3677436fec9c95bbd73408066bd2ddb818bbcb1017cdcf5ef0e9f47217335f5e";
+    sha256 = "29bc142908589a925c4eda2fbb0080b4fdfd8003396187530fe3f8ae42fb545c";
   };
   gsmlib = {
     version = "1.10.20140304-r6";
@@ -5511,7 +5511,7 @@
       "libstdcpp6"
     ];
     provides = [ "gsmlib-any" ];
-    sha256 = "88c8c1c7a7ce21b83f835a9135d024fc539a20cff75d44de8c1b1b7702218eae";
+    sha256 = "44fbc1fb72335220f3db09ff680368ced32308bf813286c06e10ddb39f9a826a";
   };
   iptables-mod-rtpengine = {
     version = "11.5.1.49-r1";
@@ -5521,7 +5521,7 @@
       "libxtables12"
     ];
     provides = [ "iptables-mod-rtpengine-any" ];
-    sha256 = "c9c3d4e855aa4a2b82bd93edeb164ac2491ab0bcb4bb9fcb389c416cd8e02aa4";
+    sha256 = "4caf2113ee24aae3a7e1f82371317604cd533f2a458c2e418710f42bdacad03a";
   };
   kamailio = {
     version = "6.0.1-r2";
@@ -5534,7 +5534,7 @@
       "libxml2-16"
     ];
     provides = [ "kamailio-any" ];
-    sha256 = "c262cf8686e0eed79c729891c972b1c8985cb7d3aba7bdbe5e224664cbc15fc4";
+    sha256 = "baa050545ac0e54152349b67b871b113b7cf3df4f73d4fa6dda7571535863b64";
   };
   kamailio-mod-acc = {
     version = "6.0.1-r2";
@@ -5545,7 +5545,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-acc-any" ];
-    sha256 = "45431f2808fa5ca5cb6ff7ea72c4f1913cd68e6139c0bff1baf44e040cae4da2";
+    sha256 = "e93f2c180b11725dfb5240dffa2315d63f1f0c5c4ef1940f57be942c3fbf4d53";
   };
   kamailio-mod-acc-diameter = {
     version = "6.0.1-r2";
@@ -5556,7 +5556,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-acc-diameter-any" ];
-    sha256 = "2bb78a7eb7c28baaf5734e36723d699dfb284d63c837cf3122106f70d37c7555";
+    sha256 = "e0560737f4d846268e841e85e4bd45d6e954282c6824b7f800f66416ac06f189";
   };
   kamailio-mod-acc-json = {
     version = "6.0.1-r2";
@@ -5568,7 +5568,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-acc-json-any" ];
-    sha256 = "e873b700a46f83f2fa0000a6100346dfa34ba78abb2b12bbd2857c1622bba358";
+    sha256 = "9da8aaab72869af3c1a0c5dcbe287b3cbeb51b3ef39fd0778fcaca022205aa42";
   };
   kamailio-mod-alias-db = {
     version = "6.0.1-r2";
@@ -5578,7 +5578,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-alias-db-any" ];
-    sha256 = "2d938b22e893456f7619aaa347c1a2c86839f42639b5fde62fe4ea614a9eb957";
+    sha256 = "8c5a754a7864f514677aec63f67150af8c4091d6513c1e06a7e446d164c5c8d1";
   };
   kamailio-mod-app-jsdt = {
     version = "6.0.1-r2";
@@ -5588,7 +5588,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-app-jsdt-any" ];
-    sha256 = "84ed01a39898f7d44a7e39c2eaf4ae07e1166844238ec35c411133da992f42af";
+    sha256 = "f2690c2e1e4536d59bf42d4ad5cc7c0cd4f8bae32a1a819203e5e5b70b315555";
   };
   kamailio-mod-app-lua = {
     version = "6.0.1-r2";
@@ -5599,7 +5599,7 @@
       "liblua5.1.5"
     ];
     provides = [ "kamailio-mod-app-lua-any" ];
-    sha256 = "f2709ec9a6631149bce4bd6458ea4fe35a8025f3b7f3ad106910e8cf0e680741";
+    sha256 = "1689d35b57f1a7de486abd57a4924e796a2c6830bef98c0c2f2f76531dc3f1aa";
   };
   kamailio-mod-app-python3 = {
     version = "6.0.1-r2";
@@ -5610,7 +5610,7 @@
       "python3-light"
     ];
     provides = [ "kamailio-mod-app-python3-any" ];
-    sha256 = "5588fee0925d4e122223b49b8b75b8a1771fc068f1b29f6911490932a7f429d2";
+    sha256 = "c51d30a97c8f3cc5a0f55c09c93869847169277e200a62a11d532d88124714ac";
   };
   kamailio-mod-app-ruby = {
     version = "6.0.1-r2";
@@ -5621,7 +5621,7 @@
       "libruby3.4"
     ];
     provides = [ "kamailio-mod-app-ruby-any" ];
-    sha256 = "5873ca977125fc02561f827ea871ae4c2a49d5621f1c07741e207b9a9bbb88f2";
+    sha256 = "aa53decd570987a96d67a3222e2f464afef649231d0b0e526005abf4c68ec4a6";
   };
   kamailio-mod-async = {
     version = "6.0.1-r2";
@@ -5633,7 +5633,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-async-any" ];
-    sha256 = "395317212eaa49936ce4e64f61a4ca4d145ef178c2b7c8888a15e77442d0e2e5";
+    sha256 = "dada61f8c9db204f7b188d037ab14583777a1ebb4626137103fcac7cad510de6";
   };
   kamailio-mod-auth = {
     version = "6.0.1-r2";
@@ -5643,7 +5643,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-auth-any" ];
-    sha256 = "aca3ef9718a4bccec36e10245e4ff056f4c3294b186c592226ce2a88697f08aa";
+    sha256 = "7002dcd2c5fa3a57d2ea9f10b0e7f5a76eb17ddfc10465f2b13a151effd3b878";
   };
   kamailio-mod-auth-db = {
     version = "6.0.1-r2";
@@ -5654,7 +5654,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-auth-db-any" ];
-    sha256 = "21dd3b3eb30eb5044db104f943d310dd1ade0c8bc9dc6dad641e11fe04ac6680";
+    sha256 = "ac4b7d8e4158b17bd4030e0c87d67ce0c9f4c8e740926492d49f48b7f89f5b3b";
   };
   kamailio-mod-auth-diameter = {
     version = "6.0.1-r2";
@@ -5665,7 +5665,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-auth-diameter-any" ];
-    sha256 = "d4be5d445e9f3eed70ed96f5d0f67d0231133f8a36a8ff24d1112b586e015f14";
+    sha256 = "69cd874338fb30599aa929ee176667594e341564c36f215f25de2c7ea65a20cb";
   };
   kamailio-mod-auth-ephemeral = {
     version = "6.0.1-r2";
@@ -5676,7 +5676,7 @@
       "libopenssl3"
     ];
     provides = [ "kamailio-mod-auth-ephemeral-any" ];
-    sha256 = "190e9dce53094e17bd6355fe81a8388689302a0f36c82dee69282b2271e4d82e";
+    sha256 = "5931ac184125df36d7bad00f4dc55be897178459a1cc168e834b1d986e3521c4";
   };
   kamailio-mod-auth-xkeys = {
     version = "6.0.1-r2";
@@ -5687,7 +5687,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-auth-xkeys-any" ];
-    sha256 = "747487a1e12826d2dba4c307204b05f463827b5a0b5ab5247e60b52b1c19264b";
+    sha256 = "a46be7f72fa05cb309a7327b7b9675581cc973ff0dbe51cb17e173832459982f";
   };
   kamailio-mod-avp = {
     version = "6.0.1-r2";
@@ -5697,7 +5697,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-avp-any" ];
-    sha256 = "c68f3d3cf0f5bfd318560d7378e877f9d44ad2131c2694879b9d9e8e61bfb6f5";
+    sha256 = "49e341f372e2b90ef54c3a28a2ac06f1894dfd2a867ec50393dcb4a4bbfc6274";
   };
   kamailio-mod-avpops = {
     version = "6.0.1-r2";
@@ -5707,7 +5707,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-avpops-any" ];
-    sha256 = "11054802bab6c017ee74ef398606d58d1ab9d6628c9cf30289fb009d35b35b24";
+    sha256 = "55b74efd42601769d5d6970c45222c99f3f45f99d8f9e50a675d8275f8e67856";
   };
   kamailio-mod-benchmark = {
     version = "6.0.1-r2";
@@ -5717,7 +5717,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-benchmark-any" ];
-    sha256 = "366431636da8f5aecd2f2e07c615e9e67a4e327b5c2fd36415ceeb6a1590e935";
+    sha256 = "cae6e320bcfde08245880c4113e2904496547a39c5c8ef15e8475f11ae89dd0b";
   };
   kamailio-mod-blst = {
     version = "6.0.1-r2";
@@ -5727,7 +5727,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-blst-any" ];
-    sha256 = "afb8908684b0ddeff17978effa4879717b73331303c2795aa9c59b2984403c18";
+    sha256 = "9247aae9860dddd5ac08b10c07eec39f2f80771f1ec36b3f1bdff1cddc007f46";
   };
   kamailio-mod-call-control = {
     version = "6.0.1-r2";
@@ -5739,7 +5739,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-call-control-any" ];
-    sha256 = "a1d4a5919a0dc20268bae081d7d0961f8efd215277d866e58494744a18dc84b9";
+    sha256 = "345bf5778554a2b7f60d27d0c982cbed3593a80e377755e7675516fba5e4ab0c";
   };
   kamailio-mod-call-obj = {
     version = "6.0.1-r2";
@@ -5749,7 +5749,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-call-obj-any" ];
-    sha256 = "0a478bf4d91e21d9b16f529a3f1bb36015039ca5aae033563a45b7c9f17808bc";
+    sha256 = "69ce5ab8dcacd2c40bc3e3dfd54b907c9a3ec4f90779695bd1371c1ea7996d6d";
   };
   kamailio-mod-carrierroute = {
     version = "6.0.1-r2";
@@ -5759,7 +5759,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-carrierroute-any" ];
-    sha256 = "fda551ad6d0cb29843f9c5177ea417c89bab6c7f2c6d6ad87b9a74ec57835891";
+    sha256 = "ef78c924ea5d8341fb21fbe349462c4e5daae22762123847838c7a0d99152cea";
   };
   kamailio-mod-cdp = {
     version = "6.0.1-r2";
@@ -5770,7 +5770,7 @@
       "libopenssl3"
     ];
     provides = [ "kamailio-mod-cdp-any" ];
-    sha256 = "5efd1a56fe92cfb43da75e8f13b67a6e716a0429117ecce701c1cdaab0af14e1";
+    sha256 = "6b72cdcd199854b3a5f47421dce01a809f06bb0965dac16b07cb0e91e4bbab73";
   };
   kamailio-mod-cdp-avp = {
     version = "6.0.1-r2";
@@ -5781,7 +5781,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-cdp-avp-any" ];
-    sha256 = "059362b7c6a066ffee42732259bacb9a6b26eae182ab3b14814a6ae9e5cc32ef";
+    sha256 = "4900046bc4fe741f135067088a1373006b7db4fb8672ea759ab8e136cbefe560";
   };
   kamailio-mod-cfg-db = {
     version = "6.0.1-r2";
@@ -5791,7 +5791,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-cfg-db-any" ];
-    sha256 = "4762df4ee63792cbb0ef62dc548c44fa01d1c355168990481e8463ed52f0de83";
+    sha256 = "f1cfdf30e653ceb1da11a52944997a5b7453d405c7d720be867bdf6e8a7481ad";
   };
   kamailio-mod-cfg-rpc = {
     version = "6.0.1-r2";
@@ -5801,7 +5801,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-cfg-rpc-any" ];
-    sha256 = "6aae35f1a7957647cfe06cb9a5961496f0021fd118af23b5b9d3bbe9c2863670";
+    sha256 = "399e081f0ac10f9e93723406a6f28de9bf6f4fbb510a05ad590273c035bbcd93";
   };
   kamailio-mod-cfgt = {
     version = "6.0.1-r2";
@@ -5811,7 +5811,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-cfgt-any" ];
-    sha256 = "a0a7adf9874b1d00cb79b352bd3e4a414b27da71e436499e2bd8611c565ba0de";
+    sha256 = "3ac6054ab58c8be089cf1195dbadc0d9b5737b291335a5ce8a65534c4d4823af";
   };
   kamailio-mod-cfgutils = {
     version = "6.0.1-r2";
@@ -5821,7 +5821,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-cfgutils-any" ];
-    sha256 = "a64b4145546704e745e9b31b7fca7fa243f219d2bf892c56146daaeff0974ef3";
+    sha256 = "51f830bc6c144f64f5c70b00ff6bdf3833cea82ae6b28b066b019c6def3da934";
   };
   kamailio-mod-cnxcc = {
     version = "6.0.1-r2";
@@ -5834,7 +5834,7 @@
       "libhiredis"
     ];
     provides = [ "kamailio-mod-cnxcc-any" ];
-    sha256 = "c1e9933fddb21819b2cbc72093775931eae5aca9c4b35c6faa2bda413d71546d";
+    sha256 = "af8f9535195484768efe254e36ceee03a78d9f6aafa1d218589d2713f7ea0a12";
   };
   kamailio-mod-corex = {
     version = "6.0.1-r2";
@@ -5844,7 +5844,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-corex-any" ];
-    sha256 = "ca05c34df5911dadcb7da354e27314f3820cb53bc34dca159c711828688d2f00";
+    sha256 = "6f45f2a5b3b09fcf6ccb41fff7676bdf8b1bd8a7fbab17e2e2c98e93c75e062d";
   };
   kamailio-mod-counters = {
     version = "6.0.1-r2";
@@ -5854,7 +5854,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-counters-any" ];
-    sha256 = "b11c5ad1c9b16b181125645979e47697278617f8b0e7069cf735175f09967d1b";
+    sha256 = "8934a457787633a2e5bf1bad65d40752098a75f8706e89fd02db491fdb6e3bdb";
   };
   kamailio-mod-cplc = {
     version = "6.0.1-r2";
@@ -5867,7 +5867,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-cplc-any" ];
-    sha256 = "149a426137c0cb6be69bb9bd9cd0130f70c771c8af3ad0f2a3f71c58881f21e0";
+    sha256 = "ee0dd90b87780384db10d1d80f32b65427551e33d388bc6fcd4a218d0a1a8065";
   };
   kamailio-mod-crypto = {
     version = "6.0.1-r2";
@@ -5878,7 +5878,7 @@
       "libopenssl3"
     ];
     provides = [ "kamailio-mod-crypto-any" ];
-    sha256 = "32c6051f43fe90ec88c205b28590bce0f6eb4763c2cba3c4cdb9926d4c6f3dd3";
+    sha256 = "3f1ccc3a67b92a33487a59ea9f31cc97069339cf8aae2c214ed6941ebf33d388";
   };
   kamailio-mod-ctl = {
     version = "6.0.1-r2";
@@ -5888,7 +5888,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ctl-any" ];
-    sha256 = "01b13880d122ce9ebdea28757dedc888a6f3dd56217f1491d5f82b033392cdb3";
+    sha256 = "d5e03a12b6a255e507c3e8e4d98b2d8ef6a8bbb1866ec505be1c9d72279538d7";
   };
   kamailio-mod-db-berkeley = {
     version = "6.0.1-r2";
@@ -5899,7 +5899,7 @@
       "libdb47-5"
     ];
     provides = [ "kamailio-mod-db-berkeley-any" ];
-    sha256 = "2e9dd875beb9544afc0dff557be07e90d5699979fcbebe7302ad1287e3bbdb67";
+    sha256 = "8888d6cb584d49727c8733fdc4cd1d82309839a8063c414ed03b6694cd737f2f";
   };
   kamailio-mod-db-cluster = {
     version = "6.0.1-r2";
@@ -5909,7 +5909,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-db-cluster-any" ];
-    sha256 = "9f21e81c6f1b3ebd898159f0178aa69f69acf799f8b3a3a3f65312cd2417b494";
+    sha256 = "48d6a4733f69c33bae8318cc51eb3bbfb972e6abf21d3498846ea0d1f216aa09";
   };
   kamailio-mod-db-flatstore = {
     version = "6.0.1-r2";
@@ -5919,7 +5919,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-db-flatstore-any" ];
-    sha256 = "0ee884b86a47d509d4ab24f44db01a49358a7b28859b1ee4bc6f38c3109f963f";
+    sha256 = "84404100e0da7717c391a7506c96801ee627d80f88c5ff38bb5b592c1f5d2e2c";
   };
   kamailio-mod-db-mysql = {
     version = "6.0.1-r2";
@@ -5930,7 +5930,7 @@
       "libmysqlclient3"
     ];
     provides = [ "kamailio-mod-db-mysql-any" ];
-    sha256 = "5e396dd46aa14f83be344313c94150210fddb30f398ceca14b6578d6143a529c";
+    sha256 = "263e9b85cc4090f853ed272a67eab946ff91700085115613058dbb724e9b4672";
   };
   kamailio-mod-db-postgres = {
     version = "6.0.1-r2";
@@ -5941,7 +5941,7 @@
       "libpq"
     ];
     provides = [ "kamailio-mod-db-postgres-any" ];
-    sha256 = "68ddb9bf3bdd3fb738c1e52cc73af66c780dcc4d582dc943c5b5db69233ef127";
+    sha256 = "987bed608f15998f9196bbd5cf20f130be58a2c7e67e4c5453f17a1b70107e1a";
   };
   kamailio-mod-db-redis = {
     version = "6.0.1-r2";
@@ -5952,7 +5952,7 @@
       "libhiredis"
     ];
     provides = [ "kamailio-mod-db-redis-any" ];
-    sha256 = "fdcf1164092d7a1fea7106b92ccc37a1ccaba994ccd93d3586e38a0a221de5e9";
+    sha256 = "d211b185ea7ec98e79d333839d68d36b5e571d9c61ee82725f546e2af9fee2bb";
   };
   kamailio-mod-db-sqlite = {
     version = "6.0.1-r2";
@@ -5963,7 +5963,7 @@
       "libsqlite3-0"
     ];
     provides = [ "kamailio-mod-db-sqlite-any" ];
-    sha256 = "e09eed2fa8d49735b7c190a514de327ac73a1857301aeb7e91f689cb4be21d6e";
+    sha256 = "beb339819e0c55dca4e491c88ea25e09efc4fcd78b8db319c28294090d190483";
   };
   kamailio-mod-db-text = {
     version = "6.0.1-r2";
@@ -5973,7 +5973,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-db-text-any" ];
-    sha256 = "78c6f176d7ba5a819355d2028d4d1f7149d997925ec291f285f553903208238a";
+    sha256 = "ddeee08dcf3ac9f98d453f9ead8c2ff5378198cee4a3fa90e1cd2ac31503cbc6";
   };
   kamailio-mod-db-unixodbc = {
     version = "6.0.1-r2";
@@ -5984,7 +5984,7 @@
       "unixodbc"
     ];
     provides = [ "kamailio-mod-db-unixodbc-any" ];
-    sha256 = "4b24233f65cdc340777a4451fcc9cc13afd749ac094de0062b1c04e28f917bd6";
+    sha256 = "cd4752a962204bdaf88b116a925ef756b62842164610531dcdeef7bee8975d0f";
   };
   kamailio-mod-db2-ldap = {
     version = "6.0.1-r2";
@@ -5995,7 +5995,7 @@
       "libopenldap"
     ];
     provides = [ "kamailio-mod-db2-ldap-any" ];
-    sha256 = "832f023716ed197c3216de69835543e27048ef07b27e4c64d133956d7a55439c";
+    sha256 = "59346f4b64078cdfa9bec94f4d9e07d9ae692e2a8ff0bb9a97541dcde684f50b";
   };
   kamailio-mod-db2-ops = {
     version = "6.0.1-r2";
@@ -6005,7 +6005,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-db2-ops-any" ];
-    sha256 = "40ac59a2b062a19a47829e9e482ea8b89325b8f9f894a60c2adc7ae4a6647380";
+    sha256 = "e4e532c7f13dfcd6abe4b20a22cc994b52767d3010102efa186698bf7ef205df";
   };
   kamailio-mod-debugger = {
     version = "6.0.1-r2";
@@ -6015,7 +6015,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-debugger-any" ];
-    sha256 = "c67be299666f487ebb10af7007565b5569a2fd6595a5fde50e4a989cd59be22a";
+    sha256 = "2926613d02388d7268b312b96e85c12d1b494420a1526c9941a3bc2f5bc8573c";
   };
   kamailio-mod-dialog = {
     version = "6.0.1-r2";
@@ -6027,7 +6027,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-dialog-any" ];
-    sha256 = "924d79513e50a912ac384299a6aa1695fd3eb609dc85bb32d5bb9b0a6d3730cd";
+    sha256 = "2b7dbae5787be625efb381f009bfabb39388375fcf218bb3a8f7cb4c40eac40e";
   };
   kamailio-mod-dialplan = {
     version = "6.0.1-r2";
@@ -6038,7 +6038,7 @@
       "libpcre2"
     ];
     provides = [ "kamailio-mod-dialplan-any" ];
-    sha256 = "ae518eadd35f1420a3c05bb3a3c9a11df397745aad07702cebfe9d017f252277";
+    sha256 = "67b948625a2f245e2868d889f094d3d5ee24b06d911440c432eb4c697f496773";
   };
   kamailio-mod-dispatcher = {
     version = "6.0.1-r2";
@@ -6048,7 +6048,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-dispatcher-any" ];
-    sha256 = "2f801e0bad018b58e6b1b5cb24f6319ef6e53b51e51180cec085b8e9dae21751";
+    sha256 = "737bd74cb195f4627f738ce553b4889d35952fe77b828fabd6909b5b8536b77a";
   };
   kamailio-mod-diversion = {
     version = "6.0.1-r2";
@@ -6058,7 +6058,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-diversion-any" ];
-    sha256 = "74788b2910394d04f6871a9fb4712b8e4519cce1dc915e0761afd41b34f5a0aa";
+    sha256 = "28c096d49ea8b5f3161266c828f082239a43d70abcdcb7952616d4d398d21466";
   };
   kamailio-mod-dlgs = {
     version = "6.0.1-r2";
@@ -6068,7 +6068,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-dlgs-any" ];
-    sha256 = "ed1b90b07d0bafa0b5761265f4d41c4cf1f85dead21c2773d8f9b8e120066559";
+    sha256 = "b7836aa9f3e9d1407962736f66f4e3614c4791279b1bce764a75b7b2d0786a3a";
   };
   kamailio-mod-dmq = {
     version = "6.0.1-r2";
@@ -6080,7 +6080,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-dmq-any" ];
-    sha256 = "25bf85b18382bb63f3ea5807e0c8a07d74a61c98480eb4a51aac4b51444b3a2e";
+    sha256 = "903f769e4640b31635a3ed0ea910236d8afdb47cec7f011ecc73329d028c9fc5";
   };
   kamailio-mod-dmq-usrloc = {
     version = "6.0.1-r2";
@@ -6092,7 +6092,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-dmq-usrloc-any" ];
-    sha256 = "45b5884c736271af55c25c3b412dc7c23568030447683b6675a24658f511872f";
+    sha256 = "67bc6f2fcf001f8668bd0ddf517140b58a474cc22a136b7cb8c096f42e4ce97c";
   };
   kamailio-mod-domain = {
     version = "6.0.1-r2";
@@ -6102,7 +6102,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-domain-any" ];
-    sha256 = "1286441d0f425d3213ef2219009200794f1074ddb33241d45d072439724abbd6";
+    sha256 = "a53a087991448815f71f337d5ad363128262b27cd1f0d659015b80d339e56021";
   };
   kamailio-mod-domainpolicy = {
     version = "6.0.1-r2";
@@ -6112,7 +6112,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-domainpolicy-any" ];
-    sha256 = "67ab65fdeadc9aa3a53a89048bdb9261e0e02720f47ae76137a99f0daffa4f1c";
+    sha256 = "191916608d2f5b2ec50b278a3c417c1a88c5f8f2b5ce3215a2ab23a1e19dcef1";
   };
   kamailio-mod-drouting = {
     version = "6.0.1-r2";
@@ -6122,7 +6122,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-drouting-any" ];
-    sha256 = "4fc03db899c90ea8c5e8505915ed13591d18ab86ecf10520e0a83798da7555ea";
+    sha256 = "b418e91d59911e1cc51c82b698894c6f6cd0acc7a4d4112b45d300e6b35821d2";
   };
   kamailio-mod-enum = {
     version = "6.0.1-r2";
@@ -6132,7 +6132,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-enum-any" ];
-    sha256 = "8d7f98b72f24e26b73d9680461f5f7eaedb4dcb5141fcc8864f8dbb81907e398";
+    sha256 = "bfeef8b77e9c7fb6ac77a0f2a37388302d1abf4929d5bda2da1c07e5d1d145c2";
   };
   kamailio-mod-evapi = {
     version = "6.0.1-r2";
@@ -6143,7 +6143,7 @@
       "libev"
     ];
     provides = [ "kamailio-mod-evapi-any" ];
-    sha256 = "245db92111b83b9de56fcc28715bf2905d41bb82be2cb1b92b08e59009af4bd0";
+    sha256 = "68c6a1da0201a871814cc3a6cf370202a387547b85ebfd93ea12228a9df2e3fb";
   };
   kamailio-mod-evrexec = {
     version = "6.0.1-r2";
@@ -6153,7 +6153,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-evrexec-any" ];
-    sha256 = "b34c05e2a27bc368a145322001b1bf9e3e63ce2b3910938cc11ad2dc9a014c1e";
+    sha256 = "de523fa8a02b88872285c59063e49109b49e0c24a41e5efcbba3798be9f521cb";
   };
   kamailio-mod-exec = {
     version = "6.0.1-r2";
@@ -6163,7 +6163,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-exec-any" ];
-    sha256 = "532846b07073bea4f86b5a8fa59deb18a39f3fc729c9da190375f9712804137e";
+    sha256 = "697f4aed1d4e3f35241551493b00bd4e1e312a4ed28b058e44d9c523102f2690";
   };
   kamailio-mod-group = {
     version = "6.0.1-r2";
@@ -6173,7 +6173,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-group-any" ];
-    sha256 = "19f8a774e9baff63dc048d81d1f7550980ac041b2271b2257e84c2c2605d816c";
+    sha256 = "a8082e702d466212361af57e05e8b1a0f7aea98a2e69788dee746c0106dd40c2";
   };
   kamailio-mod-gzcompress = {
     version = "6.0.1-r2";
@@ -6184,7 +6184,7 @@
       "zlib"
     ];
     provides = [ "kamailio-mod-gzcompress-any" ];
-    sha256 = "42d1a51a8a7ed0ecff059b8603c00b5fc43ed593f76cdb8ef3d145dc43bc87b7";
+    sha256 = "ac27a0180197cd3c522966999fe4ca311d85675433fd6975ba1d57a3da3b7a05";
   };
   kamailio-mod-h350 = {
     version = "6.0.1-r2";
@@ -6196,7 +6196,7 @@
       "libopenldap"
     ];
     provides = [ "kamailio-mod-h350-any" ];
-    sha256 = "892d4ccc30a24c1e04f325454cd5f81d7c2da1e579bccd27cacb611c117e9c8e";
+    sha256 = "59173e2980045c65993ea9f89228dab78eb698e4ecf17dd59240b74b18dfd797";
   };
   kamailio-mod-htable = {
     version = "6.0.1-r2";
@@ -6206,7 +6206,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-htable-any" ];
-    sha256 = "8a0fc1b5da6c7fe2c60925005080f8181e3a148e3057b604e1bc13847582c370";
+    sha256 = "4e9a68b3f6758dbd1422a4f919cea69dab147615665b1808a58df58f91f24c8d";
   };
   kamailio-mod-http-client = {
     version = "6.0.1-r2";
@@ -6217,7 +6217,7 @@
       "libcurl4"
     ];
     provides = [ "kamailio-mod-http-client-any" ];
-    sha256 = "18310263ed38629a0cc9fcb12863572e0cbe0010da2163f4b116a441d2401044";
+    sha256 = "60aa73de1f361518b45d37b928399252e1debbc88fa5ff0ba9d0c745b548aba6";
   };
   kamailio-mod-imc = {
     version = "6.0.1-r2";
@@ -6229,7 +6229,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-imc-any" ];
-    sha256 = "dc81f1e91dbabb6017f9c813cd828a322d95fcca2dbc44a396938f659421a9b4";
+    sha256 = "2ceba9912771a0ed83cf2e5cf56f95471fdd887427bda24d7cb2e36d31cabc02";
   };
   kamailio-mod-ims-auth = {
     version = "6.0.1-r2";
@@ -6242,7 +6242,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-auth-any" ];
-    sha256 = "8b484cd6173cfcfa5b560ec49be30ddbabdc5a5276b004a5ef0a9bb8fe2b5770";
+    sha256 = "1b2398546f8af47fc731cab1e9c9ac3670a0b686bdfb99c666aa79d17981c018";
   };
   kamailio-mod-ims-charging = {
     version = "6.0.1-r2";
@@ -6255,7 +6255,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-charging-any" ];
-    sha256 = "2b97ed0bd4f100948a27466d7342ce4281bff12de6af85a0e7fa5477a2cfeca8";
+    sha256 = "95b3960cfe921452d871294590f1bad7569062dc0df9b0d7038535cecd2c35a8";
   };
   kamailio-mod-ims-dialog = {
     version = "6.0.1-r2";
@@ -6267,7 +6267,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-dialog-any" ];
-    sha256 = "710f6560044692fe0348f96e25bc6aa08bca4bb67e13b841499c93ef54f918bc";
+    sha256 = "7970ca142ef32a1494488539371d5de82a8b75061492489e2c8ee2b450b756bb";
   };
   kamailio-mod-ims-diameter-server = {
     version = "6.0.1-r2";
@@ -6279,7 +6279,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-diameter-server-any" ];
-    sha256 = "17588e9908f1519861cd54bd2b11b70c7ef3b8b586017f980b18bad34e23b137";
+    sha256 = "1a66d854feba9574fe51dc5771d99982b2e4b5919050309042e8713aa05ea66c";
   };
   kamailio-mod-ims-icscf = {
     version = "6.0.1-r2";
@@ -6293,7 +6293,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-icscf-any" ];
-    sha256 = "0579e39e67f3520296c64036328a63002311f5ff5c9964744c0235a218114f07";
+    sha256 = "fa80eb5198bb3979a4924eec9ff01310b5c660802101540eee4c6babc57958a3";
   };
   kamailio-mod-ims-ipsec-pcscf = {
     version = "6.0.1-r2";
@@ -6306,7 +6306,7 @@
       "libmnl0"
     ];
     provides = [ "kamailio-mod-ims-ipsec-pcscf-any" ];
-    sha256 = "8b1c041970b11ec2c790844096f1f52e12bf6b7bf7ef7cde725ebd2aca34be14";
+    sha256 = "f1e89289936c835854edf647d7188a114c5cdace9b249560dbd41cee6fb1fcf2";
   };
   kamailio-mod-ims-isc = {
     version = "6.0.1-r2";
@@ -6318,7 +6318,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-isc-any" ];
-    sha256 = "65085f13b055db02ccc9d1258d05ce3077dfa4121e7a1cfca75f66b2b8a7aa90";
+    sha256 = "e3ef767efc306257d29ef93f466ed82b91bbde0b09ecf58b4ef33298c1033dc0";
   };
   kamailio-mod-ims-ocs = {
     version = "6.0.1-r2";
@@ -6330,7 +6330,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-ocs-any" ];
-    sha256 = "c8540d689125dc91db6c7cc8c3d9c26aacff58a8f186914c29337490153553aa";
+    sha256 = "4052b0ac9bc687c9975bfdb0f0c143838d3ea347b01cd611d82443b844f3884b";
   };
   kamailio-mod-ims-qos = {
     version = "6.0.1-r2";
@@ -6345,7 +6345,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-qos-any" ];
-    sha256 = "11ae5e423c0dacdbd2a38484961aa517ed4f968a189e5a20788ca4a5d85ffaa2";
+    sha256 = "27046addeb8d65e787a97a1bd9ff72ae010268922d5beac65e1b5e3f04cc7271";
   };
   kamailio-mod-ims-qos-npn = {
     version = "6.0.1-r2";
@@ -6359,7 +6359,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-qos-npn-any" ];
-    sha256 = "27a7d6c1f5b722c9d879d1be2bd85d1401ee4fa573bc756bbd5f428e242195a8";
+    sha256 = "8523b0cf45ec2ba2e4cc3b20099d6760226e8f1d33c3e80cf9e50f67e57fe151";
   };
   kamailio-mod-ims-registrar-pcscf = {
     version = "6.0.1-r2";
@@ -6370,7 +6370,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-registrar-pcscf-any" ];
-    sha256 = "129137f56a9506eff8ab1e382bfd1fdffb51c607b3d4d691a43da33f9e8e5f8a";
+    sha256 = "7c528a396f5e4e36a9dd8d794299d0287b6cab42bf7bb4f51ca933085460d9d3";
   };
   kamailio-mod-ims-registrar-scscf = {
     version = "6.0.1-r2";
@@ -6384,7 +6384,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-registrar-scscf-any" ];
-    sha256 = "6f928c251a8d29ac41713838fe295cb4a3a5729c62fd4571418483a9d62e5fec";
+    sha256 = "71f0d136bc1a0c4dbf02eb1775bc1f9fc554000a7335d451e90c998259cb12ba";
   };
   kamailio-mod-ims-usrloc-pcscf = {
     version = "6.0.1-r2";
@@ -6394,7 +6394,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-usrloc-pcscf-any" ];
-    sha256 = "9e17e7ea909097007a784d3e73dca077b1e823b1023f2720bf6dd4e606a5edd1";
+    sha256 = "278806a1f27890b517aa673d76925fb9062bf80dd85e31542dfdd48ced5fc56b";
   };
   kamailio-mod-ims-usrloc-scscf = {
     version = "6.0.1-r2";
@@ -6404,7 +6404,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ims-usrloc-scscf-any" ];
-    sha256 = "810dd6ad3a0c4feab7bb7b47a6c01e478361fc8eda35619fbeb0671afbf2586c";
+    sha256 = "6533503ee937b65886ba9ba4c3f4b524b1a8067c6258296408a7fbe57c0d4c07";
   };
   kamailio-mod-ipops = {
     version = "6.0.1-r2";
@@ -6414,7 +6414,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ipops-any" ];
-    sha256 = "93344c5dfd44ff38e319fcc3e9093ce1c9d3f9a815417efe9d3d30111ba489c0";
+    sha256 = "d6a9944f832e13ba02197a040b6dbe52ff8e1304321bc9458957ef9a4436725e";
   };
   kamailio-mod-jansson = {
     version = "6.0.1-r2";
@@ -6425,7 +6425,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-jansson-any" ];
-    sha256 = "b0a0417a3ffc006cb0144bd0cb6833e5a9443157bc67841718b2575918e744d4";
+    sha256 = "49223f15beeca13f7d01beb079845fe084e66469ca451a31301258b0d199709b";
   };
   kamailio-mod-janssonrpcc = {
     version = "6.0.1-r2";
@@ -6437,7 +6437,7 @@
       "libevent2-7"
     ];
     provides = [ "kamailio-mod-janssonrpcc-any" ];
-    sha256 = "9e84db3f56a52e535958ac52445d7dd5c11f4b85812647f83e0c5d4e394a1ff5";
+    sha256 = "850a6c54cfc53a94f42b9a688a6b4bb10b65d845f4088456e119001b1c86c888";
   };
   kamailio-mod-json = {
     version = "6.0.1-r2";
@@ -6448,7 +6448,7 @@
       "libjson-c5"
     ];
     provides = [ "kamailio-mod-json-any" ];
-    sha256 = "28330731b2b775958fd62357d7b88929174fa91b3135d702326e991629c99567";
+    sha256 = "eaad03e7229bb17cd795deab43785fb2f702cf24ef0f1b632835756f23bf5af4";
   };
   kamailio-mod-jsonrpcs = {
     version = "6.0.1-r2";
@@ -6459,7 +6459,7 @@
       "libevent2-7"
     ];
     provides = [ "kamailio-mod-jsonrpcs-any" ];
-    sha256 = "482f51cba5a436a6422a825475ac77a4f0ab79b5866ade045482a9b88f4af369";
+    sha256 = "f186311ebf222d0501b7eb212238308cc08dcab403e66a2a31241269d8a2c7e7";
   };
   kamailio-mod-keepalive = {
     version = "6.0.1-r2";
@@ -6470,7 +6470,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-keepalive-any" ];
-    sha256 = "86f46d312fd11794aeddc58f65c835483460b9616ea2c5708ead4b17329a73d5";
+    sha256 = "bac3f8143957cf5968d59938baf30344e7f51cb8c7dbf23d8eda5aceeac66f5e";
   };
   kamailio-mod-kemix = {
     version = "6.0.1-r2";
@@ -6480,7 +6480,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-kemix-any" ];
-    sha256 = "953296efe7830bf5598baf6abf891c569d47f34f1889275bfbbc184f87746323";
+    sha256 = "96305c6d8951733e3e7140eb1c558025b1f64eca0294d05c5a7eca10f430ebc9";
   };
   kamailio-mod-kex = {
     version = "6.0.1-r2";
@@ -6490,7 +6490,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-kex-any" ];
-    sha256 = "3a9d758bd50472ca436683e8f0309219ffb1404d337098ad64fdfe67fba9a480";
+    sha256 = "af1ee8b1e34c8fb37337a4d6e2f337297d4cbb3dfe2eaf1f9c17ff1bdf918bdc";
   };
   kamailio-mod-lcr = {
     version = "6.0.1-r2";
@@ -6502,7 +6502,7 @@
       "libpcre2"
     ];
     provides = [ "kamailio-mod-lcr-any" ];
-    sha256 = "77eeb7ee0cb5de38c8d85239facd35c9bdfe21d851bb2b36a37380bbc02caa08";
+    sha256 = "a65bf696c20335dd2b8e61c114b95f0b046efb0bb6de6c179f09c98a27273f6f";
   };
   kamailio-mod-ldap = {
     version = "6.0.1-r2";
@@ -6513,7 +6513,7 @@
       "libopenldap"
     ];
     provides = [ "kamailio-mod-ldap-any" ];
-    sha256 = "726b62121c7391a10ce2a115a4779b837cc870204c6bffb0eb03cc652687185a";
+    sha256 = "3ed615f8a4fda7b8b329f7d511ae147b3ccea6f3bb8e36a815fa2f66b369baa5";
   };
   kamailio-mod-log-custom = {
     version = "6.0.1-r2";
@@ -6523,7 +6523,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-log-custom-any" ];
-    sha256 = "2974835121016f81ab45786003105e29010871c718474081b4707a3b9645123a";
+    sha256 = "bc5942fc2dcf5d60535149d3978baec23c8a1c135e2bceeb579c87b626dcdd7d";
   };
   kamailio-mod-lost = {
     version = "6.0.1-r2";
@@ -6534,7 +6534,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-lost-any" ];
-    sha256 = "4fc317b6d191915d566473c29ac9aada4c3bf111ffa562f335341307853edf98";
+    sha256 = "bdda5d21ca44184e39605da68e5e70ddedffb6f3edfad700eb5aaa83cf906183";
   };
   kamailio-mod-lrkproxy = {
     version = "6.0.1-r2";
@@ -6544,7 +6544,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-lrkproxy-any" ];
-    sha256 = "13032e7deca9414090c4eaa5445107d03e7a031858834602e7d59f4aafab932a";
+    sha256 = "c64c3ca6dc0cf5221e1b38ac9938f1bada89bdd02b53d20d7aac3b49442d6257";
   };
   kamailio-mod-mangler = {
     version = "6.0.1-r2";
@@ -6554,7 +6554,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-mangler-any" ];
-    sha256 = "a1bf0b664ddd384dd1c84e69ecc1a219c001f29b38b117762ff2c6d17c955c43";
+    sha256 = "aa91e64d91f492b11088435a9f91ccaa638b13605ead7301aac3f5c375d2b097";
   };
   kamailio-mod-matrix = {
     version = "6.0.1-r2";
@@ -6564,7 +6564,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-matrix-any" ];
-    sha256 = "d79341dea8645a1d120b71082f13a12212428d0aaee17c4b0824ae752bc0e710";
+    sha256 = "24769d32b77350c55a3e0882b8be773984ae88911a2a920e1cec0719db542692";
   };
   kamailio-mod-maxfwd = {
     version = "6.0.1-r2";
@@ -6574,7 +6574,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-maxfwd-any" ];
-    sha256 = "731cc465f049583dcaff661af2c0a6a28384eb0d7e799925c270e9c5c6b98041";
+    sha256 = "6d4ec45662683e8a3c0cce9c124e6334b40b4788d24ae488f3ea525d7721c17d";
   };
   kamailio-mod-mediaproxy = {
     version = "6.0.1-r2";
@@ -6585,7 +6585,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-mediaproxy-any" ];
-    sha256 = "d33d74794188c721fbbace7d4c791995c780f25e4454d1df0123694e48a19a45";
+    sha256 = "6f805cddca60accaab173d9486493a3fc9ceb07ecb9d12a90071a2d4c8aee47f";
   };
   kamailio-mod-misctest = {
     version = "6.0.1-r2";
@@ -6595,7 +6595,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-misctest-any" ];
-    sha256 = "ad50f3e442ea7e0811d448c4e577877533054337eab3ffe5daa6fc74c8a1ac6b";
+    sha256 = "e1f3b55c183b64073251e8a4fe67b5dc57392a00ab5b029fe7a11fb14997874f";
   };
   kamailio-mod-mohqueue = {
     version = "6.0.1-r2";
@@ -6608,7 +6608,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-mohqueue-any" ];
-    sha256 = "0702769513ac8a029599300dc2eed9db80df148d1bfee539f4472120f7baf9a0";
+    sha256 = "b9e4dc928eeebad1900818ee29b60fabb42a556cc35e564126733320d5783b94";
   };
   kamailio-mod-mqueue = {
     version = "6.0.1-r2";
@@ -6618,7 +6618,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-mqueue-any" ];
-    sha256 = "47e3e90d0b2094b4089cf6b6d75272f2fadb463d0392beeeb80831eeeaccc135";
+    sha256 = "666e383647b281dba6768604e7e075af51ca79e250be1e6d156711d22e2dd4d6";
   };
   kamailio-mod-msilo = {
     version = "6.0.1-r2";
@@ -6629,7 +6629,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-msilo-any" ];
-    sha256 = "41d2d794d1fc6dc8295faf51be33f486710bbed042000be1bff09a84db97a731";
+    sha256 = "f9aec31ab22f9533f43e9586a5b88be6d7be03d0f7b04e710c018cbd8045fd84";
   };
   kamailio-mod-msrp = {
     version = "6.0.1-r2";
@@ -6640,7 +6640,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-msrp-any" ];
-    sha256 = "8b40d1b65cac0a21451308f272ec12a85c74c48bcc3ea96d919b49c3e74f442c";
+    sha256 = "960b8c59fc200859a72132d962ab27060b59f4fcf7c67a724733d16949d50019";
   };
   kamailio-mod-mtree = {
     version = "6.0.1-r2";
@@ -6650,7 +6650,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-mtree-any" ];
-    sha256 = "17b3043f2d426dde517746f8c0b2cf221e1b67110479194de3e73784a46b14ab";
+    sha256 = "8e758fe62139a60f56bfe5d26074a8f6c33978376466ea0fadcd516c74df6683";
   };
   kamailio-mod-nat-traversal = {
     version = "6.0.1-r2";
@@ -6663,7 +6663,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-nat-traversal-any" ];
-    sha256 = "9e707c4dc7a5b9c2a80df6d53ece5bfc1a6fb06bd1803d0921dbaa024d0d7fe2";
+    sha256 = "30d22980e0774ca4e910dded5893683d8320de5cc5e6257f6cf5aa816182f006";
   };
   kamailio-mod-nathelper = {
     version = "6.0.1-r2";
@@ -6674,7 +6674,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-nathelper-any" ];
-    sha256 = "64868c1e388fcb3fa5da406214bca3d3baaf44eee74bb102cf7906018530a0cc";
+    sha256 = "9e577ac5a1016ecda3c72e1568bedace00a1fbe776cb8747f07d31521335ce58";
   };
   kamailio-mod-ndb-redis = {
     version = "6.0.1-r2";
@@ -6685,7 +6685,7 @@
       "libhiredis"
     ];
     provides = [ "kamailio-mod-ndb-redis-any" ];
-    sha256 = "9535f4a4e135284dcbe916c937a1f727fd571f64c2c7be771a5ee2136fe46e7d";
+    sha256 = "f38fc9daefb4157eb60c3da69c6c405b4195f752588d0c6a5a73243fc6e7db6d";
   };
   kamailio-mod-nghttp2 = {
     version = "6.0.1-r2";
@@ -6699,7 +6699,7 @@
       "libopenssl3"
     ];
     provides = [ "kamailio-mod-nghttp2-any" ];
-    sha256 = "81a95a1f6931652752199180f490459b5b5d92a718b2658f82c7fdda26ad9b4c";
+    sha256 = "2916fb6fbf9791b16b7b6455599dd9b4d016437b229639f9dbae805601c69d3b";
   };
   kamailio-mod-nosip = {
     version = "6.0.1-r2";
@@ -6710,7 +6710,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-nosip-any" ];
-    sha256 = "b87b4258c8953dccc1e38be548746a13d20a2979d09f72dcdf033f32625731f9";
+    sha256 = "5bd84842cb44b59c8f7da437e90648439b40a68c58f29939fbde4f69b274cc5d";
   };
   kamailio-mod-outbound = {
     version = "6.0.1-r2";
@@ -6722,7 +6722,7 @@
       "libopenssl3"
     ];
     provides = [ "kamailio-mod-outbound-any" ];
-    sha256 = "92334488b8d0bfd5054c5c07c7e1845098f5e098a7a5059afb31531fdc219603";
+    sha256 = "7c3383151a7cfa418a41dac6b5086ceb66d0976ecd3f0b00e4ab297aa2ea9bb3";
   };
   kamailio-mod-p-usrloc = {
     version = "6.0.1-r2";
@@ -6732,7 +6732,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-p-usrloc-any" ];
-    sha256 = "ab1c527cf1a927dc94bb99edc44523759d3315a0cc0cad7508f71e8bed53748d";
+    sha256 = "183f91defe6b6e2e607ca55d2b84adcdcabb8ca5d017bd33abbb8eb88db99777";
   };
   kamailio-mod-path = {
     version = "6.0.1-r2";
@@ -6743,7 +6743,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-path-any" ];
-    sha256 = "e6f360eb5f1df24b0bc441d91e1016b2618acd92cb88c9e33f74e6ad99b84cef";
+    sha256 = "a71e5c1f13ca1c8aacf1b7b70223f97b576d7c8ff1ffd8bdce489e5d2d67d993";
   };
   kamailio-mod-pdb = {
     version = "6.0.1-r2";
@@ -6753,7 +6753,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pdb-any" ];
-    sha256 = "7d45ce3ae26665952e0486d7f564dbc0e8f8a35a60f897ffaaf0e6cd2daa23ef";
+    sha256 = "31126c17f45bb26540a6d8210d0f11f2fdf8dc91d1480d7f43bb0f5334406386";
   };
   kamailio-mod-pdt = {
     version = "6.0.1-r2";
@@ -6763,7 +6763,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pdt-any" ];
-    sha256 = "f6fb210280191a02e9ab3ffb11f96c7552ece4009d621637cb22bf429c3ad532";
+    sha256 = "723dc6a99b8c440d9f714a370e811b1b4125df91ea78b6e3a629036f93194d7c";
   };
   kamailio-mod-permissions = {
     version = "6.0.1-r2";
@@ -6773,7 +6773,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-permissions-any" ];
-    sha256 = "b2a4fb737154752820a0e9fb3176aa64245f35436879deb2e65cfbdb0defcba2";
+    sha256 = "73feb97c20368937cffa776c124808a758a1823f28a09949823247241ddfcf0c";
   };
   kamailio-mod-pike = {
     version = "6.0.1-r2";
@@ -6783,7 +6783,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pike-any" ];
-    sha256 = "ae1da2adaf376dff1c74cfb2ba5b5f207d54b7cc72f5b47861826b0716118db8";
+    sha256 = "71573b75a0a436a4cf58e3882bde304d0f7ae1ed20fac53bd522922c1bebd7eb";
   };
   kamailio-mod-pipelimit = {
     version = "6.0.1-r2";
@@ -6794,7 +6794,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pipelimit-any" ];
-    sha256 = "a7ffab43423651aaa44cfbfe9bca54ce27b60e714eed875f3f3d694283e65448";
+    sha256 = "b1e81ad55ef7f38c83df7ff5e2f45bafa322b13049a94f3ab72e3e2ae7e43d88";
   };
   kamailio-mod-posops = {
     version = "6.0.1-r2";
@@ -6804,7 +6804,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-posops-any" ];
-    sha256 = "40cfc96d213e95dd5db6c710dd12cc22ba0ecbb51cbe0246f7b87a38dda2a6be";
+    sha256 = "896c0e947ce7450d0d997b79fc09719e5e4dfd2085fac4a2a629cbacae13354f";
   };
   kamailio-mod-prefix-route = {
     version = "6.0.1-r2";
@@ -6814,7 +6814,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-prefix-route-any" ];
-    sha256 = "07174e33afd81cd281281ac7239d9305f8670e69c6c7b02423eb2b37137210e3";
+    sha256 = "1b39091dc6ddc38cc9c3470b750da84702c1597ca07fffe4acfeaae105491fc3";
   };
   kamailio-mod-presence = {
     version = "6.0.1-r2";
@@ -6826,7 +6826,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-presence-any" ];
-    sha256 = "4a8b2f213a185788d29db46b5fbdefa441431c74e117b0baa8550dbb61f0b125";
+    sha256 = "72c66b4662512f6b8c6ee4eb347d85e72c5654d13542797fc4413c9ad85db221";
   };
   kamailio-mod-presence-conference = {
     version = "6.0.1-r2";
@@ -6837,7 +6837,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-presence-conference-any" ];
-    sha256 = "63a0662965e4b6aa1a1eaa1505347c72475be3eeb77cbd4898ffe30dcd39d17e";
+    sha256 = "2970621471253fd7e871a80469f9af0967c29a55bca850a0e3181e208f32a5b6";
   };
   kamailio-mod-presence-dfks = {
     version = "6.0.1-r2";
@@ -6850,7 +6850,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-presence-dfks-any" ];
-    sha256 = "66dcb276c8cfebf4ba607900a8e99c357d9242471f89b5601f2aa346919dfb5a";
+    sha256 = "47f13e59457fac5868bdcb20d36164481eb885fd73f4d892dd6c813285902628";
   };
   kamailio-mod-presence-dialoginfo = {
     version = "6.0.1-r2";
@@ -6861,7 +6861,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-presence-dialoginfo-any" ];
-    sha256 = "6a102d828ae34bbc2271212bc9f022cc8ab71f4360752e8c214c132a30e95e21";
+    sha256 = "01b35c489945ea7b25b81a978cd265905488c105bf7e155cec2cbd4208325166";
   };
   kamailio-mod-presence-mwi = {
     version = "6.0.1-r2";
@@ -6872,7 +6872,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-presence-mwi-any" ];
-    sha256 = "fd28545084a5e1969bc9d3d68d5594d20129227771b36073db025942497ccd44";
+    sha256 = "4bea77e93b1c56e7c38807e9b7cd0035ab4e66d3831f1e37423135f77029115e";
   };
   kamailio-mod-presence-profile = {
     version = "6.0.1-r2";
@@ -6883,7 +6883,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-presence-profile-any" ];
-    sha256 = "a2da3735a4b1ef0058bb3054a555efa08653468f9b2dd6fd65556fbe6b465095";
+    sha256 = "8f0cc876e0944cf3425b8d4f9053919cdd151b086f4c35b20fb7199bf28cb3dc";
   };
   kamailio-mod-presence-reginfo = {
     version = "6.0.1-r2";
@@ -6894,7 +6894,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-presence-reginfo-any" ];
-    sha256 = "fc895d37255e73510a0a40e75767b3264711948a4fc48c8cba75c70700dda59f";
+    sha256 = "af05da536c4ec00ab34a2f0d4df935f684b4ebd080a976e885ceab18cab5322f";
   };
   kamailio-mod-presence-xml = {
     version = "6.0.1-r2";
@@ -6906,7 +6906,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-presence-xml-any" ];
-    sha256 = "26aac62faefe7aceeb4131b3e6b8a45ad299265fc3b038b227b47053dc87f3ae";
+    sha256 = "0161e6d4e9bd096344f0766a349ec4df8abade1786d75dbb06be818cb04df50f";
   };
   kamailio-mod-pua = {
     version = "6.0.1-r2";
@@ -6917,7 +6917,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pua-any" ];
-    sha256 = "4a1b9d6bfeec56eb3fb55e3a4858f8b2cb5dbfdf863c18aea8dd1a6585c1ef79";
+    sha256 = "4d5ee4484662adebe9d9507deb6ce444b137b170e1a7f66a429a2d7d5e412ea2";
   };
   kamailio-mod-pua-bla = {
     version = "6.0.1-r2";
@@ -6930,7 +6930,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pua-bla-any" ];
-    sha256 = "22ec56842908fb676f56200cb14905ddbaf5a04edbcee87de1ace371191ff4f2";
+    sha256 = "73b720fbd031c740179a0b377a184d78662d745be6af2053ed25f9716c169d2c";
   };
   kamailio-mod-pua-dialoginfo = {
     version = "6.0.1-r2";
@@ -6942,7 +6942,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pua-dialoginfo-any" ];
-    sha256 = "b26d4c05aa41de721f66ccde55d981510cf54f9f939b628b0bb894e0ca524688";
+    sha256 = "eddd7fb85d0c73c09159bf4180ce1a8fc38280d44cc5a2ae65cbba14898deb6c";
   };
   kamailio-mod-pua-json = {
     version = "6.0.1-r2";
@@ -6953,7 +6953,7 @@
       "libjson-c5"
     ];
     provides = [ "kamailio-mod-pua-json-any" ];
-    sha256 = "c48eb2d4120a63e8bd181204f47c2dc8802cb230748ae59804b72a7ec832c5b5";
+    sha256 = "b4f5333abe42afded54c2bc013df94c1ae8c30fafa75fb2ec0b99ae56506824d";
   };
   kamailio-mod-pua-reginfo = {
     version = "6.0.1-r2";
@@ -6965,7 +6965,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pua-reginfo-any" ];
-    sha256 = "6baca5c0ab0fe731bf2833d8500a516ce5c14f804efe003c08502c739ac45ea5";
+    sha256 = "4527a102ad4eb6970bd66b81aba272407c0b727831dc00fbd2777b9bc9ac8dd6";
   };
   kamailio-mod-pua-rpc = {
     version = "6.0.1-r2";
@@ -6976,7 +6976,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pua-rpc-any" ];
-    sha256 = "d37c75656aea1b3434c6a90ae711a4d54717c4f17e2c784962afdcff0298617d";
+    sha256 = "b16067c88ca3d0d1def9ce813c34b728e964048bf0d741441ff35aef295c6c67";
   };
   kamailio-mod-pua-usrloc = {
     version = "6.0.1-r2";
@@ -6988,7 +6988,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pua-usrloc-any" ];
-    sha256 = "ddd96fa209c2da3c51102cd4d81cf2d81b6ca089404ef918d2934f96efc4475a";
+    sha256 = "d90b1de320b822dae199c90930976871a7a57100e4f1af41f1314367c337cbaf";
   };
   kamailio-mod-pua-xmpp = {
     version = "6.0.1-r2";
@@ -7001,7 +7001,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pua-xmpp-any" ];
-    sha256 = "458dbc6f973cf1b8ed50fb6c95ca9df013fa2f1eca178c32f1b41cf7a6a0f98d";
+    sha256 = "9cfa90b68edbfe0ff20fd1b069c424e7a936a1575d9f441645fc215eb21540f9";
   };
   kamailio-mod-pv = {
     version = "6.0.1-r2";
@@ -7011,7 +7011,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pv-any" ];
-    sha256 = "9857a1f093e424d3e7457370669c225e26df01088c2fa2511fd5508f0df2921b";
+    sha256 = "0ba846bc0b855b68e4541fd5b75c37d2ba64ff56a596f4d11cfe35e3a8f99821";
   };
   kamailio-mod-pv-headers = {
     version = "6.0.1-r2";
@@ -7021,7 +7021,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pv-headers-any" ];
-    sha256 = "195d4cdfd2b407edf9daa69ab01f5f0479b935ff9b32e30dd3b7a082abd91b24";
+    sha256 = "251b700f419ee9b19b1e73e5e60ea7c6bcd6d0e1ba276929ca549fe7d15b883e";
   };
   kamailio-mod-pvtpl = {
     version = "6.0.1-r2";
@@ -7031,7 +7031,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-pvtpl-any" ];
-    sha256 = "7393a119b1d17c3df94dfe3a1b17ab78bac28aa81fa5cc26347be6b02803d1ce";
+    sha256 = "7f0cba440dac11f074c59bbed9ba5bdeb5c96534eca734f20335fe8f8efd3fa5";
   };
   kamailio-mod-qos = {
     version = "6.0.1-r2";
@@ -7042,7 +7042,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-qos-any" ];
-    sha256 = "9be92c38e63bae80ce415ba21e88a17d0042aeb2534f7914f6b9eafc09e4b172";
+    sha256 = "8eb931d9562d31b7163b12b128f1efa941789b91308afdfceffbaec60579180c";
   };
   kamailio-mod-ratelimit = {
     version = "6.0.1-r2";
@@ -7052,7 +7052,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ratelimit-any" ];
-    sha256 = "893cddd08e0dc39415c576a239cb9806db599bceb2d9ff592e6962c5dad0272a";
+    sha256 = "bc7330342f0f137dc0974ee3e7f38757cc5a0862a327bb8fad368652cce44118";
   };
   kamailio-mod-regex = {
     version = "6.0.1-r2";
@@ -7063,7 +7063,7 @@
       "libpcre2"
     ];
     provides = [ "kamailio-mod-regex-any" ];
-    sha256 = "630de2bde0c5122392fd88a0263d497a7e46177d9888b45deddf70139a6eebfc";
+    sha256 = "072892b1a85e2f9730261b68f290423747ca7cce5abcadf3e5db252073990c4e";
   };
   kamailio-mod-registrar = {
     version = "6.0.1-r2";
@@ -7074,7 +7074,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-registrar-any" ];
-    sha256 = "54be8cb2a68b214679738961944116718f581b5602d33b3d11cd6d7a01ca923a";
+    sha256 = "e691b42fa3246cf0eeb3b32393b64cffcc4c733b6fd0becf851f1e0634a04c1d";
   };
   kamailio-mod-rls = {
     version = "6.0.1-r2";
@@ -7087,7 +7087,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-rls-any" ];
-    sha256 = "789e1f27f3fd2463f8de5ad3318960cf75e25002ae6da0f8b8fa1f42355eb6d6";
+    sha256 = "a51918f3d99c8bf67889d01d679c1021b8c1d510c633463348dab708b1ae6e90";
   };
   kamailio-mod-rr = {
     version = "6.0.1-r2";
@@ -7097,7 +7097,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-rr-any" ];
-    sha256 = "bfbbdfc471b77d42010aa71ac522b1c9df27e70c167e54b1fe91ffc89a749973";
+    sha256 = "5c474bcac523c2603c3eba772699c4244a14a7537abd7e9a32724fcccfb41a4f";
   };
   kamailio-mod-rtimer = {
     version = "6.0.1-r2";
@@ -7107,7 +7107,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-rtimer-any" ];
-    sha256 = "6a1351c216b261bcc91e385efeb5a8e7de769d18de78f1cc14c2b76e60525b49";
+    sha256 = "a02a9b04a8102dfff0cf3e7434ec8abef9d922018c40a1094ad1e940a46f1e92";
   };
   kamailio-mod-rtjson = {
     version = "6.0.1-r2";
@@ -7117,7 +7117,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-rtjson-any" ];
-    sha256 = "11d33902400aa27f5220a9ea57290d3b88ebd9a131213ca2672a523f2e002dbd";
+    sha256 = "52972ed286f4a620f589cef797a5ee7051c1f11456d35599372b8f7ed90f5c44";
   };
   kamailio-mod-rtpengine = {
     version = "6.0.1-r2";
@@ -7128,7 +7128,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-rtpengine-any" ];
-    sha256 = "924fee29f65af767278e0f92f9dee64fb6da8c956812b44b5b9229e710efd098";
+    sha256 = "d006eb96ab4803cd50109b7b11020d6fa3a8976c3e2927a8361c89c0e82ab40b";
   };
   kamailio-mod-rtpproxy = {
     version = "6.0.1-r2";
@@ -7139,7 +7139,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-rtpproxy-any" ];
-    sha256 = "7dd6652e6907a36dc1829883f7386989ca8ab852c94edaf32aaba3ffee71ca14";
+    sha256 = "1f87448a5480821a0afe2332605b0a75b8b2568b2887b5816cd2bed3c29b99e3";
   };
   kamailio-mod-sanity = {
     version = "6.0.1-r2";
@@ -7150,7 +7150,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sanity-any" ];
-    sha256 = "c9267023e2e9f7c08d230bb976471a6164b3bf80083373637e606008c1188b5c";
+    sha256 = "0b4a50cbebb6c5f4a2a328fe6a3f90df408a0653d522f28d61fd8a3e5196a9f7";
   };
   kamailio-mod-sca = {
     version = "6.0.1-r2";
@@ -7162,7 +7162,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sca-any" ];
-    sha256 = "013ce28d4df47ea43678fe34cf5799887650858de075a12e29edbdab2998fc0a";
+    sha256 = "fbc7958f616062e49b080050613e0c89a412afa3153c19b6a18277cd7dffaef2";
   };
   kamailio-mod-sctp = {
     version = "6.0.1-r2";
@@ -7173,7 +7173,7 @@
       "libsctp"
     ];
     provides = [ "kamailio-mod-sctp-any" ];
-    sha256 = "64ac8231223de29560135f5641de189d60291a4e5a37ea8161c721fabdfa1895";
+    sha256 = "9a326310c8661f0f5eed28dc3eb52c7b8115f449c9d61762944ea4b6c9d19e1c";
   };
   kamailio-mod-sdpops = {
     version = "6.0.1-r2";
@@ -7183,7 +7183,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sdpops-any" ];
-    sha256 = "3f619a749d062c82379108291aa961ebe09929d4b23bbd076e3542e675319ac2";
+    sha256 = "7d11eda087265d703029722c9a2be9d092f7f77846a006e57d4bfdacc52212da";
   };
   kamailio-mod-seas = {
     version = "6.0.1-r2";
@@ -7194,7 +7194,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-seas-any" ];
-    sha256 = "e11f25ca158e96066978b22a3cbe4cae76b7ab1fb70a893375349ba3ce760039";
+    sha256 = "9d818817303162d9f9c41ca398846d2052b0432700e474bd7b9ea05cb2698247";
   };
   kamailio-mod-secfilter = {
     version = "6.0.1-r2";
@@ -7204,7 +7204,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-secfilter-any" ];
-    sha256 = "66b2988f85dab8e3ccf55f4544c3a0b272821b94c5b7350c398fae915c65b0d7";
+    sha256 = "539ec26144ba80d22692012cda6398a21342c86062a32fd1bdfd3c2abf3ac4d3";
   };
   kamailio-mod-sipcapture = {
     version = "6.0.1-r2";
@@ -7214,7 +7214,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sipcapture-any" ];
-    sha256 = "746cbdaa0f0c18c5d2a74a19c936432858a5c9b7352963ca23ba7400f30c7540";
+    sha256 = "847236cdad008fd23c2e92e327e782ec8dd95209f6f62f0a76da33ddfac0afe5";
   };
   kamailio-mod-sipdump = {
     version = "6.0.1-r2";
@@ -7224,7 +7224,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sipdump-any" ];
-    sha256 = "4c0fbcc80cad89c4a51fdd0d22bfe23f44d635b550cff23f0603e93380cdcf17";
+    sha256 = "98252640e379633b468027c8857b971f9e9a91bd65df9c034bc9cd4605f8ff41";
   };
   kamailio-mod-siprepo = {
     version = "6.0.1-r2";
@@ -7234,7 +7234,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-siprepo-any" ];
-    sha256 = "25e6cbb96f3f0abfb466292169f2b0e3362019fdd4f8101aa007d22516fb982a";
+    sha256 = "a969f1e2cef2fb9a89318fa131b287528f96217258c00a7197f65a0d19c66ccb";
   };
   kamailio-mod-sipt = {
     version = "6.0.1-r2";
@@ -7244,7 +7244,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sipt-any" ];
-    sha256 = "534091564e4dea95d27f6473a45385d35946b5fff73e14f0fbae3e2ec0c81975";
+    sha256 = "a595224260205be654ab23fe0d025f79eab3c32d13a14ce2e916de66c60de6a3";
   };
   kamailio-mod-siptrace = {
     version = "6.0.1-r2";
@@ -7254,7 +7254,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-siptrace-any" ];
-    sha256 = "ccf9f75870ca5a4158ae5017d06974085122f3d8af11d03fd2b349f90e6dc9ec";
+    sha256 = "7a6f58d03328bd585d8925c21f05c5b8080bb16370714d7965655615f5fa5dcd";
   };
   kamailio-mod-siputils = {
     version = "6.0.1-r2";
@@ -7265,7 +7265,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-siputils-any" ];
-    sha256 = "7b0e95cc525676c66c1563b11b3ca9a6b7edd67945fb0d6228e405360156eb33";
+    sha256 = "833259661e41bcf345aa50624228c98dd5b365081a6e2a0ef72c17f50883c48d";
   };
   kamailio-mod-sl = {
     version = "6.0.1-r2";
@@ -7275,7 +7275,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sl-any" ];
-    sha256 = "bbc9022b5a7d2eb16ed5391f131163d6af6a5a7628ffaa25aba8af4ff1f46798";
+    sha256 = "9a8b928c1802ad932f4d6f2a3d12bfb21add8547a24a3ada64b36106bd4a18ba";
   };
   kamailio-mod-slack = {
     version = "6.0.1-r2";
@@ -7286,7 +7286,7 @@
       "libcurl4"
     ];
     provides = [ "kamailio-mod-slack-any" ];
-    sha256 = "9d39245a286731d9a1ff91ef6dd4bc4bac173e6eae364770acb3a9c573546333";
+    sha256 = "8403a424c189fcb450e341b41dcf266b41b779e7b0d8336da1620d4b5df93ba4";
   };
   kamailio-mod-sms = {
     version = "6.0.1-r2";
@@ -7297,7 +7297,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sms-any" ];
-    sha256 = "142da6bff6e88b41b94595802e7de226ac9d6dae44f83689d27d955de4df3b96";
+    sha256 = "36bf7830f04dca5b5cfa9e1639047e3e9c21c9a8c573f9781023f215232650ec";
   };
   kamailio-mod-smsops = {
     version = "6.0.1-r2";
@@ -7307,7 +7307,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-smsops-any" ];
-    sha256 = "09b59b289b68a6700b29f5323d9d42e857cbd3bd5642daa941d4e34641c15292";
+    sha256 = "f3d7a0510c2cdf60915778cbe4716b9b9745f0566de8a770da7a70d3718122df";
   };
   kamailio-mod-snmpstats = {
     version = "6.0.1-r2";
@@ -7318,7 +7318,7 @@
       "libnetsnmp"
     ];
     provides = [ "kamailio-mod-snmpstats-any" ];
-    sha256 = "ad67f970c4ffb23d1a407b8b29d2b05e9c7b8e708c22f91d3cf9ec6217757dcd";
+    sha256 = "94ca43d8b049725156295a33eddb40657e2179a009031d830c131023b5da588b";
   };
   kamailio-mod-speeddial = {
     version = "6.0.1-r2";
@@ -7328,7 +7328,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-speeddial-any" ];
-    sha256 = "1b1aa121cb5c687b1cb0ac628132450d5823f6d45332e4c04bed2dbe1b150d52";
+    sha256 = "0946e45aec22b69f2f62dd78ec6f87555ceb5efdf98818facfa05eebb3df3ced";
   };
   kamailio-mod-sqlops = {
     version = "6.0.1-r2";
@@ -7338,7 +7338,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sqlops-any" ];
-    sha256 = "b3c96350b11be07a5a98eee76aca6790f1ec887deb0efee6e455ab52c11e3586";
+    sha256 = "d5d2c3c5529d3f0c23850f96da6d2a8122d2c45982cc98791cebfa00d410b9f3";
   };
   kamailio-mod-ss7ops = {
     version = "6.0.1-r2";
@@ -7348,7 +7348,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-ss7ops-any" ];
-    sha256 = "c0e2b830f9956f82d47200f6717e3613148b748c25e4a6dae45469154b0e2966";
+    sha256 = "de8e4c8761e88028213214df0b240980959d15e413f350d962a40d37f70c088b";
   };
   kamailio-mod-sst = {
     version = "6.0.1-r2";
@@ -7360,7 +7360,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-sst-any" ];
-    sha256 = "fce23429152e9c17097d1fb65a20720c9acb3968bf457e15154cd53b197e8de3";
+    sha256 = "a5d391c507bfcce2ca044e8136324f01fd2042486fab9766c0c960cbf4bf6602";
   };
   kamailio-mod-statistics = {
     version = "6.0.1-r2";
@@ -7370,7 +7370,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-statistics-any" ];
-    sha256 = "16c4d44e69e63ae4cd355d18b0a7650ae188f0bd0599c965d0fb13e2edafa553";
+    sha256 = "3a87373ba08046304080c652fc88715a37f58535f88c42e62e30e65149f04e60";
   };
   kamailio-mod-statsc = {
     version = "6.0.1-r2";
@@ -7380,7 +7380,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-statsc-any" ];
-    sha256 = "7cb0be2d8abf169bdc5afdebcf38f0756a471f0a0abd91bd6d0aa62c369c2deb";
+    sha256 = "5b460c739e06e9c9dc45f6af749bf9cc6569aa969d84f4fb66373f7eae53e6a2";
   };
   kamailio-mod-statsd = {
     version = "6.0.1-r2";
@@ -7390,7 +7390,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-statsd-any" ];
-    sha256 = "819cf4004b928a072f87b98f9d4f5d195108104dc281c1190fe9783176d44ca4";
+    sha256 = "2cc7115e70d6bdfa563e5670df65164cfa0c66abd0e26e271bc4593b7b9d1fe3";
   };
   kamailio-mod-stun = {
     version = "6.0.1-r2";
@@ -7400,7 +7400,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-stun-any" ];
-    sha256 = "d32feec46d1420fd9dbf2f769cfe4320a172cc56181f5b9bb90628172b9e49b1";
+    sha256 = "c9707557625ca8e6f8768468b3129d870b1e2e07c1eb18b36e2b0bd44627df70";
   };
   kamailio-mod-tcpops = {
     version = "6.0.1-r2";
@@ -7410,7 +7410,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-tcpops-any" ];
-    sha256 = "1a924dd8a89dfc94e32710691cc910857454c48b9288c50dc03f0e18dd114820";
+    sha256 = "4395c82d4b3917321f95df7bb9140c95b98a85e654ffde220c0be00a794eb47a";
   };
   kamailio-mod-textops = {
     version = "6.0.1-r2";
@@ -7420,7 +7420,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-textops-any" ];
-    sha256 = "3f941fc971cf0c0b67c229563172874a7df700fab24a26f00526598391dc31b4";
+    sha256 = "6de6d66c240da851db66e12ed015c379396ccd97094a7c7bb446a8b09cd698c6";
   };
   kamailio-mod-textopsx = {
     version = "6.0.1-r2";
@@ -7430,7 +7430,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-textopsx-any" ];
-    sha256 = "21e6a928a8dc6e9a30523b184c205f965e8b05642f4008e5eb9029c74186d639";
+    sha256 = "57716930db68e9711a0a51e460394c2b7b5f4c0449a287248e026409aef9971f";
   };
   kamailio-mod-timer = {
     version = "6.0.1-r2";
@@ -7440,7 +7440,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-timer-any" ];
-    sha256 = "1adc51b3fae2ca402030fa4e01d6dc2773999538e902a797afd1050e8b18a7c6";
+    sha256 = "383cabb2412d5484c89763767adbbed21e5e8d7a6f699e7bd6c0d4b06c618f96";
   };
   kamailio-mod-tls = {
     version = "6.0.1-r2";
@@ -7451,7 +7451,7 @@
       "libopenssl3"
     ];
     provides = [ "kamailio-mod-tls-any" ];
-    sha256 = "76140bbdc2aa570186904a7b628f1aaa56293ba1f081631178b2e78d6cd7fcec";
+    sha256 = "4b7352fcd4d0a155713884378fc911583e5091b8d27e9495bc7f8eb666ad3677";
   };
   kamailio-mod-tm = {
     version = "6.0.1-r2";
@@ -7461,7 +7461,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-tm-any" ];
-    sha256 = "b0f907c9a94165d889221131832b834a0be8d863bead1fbe514859301f592e2f";
+    sha256 = "0dcd266a21a3a5a52b01fe0196a8f24bc5c13d8a979edbee18954e04835848e0";
   };
   kamailio-mod-tmrec = {
     version = "6.0.1-r2";
@@ -7471,7 +7471,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-tmrec-any" ];
-    sha256 = "3d68cea74b74e1eeda8493a6e979ccf3504a78552d44e3e8d34d8d6cb67d114c";
+    sha256 = "5a7a6f5120fb08b00f87da504350d1c276fd9f0b9dc75c736b782fb22caa1e69";
   };
   kamailio-mod-tmx = {
     version = "6.0.1-r2";
@@ -7481,7 +7481,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-tmx-any" ];
-    sha256 = "41154d411ceb34be6c3e0de3595d608b74c877b7b7b4c73ba93efcc729bae8c5";
+    sha256 = "ffd9e72b2a7f35116bb6c900a552d1deb39086e7503065a2978ef697abf4e472";
   };
   kamailio-mod-topoh = {
     version = "6.0.1-r2";
@@ -7492,7 +7492,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-topoh-any" ];
-    sha256 = "53086ecefd7b0699f4c54a83e3b22cb8c3a081c6024e724eae41fc2b1a07bb30";
+    sha256 = "4e9ec48c3845b544e0c5fe843748334f4b7a7efcaf8c9f215037f24ac1797b93";
   };
   kamailio-mod-topos = {
     version = "6.0.1-r2";
@@ -7503,7 +7503,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-topos-any" ];
-    sha256 = "d94740d274817b5af5be196f6d5ed02cbb6b34cb46fbf68c02fe33b781be08be";
+    sha256 = "ed0f5941498ca5552e52b2f7af79090e2d74d838e4e7954c7c2512f946bd27f2";
   };
   kamailio-mod-topos-htable = {
     version = "6.0.1-r2";
@@ -7515,7 +7515,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-topos-htable-any" ];
-    sha256 = "5f1e6bc6009838bf4dcd85f56e5f77360c03b3a76d483d669605c70f37a095eb";
+    sha256 = "7bccaea1117994d2c7a2be5c6b07f6cae2900380a3ce52a512839f5f56256af0";
   };
   kamailio-mod-topos-redis = {
     version = "6.0.1-r2";
@@ -7527,7 +7527,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-topos-redis-any" ];
-    sha256 = "ef828341f3accf12e35a82701b64b4d5261a5e3d0321c225c03ed5ac392f89bb";
+    sha256 = "b8bbb7bfd2a3d9c7720f99b324350fe429bae7013929103c4a828a5239ff6231";
   };
   kamailio-mod-tsilo = {
     version = "6.0.1-r2";
@@ -7540,7 +7540,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-tsilo-any" ];
-    sha256 = "942b8f91c810670cf18537b88bbaad70397d10e51ada21e1df078aabce8e745c";
+    sha256 = "581475e1f6f0b3ae615e70684f2fd57f6773c9b06bfd04062b1ac88cd81d57af";
   };
   kamailio-mod-uac = {
     version = "6.0.1-r2";
@@ -7551,7 +7551,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-uac-any" ];
-    sha256 = "6970fbd464084bc6fa0d1a5cc4199d4b7b19c780ea9e0eaa5970196f0b3fc182";
+    sha256 = "bfa1ac3775b7e8d1d6e5d90dba78fe7129e50479e75a2f8a16873751bf452533";
   };
   kamailio-mod-uac-redirect = {
     version = "6.0.1-r2";
@@ -7562,7 +7562,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-uac-redirect-any" ];
-    sha256 = "4b53765d2eb58a9d08befa6edf43a86dc937bff934fca6ad64ccca154bf1a5ec";
+    sha256 = "79eb79a52570b34de89600be5e39a813709de4d278eb57ac857ab03c6e58f1fb";
   };
   kamailio-mod-uid-auth-db = {
     version = "6.0.1-r2";
@@ -7573,7 +7573,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-uid-auth-db-any" ];
-    sha256 = "6e825732a106c4e1ab026fe4e12e10f27e1f9cd7e3c7f7bd735bcc1d17d86b7d";
+    sha256 = "120ff7931efc63fd4c465592f65fc6918ec9963d4cc5311cbd0854cde60f74b2";
   };
   kamailio-mod-uid-avp-db = {
     version = "6.0.1-r2";
@@ -7583,7 +7583,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-uid-avp-db-any" ];
-    sha256 = "9e0e44a3b00292f93e05f099f4660898abb89a89101da617111597e358284f89";
+    sha256 = "fed5b483c60d752652c76181971a8b6ecd7baaea25bdb709a66048e9a74c2e82";
   };
   kamailio-mod-uid-domain = {
     version = "6.0.1-r2";
@@ -7593,7 +7593,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-uid-domain-any" ];
-    sha256 = "9adea8d881a4120b0cc95535340a7adad211b107ae7fd58b33ecf05bde0d93fa";
+    sha256 = "f743bf6cde711de4f69b15b46b07d1aaf89c670cc69f0d3a864887908035670b";
   };
   kamailio-mod-uid-gflags = {
     version = "6.0.1-r2";
@@ -7603,7 +7603,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-uid-gflags-any" ];
-    sha256 = "be2b444e68bbe2547029dc39b3a7e5bd0d76d04e9838847f09e05193bde888cc";
+    sha256 = "9e47a163aea1e8456607cfa1a8b463b7cf2e147ded3dc5d90cb82fdefc77f0f3";
   };
   kamailio-mod-uid-uri-db = {
     version = "6.0.1-r2";
@@ -7613,7 +7613,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-uid-uri-db-any" ];
-    sha256 = "3f8e5c937c5578d5858d1218c5a43c16a624e86f15105800896a807cf63c2ed5";
+    sha256 = "5aa753d5f1ce4d997f7e9d5015363928d8e6a05cdbb92695fd71c06a43c90e9b";
   };
   kamailio-mod-uri-db = {
     version = "6.0.1-r2";
@@ -7623,7 +7623,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-uri-db-any" ];
-    sha256 = "6f8a1e5967eec06108727a9e24f24cbe1429914f5ee2599c415162c711356ad9";
+    sha256 = "a754b0c1d90b8c3e9e8734cf6aa0230ce80ac1c45d4e7e7051a3650c0d5e4f82";
   };
   kamailio-mod-userblocklist = {
     version = "6.0.1-r2";
@@ -7633,7 +7633,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-userblocklist-any" ];
-    sha256 = "b99771b1630ae3257834edee798b2970fea2da36f014782f238991118f1bcaea";
+    sha256 = "a56e16db0c2c6ed785874e0e9ccd4664b7eebcc72e265d4acbcf192f26bbd7da";
   };
   kamailio-mod-usrloc = {
     version = "6.0.1-r2";
@@ -7643,7 +7643,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-usrloc-any" ];
-    sha256 = "69b75f94afe256ef7624fb3e37fb7cdbb7f65ae0de356a2e6654e94ae39dc3db";
+    sha256 = "1a511aac8c9998bc0df2ae5277e0daabf04f057446f877e06f1350279e346f15";
   };
   kamailio-mod-utils = {
     version = "6.0.1-r2";
@@ -7654,7 +7654,7 @@
       "libcurl4"
     ];
     provides = [ "kamailio-mod-utils-any" ];
-    sha256 = "766b315024e17d5de51a68de39234818df5fcbb224972700ec11f44a394dc4ba";
+    sha256 = "669a1f74348760085af6490d38b47f793d1455a0da72e14c189091a99b97bb59";
   };
   kamailio-mod-uuid = {
     version = "6.0.1-r2";
@@ -7665,7 +7665,7 @@
       "libuuid1"
     ];
     provides = [ "kamailio-mod-uuid-any" ];
-    sha256 = "de19fd0608cd1707d782e2a8a32b355da324776c32267f43377467ffa37c7f02";
+    sha256 = "fd7991dfb652ad13a0e07cb6a841d8afb93c9a2c536290cccaa6a80c125613cc";
   };
   kamailio-mod-websocket = {
     version = "6.0.1-r2";
@@ -7679,7 +7679,7 @@
       "libunistring"
     ];
     provides = [ "kamailio-mod-websocket-any" ];
-    sha256 = "53ffe3bc3a499fac1f7acd89e46c978a9f9a35996594c9c8adc0e469105e6277";
+    sha256 = "92029bca23751ff4c9899142e381dd230b7145efe6682dd7891df767813a7d1a";
   };
   kamailio-mod-xcap-client = {
     version = "6.0.1-r2";
@@ -7690,7 +7690,7 @@
       "libcurl4"
     ];
     provides = [ "kamailio-mod-xcap-client-any" ];
-    sha256 = "6e955590e5a8cc2bdc0d326de036a674f7703f21ba65f304a547b10951f085df";
+    sha256 = "fd74d3127c5e74b15eea3db5e4126009a8147c60167a0e6bcb6866551be1ecd6";
   };
   kamailio-mod-xcap-server = {
     version = "6.0.1-r2";
@@ -7702,7 +7702,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xcap-server-any" ];
-    sha256 = "48968fa01bd26b85707757b1023cf11b4ada868bf2f09c3cd58745addc87306e";
+    sha256 = "604097e7360abf983896fe966beba3247c5dca5f3702cb3fe72254856741d731";
   };
   kamailio-mod-xhttp = {
     version = "6.0.1-r2";
@@ -7713,7 +7713,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xhttp-any" ];
-    sha256 = "b9dd6d2e74f790982584375dabdcefce93479f5ec991eccc2da355488d0601c4";
+    sha256 = "71193dcdfacde2cca5c3496fa6e22d80d68d22802c359330dd7d4351553f9692";
   };
   kamailio-mod-xhttp-pi = {
     version = "6.0.1-r2";
@@ -7724,7 +7724,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xhttp-pi-any" ];
-    sha256 = "9c534e230322112265803682688f9e206a03aaba14131624716f9693366b2324";
+    sha256 = "c83f44d611300295381be6f52b3396a0df3d667a45724076d5ded754eb582470";
   };
   kamailio-mod-xhttp-prom = {
     version = "6.0.1-r2";
@@ -7735,7 +7735,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xhttp-prom-any" ];
-    sha256 = "81e7e8959a0bc28a4ef8d33e8666cce1a96d0deae7edd7bf84e15551018ae3df";
+    sha256 = "207b9f574b0939cc6c13d66828e6cc3bbc451e0d6bc52444225dd17890a1ee49";
   };
   kamailio-mod-xhttp-rpc = {
     version = "6.0.1-r2";
@@ -7746,7 +7746,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xhttp-rpc-any" ];
-    sha256 = "3c9a976134b807b433b87d517678be29c7253f0e296e475eb8ffba06e2a33f21";
+    sha256 = "6b9c7ced31a6257e77b83ef3d1b086a8e4be922a33b622375abde2411f28791b";
   };
   kamailio-mod-xlog = {
     version = "6.0.1-r2";
@@ -7756,7 +7756,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xlog-any" ];
-    sha256 = "0c065e73d1507eb9128426003c27eb27b735db00f56743bbdfb665e0616e4fb1";
+    sha256 = "3d7236b38999ef05c1564488e7c0483dc2565e3921c6b3bb1ed05d21930111b0";
   };
   kamailio-mod-xmlops = {
     version = "6.0.1-r2";
@@ -7766,7 +7766,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xmlops-any" ];
-    sha256 = "d9d21e3f788893075266aa7d65ff2f616cf30cf5dbf2e2ae27a4c77918467272";
+    sha256 = "2bc02a38259d0d3b8c2a8e4836c2da9c335a9c565bbada10a93be283ad81c025";
   };
   kamailio-mod-xmlrpc = {
     version = "6.0.1-r2";
@@ -7776,7 +7776,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xmlrpc-any" ];
-    sha256 = "136f3f8ee430ac5d6d5d93955d05d6286b2cc934e8647e16cfb7a3720cc02c13";
+    sha256 = "ecfba04da23114075e43d0d945b1231c5dc8070bc60e2d65574f453d8d138636";
   };
   kamailio-mod-xmpp = {
     version = "6.0.1-r2";
@@ -7788,7 +7788,7 @@
       "libexpat"
     ];
     provides = [ "kamailio-mod-xmpp-any" ];
-    sha256 = "f8daca028f3fcb24a7bc3a551049146961f02ade7eb7269cf1344d19de2fe1d0";
+    sha256 = "a289e1c0c27af74f45b1a5cbc422a5370611c8be03de728d32858d8d6cd9f905";
   };
   kamailio-mod-xprint = {
     version = "6.0.1-r2";
@@ -7798,7 +7798,7 @@
       "libc"
     ];
     provides = [ "kamailio-mod-xprint-any" ];
-    sha256 = "40f83af8cde72eb4c8c6591e1284e54096666d8db67dbbf34d22372e3e103b53";
+    sha256 = "e19f20b1871e058e07b2bd74136c8dc15b59269723cbe11e0c3b59beb0d4d5d9";
   };
   kamailio-util-kambdb-recover = {
     version = "6.0.1-r2";
@@ -7809,7 +7809,7 @@
       "libc"
     ];
     provides = [ "kamailio-util-kambdb-recover-any" ];
-    sha256 = "b5c15ba2fe2e8930f883046c8124f4a16b96a1e7f06c7fac87996e27afdbfabb";
+    sha256 = "247e55e457b1f9f2aa0e690813dec177e293ffbcd09900b9bed2533461455c76";
   };
   libctb = {
     version = "0.16-r3";
@@ -7819,14 +7819,14 @@
       "libstdcpp6"
     ];
     provides = [ "libctb-any" ];
-    sha256 = "42a54114f91ad74e028255ebc9958c2135a8510515810ecc6a997029d952048c";
+    sha256 = "679463aea01c9e389ef6043020df88dfad70693af7c444c5193a1cd3900f75a2";
   };
   libfreetdm = {
     version = "2021.08.30~8918ee1c-r3";
     filename = "libfreetdm-2021.08.30~8918ee1c-r3.apk";
     depends = [ "libc" ];
     provides = [ "libfreetdm-any" ];
-    sha256 = "19dcd2a54d73392e0354803c66e1d2325563ef884282032c9842628687731977";
+    sha256 = "9e77049116ed825223918cd5072e1bbc6c719ace2f728bdd181692d1255a4c1a";
   };
   libfreetdm-ftmod-analog = {
     version = "2021.08.30~8918ee1c-r3";
@@ -7836,7 +7836,7 @@
       "libfreetdm"
     ];
     provides = [ "libfreetdm-ftmod-analog-any" ];
-    sha256 = "90eed39876d06eddca0e1dd608187acc085448494d7a2ca30e44c0261d31b073";
+    sha256 = "a808c2fdb13a76f8778f8c4e0994938d0f55677fcdbb4743ccbdddc000d767f7";
   };
   libfreetdm-ftmod-analog-em = {
     version = "2021.08.30~8918ee1c-r3";
@@ -7846,7 +7846,7 @@
       "libfreetdm"
     ];
     provides = [ "libfreetdm-ftmod-analog-em-any" ];
-    sha256 = "1b8019cc0b3255f89e7fe27d912bd028dfa2a68f6534e1f8a7b296f522e93606";
+    sha256 = "72e8f22f9663f1288acd2db833065997ce9f521c9391283f2528ec48f372291e";
   };
   libfreetdm-ftmod-libpri = {
     version = "2021.08.30~8918ee1c-r3";
@@ -7857,7 +7857,7 @@
       "libpri"
     ];
     provides = [ "libfreetdm-ftmod-libpri-any" ];
-    sha256 = "d29ca56df38d34e3e0daed917ee1a42d05d762a88da20b2d44788f30a738c918";
+    sha256 = "a612f12a38da3dccf30dc58061cf6603463b99539ea6494db9f665c75b9c7996";
   };
   libfreetdm-ftmod-skel = {
     version = "2021.08.30~8918ee1c-r3";
@@ -7867,7 +7867,7 @@
       "libfreetdm"
     ];
     provides = [ "libfreetdm-ftmod-skel-any" ];
-    sha256 = "3c7dde938a6d8bc6fcc3f16aa3fd198489d9d4023004868a9783650c190b0bd5";
+    sha256 = "52c155d1f6a965ce2583640f7c320ce2c97c9a12eedbdcc7006bab5552ef52fc";
   };
   libfreetdm-ftmod-zt = {
     version = "2021.08.30~8918ee1c-r3";
@@ -7877,7 +7877,7 @@
       "libfreetdm"
     ];
     provides = [ "libfreetdm-ftmod-zt-any" ];
-    sha256 = "72b45651e512747378d6eef18757eca10d13ab470cb59c8264d3e62c6e4b87c7";
+    sha256 = "c10b1297e3b1540243a22a9baeaa04cecd58f663e3c23abfc76e9555af052658";
   };
   libiksemel = {
     version = "1.4-r2";
@@ -7887,7 +7887,7 @@
       "libgnutls"
     ];
     provides = [ "libiksemel-any" ];
-    sha256 = "ab90eb72ceb2e60b39d660c057b488d7b2aea15d2e185541df846a453889feb5";
+    sha256 = "10dae33d3a3b2885105d7495d96a992fa53659a5af62c9f8118e6cdbfb7d8f3d";
   };
   libks2 = {
     version = "2.0.6-r1";
@@ -7902,7 +7902,7 @@
       "libks"
       "libks-any"
     ];
-    sha256 = "275c42b2cbaedfeb856d42ebf9206d6fde235db9917148b6ed8812b7605322ec";
+    sha256 = "cfbe6738ba09cea49fed1bc135364a82ba8edeec322e70e7c2382d21c9a2cbbe";
   };
   libosip2-15 = {
     version = "5.3.1-r1";
@@ -7915,7 +7915,7 @@
       "libosip2"
       "libosip2-any"
     ];
-    sha256 = "f4967f911f55b5915713a69e1cbd91c165ddf9ba485683a9ee374c0aa3d9e039";
+    sha256 = "f02c648b8a3cecb7489dfb4010e105ce6a86eef16c2741ca43331c16c604c89a";
   };
   libpj = {
     version = "2.15.1-r1";
@@ -7929,7 +7929,7 @@
       "libuuid1"
     ];
     provides = [ "libpj-any" ];
-    sha256 = "e935174e6bbc0999fe9204b9dce9d467f127aa8d5296371f1491929fef685547";
+    sha256 = "73c32ef771694278c483bbff4ec8bf650d311068bb2a4937ec27c777751d2ee0";
   };
   libpjlib-util = {
     version = "2.15.1-r1";
@@ -7944,7 +7944,7 @@
       "libuuid1"
     ];
     provides = [ "libpjlib-util-any" ];
-    sha256 = "45467fda2ac91e78414e17207ef9d737807f6df203b6ee1d11c9d4c99a5c96cb";
+    sha256 = "85aec72fb9677a5134e0c76481b11fb742b20c98e2001439f20c4e3afce183af";
   };
   libpjmedia = {
     version = "2.15.1-r1";
@@ -7961,7 +7961,7 @@
       "libuuid1"
     ];
     provides = [ "libpjmedia-any" ];
-    sha256 = "8ce1c3ca3f20c49274d035fa601090ce0a05be090851be5b895c949a7ff098d8";
+    sha256 = "72b8390d879ececc2fd4de5a03266dbc2aa8413557a1cefc805da9953cb4c656";
   };
   libpjnath = {
     version = "2.15.1-r1";
@@ -7977,7 +7977,7 @@
       "libuuid1"
     ];
     provides = [ "libpjnath-any" ];
-    sha256 = "6dccf4442ac576d67c8a39b36ecf9b4369287ffacdc6d1045e78e1aa8603ecf1";
+    sha256 = "984682afa29455d716933cf4b68557c195b3fac4ce39de4c4ddf2e5c9af26d33";
   };
   libpjsip = {
     version = "2.15.1-r1";
@@ -7993,7 +7993,7 @@
       "libuuid1"
     ];
     provides = [ "libpjsip-any" ];
-    sha256 = "d6e545864d49220cce69f8f1c2d17d78bd2789fa5a1fe27b277f0a3570b28bc7";
+    sha256 = "bf5c4c66505fa4b09833e6d38c97e401749f06a5008f3f3efce672f83fe9431b";
   };
   libpjsip-simple = {
     version = "2.15.1-r1";
@@ -8010,7 +8010,7 @@
       "libuuid1"
     ];
     provides = [ "libpjsip-simple-any" ];
-    sha256 = "db8868e4f8e6d08361a3e0cf47ce13e33a039fa39e3302295a4b8bfe35f7fd8a";
+    sha256 = "e2d3396e27d2b6b4e7a873d223adccbb70d6fe88d7624eb0a99b57a93e2f0d52";
   };
   libpjsip-ua = {
     version = "2.15.1-r1";
@@ -8029,7 +8029,7 @@
       "libuuid1"
     ];
     provides = [ "libpjsip-ua-any" ];
-    sha256 = "7b7dcba24a99f1131cbc6b4f86a16cea814e76c4b72e223f5d3f592ee3555d3a";
+    sha256 = "0d78d2ecadca3d67d9b2d0926e5f54eadfdd8d22592fdaf88c405b97a52ec5f7";
   };
   libpjsua = {
     version = "2.15.1-r1";
@@ -8050,7 +8050,7 @@
       "libuuid1"
     ];
     provides = [ "libpjsua-any" ];
-    sha256 = "c21b62c85cbffa7ce93acc5f429837798a340af03b36ac7cf1a70e40ff381f15";
+    sha256 = "24eb9df522458068889988e2a67a17a83b611a9f8e733cd872d2966ff739e8ce";
   };
   libpjsua2 = {
     version = "2.15.1-r1";
@@ -8072,7 +8072,7 @@
       "libuuid1"
     ];
     provides = [ "libpjsua2-any" ];
-    sha256 = "77b76822cfa9bf330f435261a1d0445c524b7da0e1e31dfa3e3bbdc179cfbfd7";
+    sha256 = "e26524e0ffa49734c329ae26114930c7a4f12fbf923f8a60fc8bdb169be8d8e4";
   };
   libpri = {
     version = "1.6.1-r1";
@@ -8082,7 +8082,7 @@
       "libc"
     ];
     provides = [ "libpri-any" ];
-    sha256 = "5818dae744b7f429a5a147ee2044d2b9835cf62affb36e76acd26ecd9810183c";
+    sha256 = "614d341f20f88be6f5f696eb45f91bb3bd77c33b204ea8da0405ad11f78e6c10";
   };
   libre2 = {
     version = "3.16.0-r1";
@@ -8096,7 +8096,7 @@
       "libre"
       "libre-any"
     ];
-    sha256 = "170b2992aff168b9e42e59ef84c2b9a6f6a63133f84cd0624772d29415ec7179";
+    sha256 = "1a1e700d422b7fefd7e0031d4754b1de898bf9a8e4108da31ce99c8cd06d5ded";
   };
   libspandsp = {
     version = "0.0.6-r4";
@@ -8106,7 +8106,7 @@
       "libtiff6"
     ];
     provides = [ "libspandsp-any" ];
-    sha256 = "7f0bb7e75228fee9c1a86edda237351d6de65619e2ed09fed37f38168429882c";
+    sha256 = "8451f811fa5c0c1b32666915bacb78870e9205ef225b402ea6e7bbf79d257655";
   };
   libspandsp3-3 = {
     version = "2025.07.07~79776016-r1";
@@ -8120,7 +8120,7 @@
       "libspandsp3"
       "libspandsp3-any"
     ];
-    sha256 = "319f30fbb5997ea406d13ab591a0f3d5acd67fe1a478be778784dae43260cf7f";
+    sha256 = "5b945e12aba5850d4058fbf1e20b66eddac95d0f75c0961326872aef43d9bfd6";
   };
   libsrtp2-1 = {
     version = "2.6.0-r1";
@@ -8133,7 +8133,7 @@
       "libsrtp2"
       "libsrtp2-any"
     ];
-    sha256 = "21db3d1b5c4002dda951d98abb0015b4d870edfd69ad4a76b11934b1e5d7b7ff";
+    sha256 = "80cf4b5ba1f560422f902f2c5f54827e1edff2cdc7fe3f6b78c16786dd472ff8";
   };
   miax = {
     version = "1.4-r4";
@@ -8143,7 +8143,7 @@
       "libpthread"
     ];
     provides = [ "miax-any" ];
-    sha256 = "74eb5a3c01f842e5ae1d28996d91bf8d8334abd0c8d9122c970d5b96bdb8fa57";
+    sha256 = "49af7a9cce2487ba70c52d0289db64bcb86c0420527c32f4007fd86dfe9b64f0";
   };
   pcapsipdump = {
     version = "2020.03.03~157-r1";
@@ -8154,7 +8154,7 @@
       "libstdcpp6"
     ];
     provides = [ "pcapsipdump-any" ];
-    sha256 = "b14cd57e944a26a27d60558e3e581adca7b972c4844fe8c9a28d031eb9a990d2";
+    sha256 = "9b59c85eda4e975480e100ca44c24574512ec5b5aabb85632d31305bfc807e0b";
   };
   rtpengine = {
     version = "11.5.1.49-r1";
@@ -8183,7 +8183,7 @@
       "zlib"
     ];
     provides = [ "rtpengine-any" ];
-    sha256 = "1486ef5604fa2ca74d8add68c1653f1fcd6200a473fd680031a19a63e7ee8f73";
+    sha256 = "28f21fd212ef7871d0a6fcc0b0624940e6ea33ba1e3c30f1b3e18fa884c896b3";
   };
   rtpengine-no-transcode = {
     version = "11.5.1.49-r1";
@@ -8208,7 +8208,7 @@
       "zlib"
     ];
     provides = [ "rtpengine-no-transcode-any" ];
-    sha256 = "041ebe92c2d7904bcc35974333418f3b02494183019a84a569e8a5ccbaa818ea";
+    sha256 = "7bb33ed15e46738440e2dc32bddfa9616ecc2688f19e91d9d8074712013ddd6f";
   };
   rtpengine-recording = {
     version = "11.5.1.49-r1";
@@ -8223,7 +8223,7 @@
       "libopenssl3"
     ];
     provides = [ "rtpengine-recording-any" ];
-    sha256 = "3c1fb04fe26252f696b7998cb43872adde0f8cdc7d381be4744f9881730920a4";
+    sha256 = "fe469fe067b0c815046520ab4ecaa80bdd4eb5e6781e1ee0970c3688bb089543";
   };
   rtpproxy = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8236,7 +8236,7 @@
       "libsrtp2-1"
     ];
     provides = [ "rtpproxy-any" ];
-    sha256 = "196a2c8b57d1659b167bc911c836206587d4f3bf8db328c02ab1b1e205626e83";
+    sha256 = "81df2f9c9bcb8c8aed803d57c363cbbc5985bb7c68962aac386e1e3001485533";
   };
   rtpproxy-mod-acct-csv = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8246,7 +8246,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-csv-any" ];
-    sha256 = "6ba1c2fbad184c1a54af78cc0324ad79d4eec5c29732490a9bf0eb64f373a92b";
+    sha256 = "779c7fe3beefba9cf52e8f3c972394f20f04b9bdc0d287cdb549f08a3b51887a";
   };
   rtpproxy-mod-acct-rtcp-hep = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8256,7 +8256,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-mod-acct-rtcp-hep-any" ];
-    sha256 = "7d6979ac4f883c4dd1c338f597cfbf51f380a55272556859a086078fbc2e88fe";
+    sha256 = "e4ea830434768686839be2c9ea83057fcd36e28f1ef1ac4f077864c59c036efe";
   };
   rtpproxy-util-extractaudio = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8269,7 +8269,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-util-extractaudio-any" ];
-    sha256 = "0cb7250f2be2cc1493cf2e7732e23e17290922e370e12cd99f3e130f7e16fd27";
+    sha256 = "2c2e0e170be0b4dc22b4af41108ee1f18cd09788b8285c6660cb79ca6431f153";
   };
   rtpproxy-util-makeann = {
     version = "2025.11.04~4909e7b7-r1";
@@ -8280,7 +8280,7 @@
       "rtpproxy"
     ];
     provides = [ "rtpproxy-util-makeann-any" ];
-    sha256 = "953c685b7a8e83b7f098fbdadb70214aaa83750cd5410f2466beae89648d4779";
+    sha256 = "2670efcadd3ce813e856b9e0774b753164e2ac07186f4676d4c00950ba3a2fb3";
   };
   signalwire-client-c2 = {
     version = "2.0.3-r1";
@@ -8295,7 +8295,7 @@
       "signalwire-client-c"
       "signalwire-client-c-any"
     ];
-    sha256 = "9a22e8067511d5076d8627ca40bf2d6b09a12b16de783738d4fe8675523f8012";
+    sha256 = "609ffda9de2b66f04e551a6900dd636bf414d2e1cd5758ace755f41430ab206c";
   };
   sipgrep = {
     version = "2.2.0-r2";
@@ -8306,20 +8306,7 @@
       "libpcre2"
     ];
     provides = [ "sipgrep-any" ];
-    sha256 = "bb1deca7565f34c43f65d4030187eb5a1560af8601cc5b55432f0dd9acbb136a";
-  };
-  sipp = {
-    version = "3.7.5-r1";
-    filename = "sipp-3.7.5-r1.apk";
-    depends = [
-      "libc"
-      "libncurses6"
-      "libpcap1"
-      "libpthread"
-      "libstdcpp6"
-    ];
-    provides = [ "sipp-any" ];
-    sha256 = "ddacb1c64ab567055e1d52e1e24b78d45f90163401e8c22a8c761bb9c7ead43b";
+    sha256 = "e3b02583e76a90495fa51e3f083356bc548754bf44c9ab39d693635834dd6686";
   };
   siproxd = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8331,7 +8318,7 @@
       "libpthread"
     ];
     provides = [ "siproxd-any" ];
-    sha256 = "65e9778fb0b0018302c16c9b62b071e3aca98cf53f76802e3e0536fefc2ee8ff";
+    sha256 = "9369aa4bdbf5b30b4322364476d189cc141451232794a458c127358c04202f6c";
   };
   siproxd-mod-blacklist = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8342,7 +8329,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-blacklist-any" ];
-    sha256 = "e3693827a4393efa2cab0c2c8dee896d438a715d3345a113d1e15d575205b15d";
+    sha256 = "4d800d55d329bc6b655760c72b3802bb33162e049283cd8c5941aee436984b3e";
   };
   siproxd-mod-codecfilter = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8352,7 +8339,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-codecfilter-any" ];
-    sha256 = "b0b574f407ccf82b15732b71d06117256e3a2545b8740e53b896e1109b939f06";
+    sha256 = "4dd3913603b0896424f4a554479b9e4a2d2dd09ab861ceba25224785f9de32fe";
   };
   siproxd-mod-defaulttarget = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8362,7 +8349,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-defaulttarget-any" ];
-    sha256 = "25011f7a9ca01eff4887ca13d998823da39a08430a4554e8a51aa37b897ec33c";
+    sha256 = "e569be9ec28821e37b9916c80923087611caa3a46cea4719ab81af5ebafa98cf";
   };
   siproxd-mod-demo = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8372,7 +8359,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-demo-any" ];
-    sha256 = "07fc3d165576845a6f9a19f29bbf753a9220e5435eb7be3d37333db43fc3790c";
+    sha256 = "f4624bf41c018f5022a295c98f6b267a8037ec1454b4041c826ab5dc16eb3463";
   };
   siproxd-mod-fix-DTAG = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8382,7 +8369,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-fix-DTAG-any" ];
-    sha256 = "146a13100082332b42492fedb8ede8d31f2a2743d4964dd774c69b86da7786bd";
+    sha256 = "29af300d177256d7bf2c2314521914f1c57e5b444193f7e43efe91875a789265";
   };
   siproxd-mod-fix-bogus-via = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8392,7 +8379,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-fix-bogus-via-any" ];
-    sha256 = "f75ead316bfdab5c5e52c6b15cb02187a0d72f0f09e750fc203355b83ab5bfd9";
+    sha256 = "39adb986269604f6446b4671a7489dda0789949d221e600d397eb7212378d7e3";
   };
   siproxd-mod-fix-fbox-anoncall = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8402,7 +8389,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-fix-fbox-anoncall-any" ];
-    sha256 = "753805946c52dee598822cbc63d044ebd81ebabde9cb542a94af3d2068f78a67";
+    sha256 = "236bfdda09b0f73f2eb18fdfd775e11c8fe31a1efa553c7c6efd38428a64c328";
   };
   siproxd-mod-logcall = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8412,7 +8399,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-logcall-any" ];
-    sha256 = "233c9c97cfb663d52f231d698e9f6cf77fffc359d0baeee1fc9957d3a5dd258d";
+    sha256 = "7cdcdaae8350d78e3d8e45b07fc0092bc0d29b6ee20bd6dc06ef97412316a15a";
   };
   siproxd-mod-prefix = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8422,7 +8409,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-prefix-any" ];
-    sha256 = "c0e43ccfd0d9edcc85aad557837daa1fc8588ec3f6c417f56a2b785c6f087651";
+    sha256 = "c2b01351b3209f99518d442192f1b3b4a38c1fa85a34fbc4e8be7a3be12d5777";
   };
   siproxd-mod-regex = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8432,7 +8419,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-regex-any" ];
-    sha256 = "453d5867cfac264e174ead2dd65003f0133193746620fed3d665fe255f357be3";
+    sha256 = "37650bfa0a589520ee979838ca1d2f6576d3ba89f29ed67a8cbed5b1f36bfdd9";
   };
   siproxd-mod-shortdial = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8442,7 +8429,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-shortdial-any" ];
-    sha256 = "d7179527ab9932f1f74524928919c4b9e00663db24092bd2dce933598f96b0e1";
+    sha256 = "fc4f935dc43619625ead63cb369ad2994e3949e31fe6f6085b03bb76856ee339";
   };
   siproxd-mod-siptrunk = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8452,7 +8439,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-siptrunk-any" ];
-    sha256 = "8fdc87963984e9002ae3160b9d42636a858088112f3eca48fe86357b7baf5eef";
+    sha256 = "bd6401ac1c681998e63c8ae5ce75e68663ca792e4ba86cfe6c6b83458793120c";
   };
   siproxd-mod-stats = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8462,7 +8449,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-stats-any" ];
-    sha256 = "0937e4ed4127d8ee4160e1680da761dcdb72ac8688b2c1013979710955953e16";
+    sha256 = "1cf3faeff08a113f82edfa3dfb904a54b7b1986a0cfea0bd2cdeef3661f44562";
   };
   siproxd-mod-stripheader = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8472,7 +8459,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-stripheader-any" ];
-    sha256 = "8182b6755cfa76d6805b68e5d53207b3320b43f796d9f0e9aea418186084979c";
+    sha256 = "483c119abae4988addfcd3a114431d119148c135412ca53b264b60f2cc08ec0f";
   };
   siproxd-mod-stun = {
     version = "2025.07.24~0bb5dd4a-r1";
@@ -8482,7 +8469,7 @@
       "siproxd"
     ];
     provides = [ "siproxd-mod-stun-any" ];
-    sha256 = "946c9ba4a1c43eee91dc694ce58ef895211c8aa262bd94929207d7b88298a342";
+    sha256 = "7fa008aeeec8896b9b96f2907c36003cc8e354bc79f57e1ad59ea75df59c3f28";
   };
   sngrep = {
     version = "1.6.0-r1";
@@ -8496,7 +8483,7 @@
       "zlib"
     ];
     provides = [ "sngrep-any" ];
-    sha256 = "5b35c0cbc01e935b027cc3206b4c29ac114f50ec7d663bb67ac4ef161c984e6b";
+    sha256 = "019b73c4f78a8941c73e29536bdbc2e1f275838f304ba2495b824008736ca223";
   };
   sofia-sip0 = {
     version = "1.13.17-r2";
@@ -8510,7 +8497,7 @@
       "sofia-sip"
       "sofia-sip-any"
     ];
-    sha256 = "c41506cdd03f17c3d0aaf14fe58fa78f6c380f88d2dd608056d726b503b6bd20";
+    sha256 = "1a59a5972467716181d970f29476b20aac20273b92ef218dc9f223307667e0bb";
   };
   yate = {
     version = "2024.09.03~d009381e-r1";
@@ -8521,7 +8508,7 @@
       "libstdcpp6"
     ];
     provides = [ "yate-any" ];
-    sha256 = "4dc32a87a5bc67509b79deb5d4e1feaecda8861ee1ecc3476d1e101880df467d";
+    sha256 = "9218b3bd558c0b6aa82038bdd0e40a6b050f679158de4ca458c6eaa1d6f4c766";
   };
   yate-mod-accfile = {
     version = "2024.09.03~d009381e-r1";
@@ -8531,7 +8518,7 @@
       "yate"
     ];
     provides = [ "yate-mod-accfile-any" ];
-    sha256 = "17b71ef56ddfe477dac528dbac5d3418c839d1dfc06233d74b2166dd8d33cb25";
+    sha256 = "875bc53b1c2c044fdb6effece671cdac296cfec915f98b29f27f570815bf3a8a";
   };
   yate-mod-alsachan = {
     version = "2024.09.03~d009381e-r1";
@@ -8542,7 +8529,7 @@
       "yate"
     ];
     provides = [ "yate-mod-alsachan-any" ];
-    sha256 = "82861a899f5acf3a8e708d72a4b2a87f58cb84646e8c675337456fe247c0384c";
+    sha256 = "20bac727b4843a50da798a7bebe338aebc6eb2c24fdab279009a9807b8e94bc7";
   };
   yate-mod-analog = {
     version = "2024.09.03~d009381e-r1";
@@ -8552,7 +8539,7 @@
       "yate"
     ];
     provides = [ "yate-mod-analog-any" ];
-    sha256 = "e57e6bbeaccc8f2b1c832a574f66f8fa3e5994ed213addb5b24ea6c3b9d73f11";
+    sha256 = "89b925728b7aba1470680ac4856050951d2caf98ed01c868f490ccb5a3bc29df";
   };
   yate-mod-analogdetect = {
     version = "2024.09.03~d009381e-r1";
@@ -8562,7 +8549,7 @@
       "yate"
     ];
     provides = [ "yate-mod-analogdetect-any" ];
-    sha256 = "4dbc7b1dd231f6c860863c53c81f8650c703db79ed40f1d314b27d5268a8c474";
+    sha256 = "9195f541b7b92d461e5b10f8d6edb9051014b118f64f550c1e73e7850627ecdd";
   };
   yate-mod-analyzer = {
     version = "2024.09.03~d009381e-r1";
@@ -8572,7 +8559,7 @@
       "yate"
     ];
     provides = [ "yate-mod-analyzer-any" ];
-    sha256 = "739d404fb088557874dedc5190db6091ea1a00dec7c114b578b2e1c2017f68e7";
+    sha256 = "a4cd2a1d4a19b09a07211d8df51705a657ab2b8f71457c7a9cd8a5a1928ff0ae";
   };
   yate-mod-cache = {
     version = "2024.09.03~d009381e-r1";
@@ -8582,7 +8569,7 @@
       "yate"
     ];
     provides = [ "yate-mod-cache-any" ];
-    sha256 = "3e059b9f579881eea5135616bc22e6d865e8b61eb8361124f9873bee9dde1f7b";
+    sha256 = "41a41ecf5a7fd1d706b9ce22e988d0bf343b0c8d3f232bb90b2aa0d632901d5e";
   };
   yate-mod-callcounters = {
     version = "2024.09.03~d009381e-r1";
@@ -8592,7 +8579,7 @@
       "yate"
     ];
     provides = [ "yate-mod-callcounters-any" ];
-    sha256 = "aebee4a14bd8942cbef5d1e0e07b04c57f3c0d38e9c1b5ead2912fe6f6d99dd7";
+    sha256 = "3058c18cc3ac1382a68db1167016259e4079fc2ffb98af147bac53161c0f03cc";
   };
   yate-mod-callfork = {
     version = "2024.09.03~d009381e-r1";
@@ -8602,7 +8589,7 @@
       "yate"
     ];
     provides = [ "yate-mod-callfork-any" ];
-    sha256 = "60c5c705eb0ad2abf513caf249cc2d142bccb9965c0afccf719e9b2904bd61ca";
+    sha256 = "08539634a5c1201aa783fbe703e7bd6f4d0c1801775d29d177dda2df1e60c403";
   };
   yate-mod-callgen = {
     version = "2024.09.03~d009381e-r1";
@@ -8612,7 +8599,7 @@
       "yate"
     ];
     provides = [ "yate-mod-callgen-any" ];
-    sha256 = "52aa25318cb59f9515b69bf2563214be6845ae4bec022bb1f805a3e422a38e98";
+    sha256 = "551766fda3fe965a3d7b682e47a34463527ce6f8cb99def498bbb24f81744e41";
   };
   yate-mod-camel-map = {
     version = "2024.09.03~d009381e-r1";
@@ -8622,7 +8609,7 @@
       "yate"
     ];
     provides = [ "yate-mod-camel-map-any" ];
-    sha256 = "02e1d0619fce800590cccf627f70b741c3195bd7760d28e51f1395442f5a2ed5";
+    sha256 = "8bb1f9805d58ff316618ac48d14cf3b8e493070bce58092d27c7d260db2649c5";
   };
   yate-mod-ccongestion = {
     version = "2024.09.03~d009381e-r1";
@@ -8632,7 +8619,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ccongestion-any" ];
-    sha256 = "5ed4ded1c41e3997c464d6bd0d00f0a63f6b0924d4bf34f7af9bc6364b0c4253";
+    sha256 = "a27cffc373ab95478a3949be195f871402dfe1b26461e4bcc27df1968c4dc40d";
   };
   yate-mod-cdrbuild = {
     version = "2024.09.03~d009381e-r1";
@@ -8642,7 +8629,7 @@
       "yate"
     ];
     provides = [ "yate-mod-cdrbuild-any" ];
-    sha256 = "5cee71a40b0012719f98cad20e2921f9a3a761603afbb39fcfc4ed4e0cf4b039";
+    sha256 = "5e2890c83b2da0689436d3943fbdcb1955f71f25e9e05b3385db68f982a94b0b";
   };
   yate-mod-cdrcombine = {
     version = "2024.09.03~d009381e-r1";
@@ -8652,7 +8639,7 @@
       "yate"
     ];
     provides = [ "yate-mod-cdrcombine-any" ];
-    sha256 = "c69444ca3e2404e41539c0698e2ba30a02bc7a1ab650b263239c58168337de07";
+    sha256 = "61a213e1ab97d7fde59616b48990cb9ac1dc4e5ab78c559d655cde20ef6731e4";
   };
   yate-mod-cdrfile = {
     version = "2024.09.03~d009381e-r1";
@@ -8662,7 +8649,7 @@
       "yate"
     ];
     provides = [ "yate-mod-cdrfile-any" ];
-    sha256 = "57bbdfe3fda338e2a80e2d803ad082f02e15cbf840c4137c25a067291dde5ab8";
+    sha256 = "8dd343495c6221fe5e6898fce4e2faada963404f8f44bdba3d07fe2bb55a34b1";
   };
   yate-mod-ciscosm = {
     version = "2024.09.03~d009381e-r1";
@@ -8672,7 +8659,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ciscosm-any" ];
-    sha256 = "176ac57f634be01b2aece69aec5ecbf176e89ca40a309142cfe4ef3c1cd9ee27";
+    sha256 = "cf1dc21f4adac34d91670b2b416f22b02784de879ca63edb1ace520917523bda";
   };
   yate-mod-clustering = {
     version = "2024.09.03~d009381e-r1";
@@ -8682,7 +8669,7 @@
       "yate"
     ];
     provides = [ "yate-mod-clustering-any" ];
-    sha256 = "a242f01f8d9066c5c3b6fea976c3741f5c8050f59d12cb05bc5cefcf4dded633";
+    sha256 = "626e6b05a21a056abdc1b0bc12102ea58a40b35ed6876453ef0c84ec76b835ee";
   };
   yate-mod-conference = {
     version = "2024.09.03~d009381e-r1";
@@ -8692,7 +8679,7 @@
       "yate"
     ];
     provides = [ "yate-mod-conference-any" ];
-    sha256 = "69023a97cac7679045ac18457e4b218fa9881b7cc5ba551c0c93ae1577d2563c";
+    sha256 = "ff7871b75f495821b19c7453c2ec4b956fabfc0b4d63e99a6be4679b798ca41a";
   };
   yate-mod-cpuload = {
     version = "2024.09.03~d009381e-r1";
@@ -8702,7 +8689,7 @@
       "yate"
     ];
     provides = [ "yate-mod-cpuload-any" ];
-    sha256 = "9b05e36da770afe28bb8ee9c449576ca96e1942c3578e4d4e6b100f851a36557";
+    sha256 = "d586077cd75d1acb81a226175943869f8586de5643784281ae33887f56929b22";
   };
   yate-mod-dbpbx = {
     version = "2024.09.03~d009381e-r1";
@@ -8712,7 +8699,7 @@
       "yate"
     ];
     provides = [ "yate-mod-dbpbx-any" ];
-    sha256 = "25ba40add231fb3186f28c45b0585387a938ce5bb8e8692d6d99cc1b3dc700ec";
+    sha256 = "a42195b5b8eb39997bd6b21a1187ba910f27f50caf0f1ab3e473f45252418bdb";
   };
   yate-mod-dbwave = {
     version = "2024.09.03~d009381e-r1";
@@ -8723,7 +8710,7 @@
       "yate-mod-wavefile"
     ];
     provides = [ "yate-mod-dbwave-any" ];
-    sha256 = "6ac0b7b50bed04d31226316529767d7216cd622b9b16a9f81283520b129f501e";
+    sha256 = "0716b9d3675dbe2054f0a4f574c2a0a65954cb3124a3d54feab63f2b8f19546e";
   };
   yate-mod-dumbchan = {
     version = "2024.09.03~d009381e-r1";
@@ -8733,7 +8720,7 @@
       "yate"
     ];
     provides = [ "yate-mod-dumbchan-any" ];
-    sha256 = "97abdb05d34ea0ebf7fb577a2d21d21f578e1db265bcdf3086bc3b928cfe9512";
+    sha256 = "67cd7da00a37e975231fed330badb6135e1d02706b39112e11084a33749a126f";
   };
   yate-mod-enumroute = {
     version = "2024.09.03~d009381e-r1";
@@ -8743,7 +8730,7 @@
       "yate"
     ];
     provides = [ "yate-mod-enumroute-any" ];
-    sha256 = "ecda3898bddd413c062c8807d648ceee84abdc7f6d6dacd173a62756d7b8d8b4";
+    sha256 = "1962f57e41e1b6b009fb69380f163d4fbbadae20279713b0e6595e31291b80bd";
   };
   yate-mod-eventlogs = {
     version = "2024.09.03~d009381e-r1";
@@ -8753,7 +8740,7 @@
       "yate"
     ];
     provides = [ "yate-mod-eventlogs-any" ];
-    sha256 = "6de7f4eff9071c75a7f9de18f7173cfe03be902e005159e4a351ed1e01235a5d";
+    sha256 = "13371269389bacd0eef0722e3cde60d2a7588edc71281d0335be2042aed1881f";
   };
   yate-mod-extmodule = {
     version = "2024.09.03~d009381e-r1";
@@ -8763,7 +8750,7 @@
       "yate"
     ];
     provides = [ "yate-mod-extmodule-any" ];
-    sha256 = "6117a093e516500c14ccc322189ee297cbc6de99d752c852364cfb5f30816098";
+    sha256 = "532707e9cb101a921252ffe86a58e0027852a8336fad22296a87309338c0c763";
   };
   yate-mod-faxchan = {
     version = "2024.09.03~d009381e-r1";
@@ -8774,7 +8761,7 @@
       "yate"
     ];
     provides = [ "yate-mod-faxchan-any" ];
-    sha256 = "e76ec9450cafa8380beb0bcc4e48b9cc0214a82e13c61e3755b075e3b6f41941";
+    sha256 = "8d631a9ca75e69d0849813e3c018550391426077cde10a7aa7a7fa3e3debb9f8";
   };
   yate-mod-fileinfo = {
     version = "2024.09.03~d009381e-r1";
@@ -8784,7 +8771,7 @@
       "yate"
     ];
     provides = [ "yate-mod-fileinfo-any" ];
-    sha256 = "1042c76d7255c1648459226fac08529407b6739f8d9d2283f95e18b962242b46";
+    sha256 = "ef88b8a079aff83fc10622b9a5e844ca09495b7e43659809af79c2e3662ef45e";
   };
   yate-mod-filetransfer = {
     version = "2024.09.03~d009381e-r1";
@@ -8794,7 +8781,7 @@
       "yate"
     ];
     provides = [ "yate-mod-filetransfer-any" ];
-    sha256 = "63fa2d4914cbea881129142941314815fb509b60de3b96815978f1555bd7162e";
+    sha256 = "716fb931de091ebb1d146317f687343f6f4caa14797ef49e553714373c8a25cd";
   };
   yate-mod-g722webrtc = {
     version = "2024.09.03~d009381e-r1";
@@ -8804,7 +8791,7 @@
       "yate"
     ];
     provides = [ "yate-mod-g722webrtc-any" ];
-    sha256 = "57135e440b7366d044415151913e0c6486815865c4fcab96415d6f96e3510d62";
+    sha256 = "fa9837f462d10dc7f3eb3a9f06b51c4a0a0bb7f234596b93ffe1acd533c1afd0";
   };
   yate-mod-gvoice = {
     version = "2024.09.03~d009381e-r1";
@@ -8814,7 +8801,7 @@
       "yate"
     ];
     provides = [ "yate-mod-gvoice-any" ];
-    sha256 = "bab8f54b9536d32336c7c70f151f66485e10c3848e7b56512950f1a48bb69502";
+    sha256 = "1c1a17341572eeba89970b28248137d909dc4d628257e73fbb693ccda6fda671";
   };
   yate-mod-heartbeat = {
     version = "2024.09.03~d009381e-r1";
@@ -8824,7 +8811,7 @@
       "yate"
     ];
     provides = [ "yate-mod-heartbeat-any" ];
-    sha256 = "99be092f83fabe4c393c7693ad190031b0c4675a89dada7c6f5fbc24255c293b";
+    sha256 = "5b5823e4bcca917c00d074efbbf5eb494f9acdb3d48319e4dff03971945b1ac2";
   };
   yate-mod-ilbccodec = {
     version = "2024.09.03~d009381e-r1";
@@ -8834,7 +8821,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ilbccodec-any" ];
-    sha256 = "3c152c370a66fb575b0f47c57fdf92f76b29af702b6d39540f7d8dd7783c1665";
+    sha256 = "f472081de0efc8f393cd398a97009e12d49134bac2862201fe212ceaf1aad386";
   };
   yate-mod-ilbcwebrtc = {
     version = "2024.09.03~d009381e-r1";
@@ -8844,7 +8831,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ilbcwebrtc-any" ];
-    sha256 = "e400db5687b4813a3ef127ac9ef95c1295ff873a9665312bcbcf3d1106fac5df";
+    sha256 = "b99a66dfbd4f5d7e7813d4e629721a43e3611fb51d3ffcbe3f846d956e197090";
   };
   yate-mod-isaccodec = {
     version = "2024.09.03~d009381e-r1";
@@ -8854,7 +8841,7 @@
       "yate"
     ];
     provides = [ "yate-mod-isaccodec-any" ];
-    sha256 = "4974dafb29c1aac7fbd24be2db4e8be86aeea2f53fe2c421e988eda676cce81f";
+    sha256 = "fa0d67570da42f96af009c1661ed53fcdefc6d73bc7c34124c144d9c3113b960";
   };
   yate-mod-isupmangler = {
     version = "2024.09.03~d009381e-r1";
@@ -8864,7 +8851,7 @@
       "yate"
     ];
     provides = [ "yate-mod-isupmangler-any" ];
-    sha256 = "1023e48e7a9eebf7befafcf74f1bede36e45b3019c5271bcf0713c9684dce0ae";
+    sha256 = "65c90c54af3ac222b48cb53f558436a6ea91171d909b05e76f104365b448aa8e";
   };
   yate-mod-jabberclient = {
     version = "2024.09.03~d009381e-r1";
@@ -8874,7 +8861,7 @@
       "yate"
     ];
     provides = [ "yate-mod-jabberclient-any" ];
-    sha256 = "d3ec76673e3bc858c4c7b1f2cabcb330ac88f724e8affb099d3d789a03d51201";
+    sha256 = "b432e41d4e44a677ccf3cd238230e0c5e454ecb42b013d1e1c66559586c6bb4f";
   };
   yate-mod-jabberserver = {
     version = "2024.09.03~d009381e-r1";
@@ -8884,7 +8871,7 @@
       "yate"
     ];
     provides = [ "yate-mod-jabberserver-any" ];
-    sha256 = "4c87e85b53e321bd0ca1038e055890645f53679d35a9c3ca0c98ac4b8a5ccb0e";
+    sha256 = "85bbc8ccdb30c7baf7a3d293db12033cf81bab66f556e1f1e4213572ef2f568a";
   };
   yate-mod-javascript = {
     version = "2024.09.03~d009381e-r1";
@@ -8894,7 +8881,7 @@
       "yate"
     ];
     provides = [ "yate-mod-javascript-any" ];
-    sha256 = "f54a792afcbb1127ea57869f568bbf7b0b831a52e068bb39a23b43c52e4b1ff2";
+    sha256 = "8949d70e7b2d8831b57a8ad5824ec8beaed1e0df942b4f5c075111abbec65313";
   };
   yate-mod-jbfeatures = {
     version = "2024.09.03~d009381e-r1";
@@ -8904,7 +8891,7 @@
       "yate"
     ];
     provides = [ "yate-mod-jbfeatures-any" ];
-    sha256 = "dd0557a984fdb4ee4e218d866472db5723bf2a2c362222d462cbf4b8402ab29d";
+    sha256 = "de76b12130d306441acfa356243b37c947ead88f376da95b47238ecb5353e6e1";
   };
   yate-mod-lateroute = {
     version = "2024.09.03~d009381e-r1";
@@ -8914,7 +8901,7 @@
       "yate"
     ];
     provides = [ "yate-mod-lateroute-any" ];
-    sha256 = "02c75df1d7ec43fd9b2c39846c080ba9afd9f37bad3549ac57cdfdf68780385f";
+    sha256 = "6ff932dda2c84d61de580ee6b4618d5c3d71fdeea64b5571908556cfc7f86c27";
   };
   yate-mod-mgcpca = {
     version = "2024.09.03~d009381e-r1";
@@ -8924,7 +8911,7 @@
       "yate"
     ];
     provides = [ "yate-mod-mgcpca-any" ];
-    sha256 = "a7ffd8a113f73547e34f721a86fa1de42b647e07ee0392ee6637aaafa2b3494c";
+    sha256 = "1017a1c00c60742016cca91e81e2e4879ad79400b27b04fee08af90d777a20dc";
   };
   yate-mod-mgcpgw = {
     version = "2024.09.03~d009381e-r1";
@@ -8934,7 +8921,7 @@
       "yate"
     ];
     provides = [ "yate-mod-mgcpgw-any" ];
-    sha256 = "4d325d42c313a5216c8562488ac72c20b884ca646508eabbb948eb1ad25ef84a";
+    sha256 = "c865085d0d06e5d2a1db0cc8796eaa41dc8d37d078c9d2b90be4de56621d3ba5";
   };
   yate-mod-moh = {
     version = "2024.09.03~d009381e-r1";
@@ -8944,7 +8931,7 @@
       "yate"
     ];
     provides = [ "yate-mod-moh-any" ];
-    sha256 = "5c302a22735cd42b3b185f7623d8093cd61e1e6739d7b8f45800abde12639a30";
+    sha256 = "f345ecc706a047ac56acf67b3ef2c84d1c6b5ac936a8fe9d2e0c794ff7ea8121";
   };
   yate-mod-monitoring = {
     version = "2024.09.03~d009381e-r1";
@@ -8954,7 +8941,7 @@
       "yate"
     ];
     provides = [ "yate-mod-monitoring-any" ];
-    sha256 = "016d9451e8b57d0f2478c6a67acd7a5718c3cb9d35566db33162fefddf621d89";
+    sha256 = "c5551fd38eb4e9e3ff58d9a27703bca8d1c4d99fd5a29dac659bb40d282d8957";
   };
   yate-mod-mrcpspeech = {
     version = "2024.09.03~d009381e-r1";
@@ -8964,7 +8951,7 @@
       "yate"
     ];
     provides = [ "yate-mod-mrcpspeech-any" ];
-    sha256 = "754b2f952bdfed627d3f1105fca3998139b2793ed084cc5a33903ca5adc702cb";
+    sha256 = "f47d8308372a8b9836ca5242652e697197b2b0cd24c813671b02ab5707c2c54d";
   };
   yate-mod-msgsniff = {
     version = "2024.09.03~d009381e-r1";
@@ -8974,7 +8961,7 @@
       "yate"
     ];
     provides = [ "yate-mod-msgsniff-any" ];
-    sha256 = "4632d0d232d16e7eaa33a62aa5570ae2fe0791d2bbab202f5eefe9fc19175654";
+    sha256 = "70c026c304ba728365f24326a3f1de48ee9e9cde3e2f01f998ebcd38b0f6df4f";
   };
   yate-mod-mux = {
     version = "2024.09.03~d009381e-r1";
@@ -8984,7 +8971,7 @@
       "yate"
     ];
     provides = [ "yate-mod-mux-any" ];
-    sha256 = "eac49735d57c71efcccc12e815de6c0ca9b77e62ebf4105dc782a66b32f4d9dc";
+    sha256 = "a138479f5a560911c93a92a3f71f366418305bf0cc0ec2421effe4ae1478d471";
   };
   yate-mod-mysqldb = {
     version = "2024.09.03~d009381e-r1";
@@ -8995,7 +8982,7 @@
       "yate"
     ];
     provides = [ "yate-mod-mysqldb-any" ];
-    sha256 = "ace2048fbe82e57846ef2c8972c3632ca4a4b407fe2bb89dbc26a45654e47879";
+    sha256 = "969107ba697d51ba6b7931d9d778a6fc3acd8de7ad8eedcb83cfbb25cc81d752";
   };
   yate-mod-openssl = {
     version = "2024.09.03~d009381e-r1";
@@ -9006,7 +8993,7 @@
       "yate"
     ];
     provides = [ "yate-mod-openssl-any" ];
-    sha256 = "b8829057e297d966d2c6748096e8e6623906f1a6f828af8b3382829c67cb45e4";
+    sha256 = "06d580c7e15e321fa0b5eaf5380ab74e7caddb6703efb6e8633526d924465a76";
   };
   yate-mod-osschan = {
     version = "2024.09.03~d009381e-r1";
@@ -9016,7 +9003,7 @@
       "yate"
     ];
     provides = [ "yate-mod-osschan-any" ];
-    sha256 = "f987fa9b2e10f2401f0820c760585e2b3799db5104fd4e2ee725b2d39b27c601";
+    sha256 = "7d712f036c9495cc73c40060ab36bb3fe74d7acc9c8b0db9a151a3dca0ed6bfb";
   };
   yate-mod-park = {
     version = "2024.09.03~d009381e-r1";
@@ -9026,7 +9013,7 @@
       "yate"
     ];
     provides = [ "yate-mod-park-any" ];
-    sha256 = "9e9bccd00a37acdccf8f4ebf202fbc7d6cf098a4188ba2c96c3a231a8fe4aa01";
+    sha256 = "41f2b8dc498e684e4373f9c4ee968ea98b28d30745e42a9a6b84211b5a5d2678";
   };
   yate-mod-pbx = {
     version = "2024.09.03~d009381e-r1";
@@ -9036,7 +9023,7 @@
       "yate"
     ];
     provides = [ "yate-mod-pbx-any" ];
-    sha256 = "de43472592b24c817c980c59924270a3bb9f0df2c909ba354498a2d3c0a9ea3b";
+    sha256 = "e4c913900565687e25e968d21e35383f1ba093657a228ed357ef0ebb36846adb";
   };
   yate-mod-pbxassist = {
     version = "2024.09.03~d009381e-r1";
@@ -9046,7 +9033,7 @@
       "yate"
     ];
     provides = [ "yate-mod-pbxassist-any" ];
-    sha256 = "93a61f043a057cf5675730fef009c245170e04809e8fbab8f54cee15a72e7a34";
+    sha256 = "9443e208aaa728d4a55af852bd9807e321293bf84f7c5f9985283dbb66a42db3";
   };
   yate-mod-pgsqldb = {
     version = "2024.09.03~d009381e-r1";
@@ -9057,7 +9044,7 @@
       "yate"
     ];
     provides = [ "yate-mod-pgsqldb-any" ];
-    sha256 = "324f27830be3894d9cc86242001661af1b8b9f5d193d2021eda3301d0fbe52f7";
+    sha256 = "35342449c03d561ceac925754c356702a6fa91a42033d5de835fc79deaf15698";
   };
   yate-mod-presence = {
     version = "2024.09.03~d009381e-r1";
@@ -9067,7 +9054,7 @@
       "yate"
     ];
     provides = [ "yate-mod-presence-any" ];
-    sha256 = "1fc91efb8ed6fdc5ecb62da8b55909b60bdeb6eba1d1a586ee29a991f20cf7ca";
+    sha256 = "72caa96cf5a28ffb8f8e9aa54b212df7012e187a2b49302fbc86c15bd407bea3";
   };
   yate-mod-queues = {
     version = "2024.09.03~d009381e-r1";
@@ -9077,7 +9064,7 @@
       "yate"
     ];
     provides = [ "yate-mod-queues-any" ];
-    sha256 = "671ee71cab4da06f8d1c5c5b590b4f08c7dcb422d0a2e7e2cfd40649125e0d50";
+    sha256 = "678f47618896a40464ee298bf6b72ed8e794a887d37f5b4a07d1ea79cc45b04b";
   };
   yate-mod-queuesnotify = {
     version = "2024.09.03~d009381e-r1";
@@ -9087,7 +9074,7 @@
       "yate"
     ];
     provides = [ "yate-mod-queuesnotify-any" ];
-    sha256 = "af64eb02206731bfa574533a30af85cbf93a4a66921a85726811cd438699cdd6";
+    sha256 = "d1697aa8c8d1dd98cb634644ed878a8bf5775dc81fb2afe85737feef16fd0497";
   };
   yate-mod-regexroute = {
     version = "2024.09.03~d009381e-r1";
@@ -9097,7 +9084,7 @@
       "yate"
     ];
     provides = [ "yate-mod-regexroute-any" ];
-    sha256 = "a02d619b475b9f08414680ded5fa7c8e303ad9810de710e157e6462959f4bcd4";
+    sha256 = "9687ee282551f45502f56325bcc38325c5f79a6ea8cf2b2b460abd37dd77fee1";
   };
   yate-mod-regfile = {
     version = "2024.09.03~d009381e-r1";
@@ -9107,7 +9094,7 @@
       "yate"
     ];
     provides = [ "yate-mod-regfile-any" ];
-    sha256 = "d3e1fd06285bc7a021f3dc687a614ab4bb5c0b433c6045f214acb88856fcb4e6";
+    sha256 = "ca1ea291de12405ab50cf3b9944e7ce6bf105ff99b46b417e5a323c37f9a4690";
   };
   yate-mod-register = {
     version = "2024.09.03~d009381e-r1";
@@ -9117,7 +9104,7 @@
       "yate"
     ];
     provides = [ "yate-mod-register-any" ];
-    sha256 = "92417c2b9dfd2d5bf4d3a5703922409a7285469de158bb7d6eff01f574df062c";
+    sha256 = "645d404376a75f81ce7c95bc25051d3fe22dd9603344b8badf98b4a2e168b40e";
   };
   yate-mod-rmanager = {
     version = "2024.09.03~d009381e-r1";
@@ -9127,7 +9114,7 @@
       "yate"
     ];
     provides = [ "yate-mod-rmanager-any" ];
-    sha256 = "d8e873f58b31a7bbbcb8a581628722463f95e7e82478d803ce74d426245edfdb";
+    sha256 = "1d030873ef4b1f131d7aef705d6faae8b0660eb81c8d56a9da526e344a4fcfdd";
   };
   yate-mod-sigtransport = {
     version = "2024.09.03~d009381e-r1";
@@ -9137,7 +9124,7 @@
       "yate"
     ];
     provides = [ "yate-mod-sigtransport-any" ];
-    sha256 = "8d4bad2ba68af876b3a167920d402934cf22e59f193ce80cd1dc4662f8acef19";
+    sha256 = "ade5ea9ffa6cf49a70d09c45cbf14a12b0cef29110c57936f732fe7dd82c00fb";
   };
   yate-mod-sip-cnam-lnp = {
     version = "2024.09.03~d009381e-r1";
@@ -9147,7 +9134,7 @@
       "yate"
     ];
     provides = [ "yate-mod-sip-cnam-lnp-any" ];
-    sha256 = "101ab33d32194d1c69bd96300b0ed3faf5c616eb4f02cd8c7f7e3d4dc44a2884";
+    sha256 = "8ac9258b5dbcbb24a1fc9512a87836b0bf5c90f4d94fc7e97b1073b8b156f957";
   };
   yate-mod-sipfeatures = {
     version = "2024.09.03~d009381e-r1";
@@ -9157,7 +9144,7 @@
       "yate"
     ];
     provides = [ "yate-mod-sipfeatures-any" ];
-    sha256 = "744a90e963387e21b4b1cc277c8df2d92fed9cfacc20ccc7a8704a71e157a472";
+    sha256 = "e658d3612a84372d305cf024b1168fd303929f7a234b588e97165b7f9b50ea8e";
   };
   yate-mod-speexcodec = {
     version = "2024.09.03~d009381e-r1";
@@ -9168,7 +9155,7 @@
       "yate"
     ];
     provides = [ "yate-mod-speexcodec-any" ];
-    sha256 = "332fa82ca614a1b5c27cad3c8f33c7c2985356f5ca2d633ed3b984ae2b3ac284";
+    sha256 = "05c6e95232ca1454ef20f393e2d7976c4f0f14a494089562c9ecfea8490f2b54";
   };
   yate-mod-sqlitedb = {
     version = "2024.09.03~d009381e-r1";
@@ -9179,7 +9166,7 @@
       "yate"
     ];
     provides = [ "yate-mod-sqlitedb-any" ];
-    sha256 = "97b456f8d437db18fe7f5cd38bfb7c263a25dfb1ec71c0ad6d2e854365fcb221";
+    sha256 = "0d00e2c5754c46eb1306118b8f676778b455462e6743e172c583194ada85af8b";
   };
   yate-mod-ss7-lnp-ansi = {
     version = "2024.09.03~d009381e-r1";
@@ -9189,7 +9176,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ss7-lnp-ansi-any" ];
-    sha256 = "e31551dfa9930472ef3a7c53a49d8f8cb580a3b13f48ba1569643c7b2165a402";
+    sha256 = "7ecfde1f1cbc27fbbe04c8e9a3c0f296e0b06f84845361e083b54d8afd8f949b";
   };
   yate-mod-subscription = {
     version = "2024.09.03~d009381e-r1";
@@ -9199,7 +9186,7 @@
       "yate"
     ];
     provides = [ "yate-mod-subscription-any" ];
-    sha256 = "394b23b12f91f5205647803883db06615ad897459c06fb63e44eaa7959841833";
+    sha256 = "10f4aa7c9c473a216cc8c8a1f31b1f4ce7cce7d6de080d7d5a5adf714ef65963";
   };
   yate-mod-tonedetect = {
     version = "2024.09.03~d009381e-r1";
@@ -9209,7 +9196,7 @@
       "yate"
     ];
     provides = [ "yate-mod-tonedetect-any" ];
-    sha256 = "99c7e272d256e6a560d64039ee1f2cd090b318df3bfabc8e58dd296e634a6b4b";
+    sha256 = "a561581c9ca88f81c15096c2612e1c19e0d9f3d6164686c7a2618c8f44d7b53f";
   };
   yate-mod-tonegen = {
     version = "2024.09.03~d009381e-r1";
@@ -9219,7 +9206,7 @@
       "yate"
     ];
     provides = [ "yate-mod-tonegen-any" ];
-    sha256 = "6b0eaa276df7868fa0217952c456c4ca3e5b27743f3c9d10eb82ae2ee5804cbd";
+    sha256 = "0781ca2c044e0f95f631b11e9e136e579a07adfdddb239593bff4cf2e31b7362";
   };
   yate-mod-users = {
     version = "2024.09.03~d009381e-r1";
@@ -9229,7 +9216,7 @@
       "yate"
     ];
     provides = [ "yate-mod-users-any" ];
-    sha256 = "30124f17e5dc8b48b248f696c61ecf1b4ee546e2bfd5344b93bfcef7096bbc4d";
+    sha256 = "36cabf0a2f8e4c9cdcea63a5b1ff0d66dffb1f0807ff49d43a369a964e7ae42c";
   };
   yate-mod-wavefile = {
     version = "2024.09.03~d009381e-r1";
@@ -9239,7 +9226,7 @@
       "yate"
     ];
     provides = [ "yate-mod-wavefile-any" ];
-    sha256 = "716b6cd696620806665984841e9f7e7e176ec308a4f4ffc225e39f98ddcfbbab";
+    sha256 = "38e702678ff4dc1f1dcf4dd376d512cbb7109f9ca0bf29f38c6af35881f06a09";
   };
   yate-mod-wiresniff = {
     version = "2024.09.03~d009381e-r1";
@@ -9249,7 +9236,7 @@
       "yate"
     ];
     provides = [ "yate-mod-wiresniff-any" ];
-    sha256 = "060a85010e01524a9c804087c98563eb3ce6d3d303e6b2d77af511f84101597d";
+    sha256 = "031e56bc03e389fe848b8b74dd7bfe2389bd7aae64853077a5d32ec48447b338";
   };
   yate-mod-yiaxchan = {
     version = "2024.09.03~d009381e-r1";
@@ -9259,7 +9246,7 @@
       "yate"
     ];
     provides = [ "yate-mod-yiaxchan-any" ];
-    sha256 = "5906d8e4b87e9760555f887f19231a454fa387a415e43e63e993e4f307016b17";
+    sha256 = "a41b267bce6f7c820897b694d1f6a56f605941c34e372b27c9659619d8091e21";
   };
   yate-mod-yjinglechan = {
     version = "2024.09.03~d009381e-r1";
@@ -9269,7 +9256,7 @@
       "yate"
     ];
     provides = [ "yate-mod-yjinglechan-any" ];
-    sha256 = "2544073a42a87b73bf691cfeb81598ced6e2e19a614c2b2e8ec4c8fbc25e9593";
+    sha256 = "ac1a9194999267df4244e0a031f18f7ef4243803b4541edb56a78ed4c7921051";
   };
   yate-mod-yradius = {
     version = "2024.09.03~d009381e-r1";
@@ -9279,7 +9266,7 @@
       "yate"
     ];
     provides = [ "yate-mod-yradius-any" ];
-    sha256 = "2aa590bc714cc3dcd18e341e58810fd67be9367a773709359e305a86d6e79800";
+    sha256 = "c6dab62161323f65962cc37a172c67cf7cf4bc54bcd164dd94bfc19224886cca";
   };
   yate-mod-yrtpchan = {
     version = "2024.09.03~d009381e-r1";
@@ -9289,7 +9276,7 @@
       "yate"
     ];
     provides = [ "yate-mod-yrtpchan-any" ];
-    sha256 = "6d3c147cc91d95755534ee87867021e045e3de5a4e5af1e724a094866e3536ee";
+    sha256 = "41d6603961f5af1bae5e42cffeadeba973eb8f8222d9f43cea227201e7d8de49";
   };
   yate-mod-ysigchan = {
     version = "2024.09.03~d009381e-r1";
@@ -9299,7 +9286,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ysigchan-any" ];
-    sha256 = "2a93f0a5f5f3c226fae5969d352c299297ef124a5bf2a2aabc6c1c8aae353487";
+    sha256 = "80d4217422bad4e0cfeed4a937aaff5c10645d7c97fdb30c5455b3c7835a2497";
   };
   yate-mod-ysipchan = {
     version = "2024.09.03~d009381e-r1";
@@ -9309,7 +9296,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ysipchan-any" ];
-    sha256 = "928f0b402f8faad8823c6b771a3f10038643e5bc234319bfe3ebbcd145795281";
+    sha256 = "2e8c969c5d9971bb32613a948abd5b12ef30667ae79566ec2ba649d75ee002bf";
   };
   yate-mod-ysnmpagent = {
     version = "2024.09.03~d009381e-r1";
@@ -9319,7 +9306,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ysnmpagent-any" ];
-    sha256 = "ac07706f8476e683bf397e415637ee3ec5fae37a42d62f2984db07690c9a9000";
+    sha256 = "cb28bb49bc1dcbc4a2862ddf9a33fa444ab53ea281dfc12463418094297153fc";
   };
   yate-mod-ysockschan = {
     version = "2024.09.03~d009381e-r1";
@@ -9329,7 +9316,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ysockschan-any" ];
-    sha256 = "fcd7bfc5571dd66fcc8f045f2c0010753e5e7bf143d933de0df8f90c1806c401";
+    sha256 = "761710e4c867d2bac8efe439136f66bbb9403e587f08ea7dec64cb57dd3f3a10";
   };
   yate-mod-ystunchan = {
     version = "2024.09.03~d009381e-r1";
@@ -9339,7 +9326,7 @@
       "yate"
     ];
     provides = [ "yate-mod-ystunchan-any" ];
-    sha256 = "9941548e63a27951b8cff59c31627fa749fe4cbdfb7f37f97d0290db2cb03b6d";
+    sha256 = "94f6aaadd9e0636f571f3c6a80d0e2d7cbf1c852aeca9341fcf2c58af0236248";
   };
   yate-mod-zapcard = {
     version = "2024.09.03~d009381e-r1";
@@ -9350,7 +9337,7 @@
       "yate"
     ];
     provides = [ "yate-mod-zapcard-any" ];
-    sha256 = "828768f8ca9a3bee167c5030ff1db3bfa02f795eaa9919dfffd6fc6bc25391a2";
+    sha256 = "134696ff2392fdf766d17e1d7eff083ca860640742f4f7f069f273932e8b1cfe";
   };
   yate-mod-zlibcompress = {
     version = "2024.09.03~d009381e-r1";
@@ -9361,7 +9348,7 @@
       "zlib"
     ];
     provides = [ "yate-mod-zlibcompress-any" ];
-    sha256 = "f1339bb3122f56efd108621372fe0fff5ef58c0a642dba713899ebd696e45df8";
+    sha256 = "a846227f9f6ac16e8215a62b3d1d3bd43509e1234d1934a13e1b180bfd4adbcb";
   };
   yate-scripts-perl = {
     version = "2024.09.03~d009381e-r1";
@@ -9373,7 +9360,7 @@
       "yate-mod-extmodule"
     ];
     provides = [ "yate-scripts-perl-any" ];
-    sha256 = "03038b9b27bd80ff8014ae157a6363981d4bfe5ac45c946d0db79d67e04fb6f1";
+    sha256 = "5fdd632e78b89a37beaa43eeda72958ece460bdbe1dfd3adb5b448566bbf035f";
   };
   yate-sounds = {
     version = "2024.09.03~d009381e-r1";
@@ -9383,6 +9370,6 @@
       "yate"
     ];
     provides = [ "yate-sounds-any" ];
-    sha256 = "65a0ffd2b505854f5d82284c3204909cd166fe09cbe99839614ecd1f691334c5";
+    sha256 = "85c1c8101f90cfc38c39a0b1e4bed7eded8244bb2496b20d6fd38d6a67dba537";
   };
 }
